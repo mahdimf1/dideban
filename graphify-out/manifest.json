@@ -295,6 +295,78 @@
     "ast_hash": "de0cc4f341d96236b900aa9d87a76a9e",
     "semantic_hash": "de0cc4f341d96236b900aa9d87a76a9e"
   },
+  "AGENTS.md": {
+    "mtime": 1795618104.688047,
+    "seen": 1795849611.2870398,
+    "ast_hash": "c98dbebb744eadc1acc4b9f58bfe0f42",
+    "semantic_hash": ""
+  },
+  "README-CHANGES.md": {
+    "mtime": 1795495085.0,
+    "seen": 1795849611.287042,
+    "ast_hash": "cb1e6faa8b63829dcecd01d5c22b66cc",
+    "semantic_hash": ""
+  },
+  "public/apple-icon.png": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.287043,
+    "ast_hash": "734ce6c878789fcd5843e8a7963e0756",
+    "semantic_hash": ""
+  },
+  "public/icon-dark-32x32.png": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.287044,
+    "ast_hash": "abd5ebe9e287ca0a89f4fd3da2b5cf9c",
+    "semantic_hash": ""
+  },
+  "public/icon-light-32x32.png": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.287045,
+    "ast_hash": "53426c910bcab7d3e5213cc64aa1b2c5",
+    "semantic_hash": ""
+  },
+  "public/icon.svg": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.2870462,
+    "ast_hash": "6e5d88c5f7e97d26ac4ad47e703bf9de",
+    "semantic_hash": ""
+  },
+  "public/images/storefront-security-hero.png": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.2870471,
+    "ast_hash": "a7345bf1e95ab3d791094e2e58685802",
+    "semantic_hash": ""
+  },
+  "public/placeholder-logo.png": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.2870479,
+    "ast_hash": "95d8d1a4a9bbcccc875e2c381e74064a",
+    "semantic_hash": ""
+  },
+  "public/placeholder-logo.svg": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.2870493,
+    "ast_hash": "1e16dc7df824652c5906a2ab44aef78c",
+    "semantic_hash": ""
+  },
+  "public/placeholder-user.jpg": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.2870502,
+    "ast_hash": "7ee6562646feae6d6d77e2c72e204591",
+    "semantic_hash": ""
+  },
+  "public/placeholder.jpg": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.2870512,
+    "ast_hash": "1e533b7b4545d1d605144ce893afc601",
+    "semantic_hash": ""
+  },
+  "public/placeholder.svg": {
+    "mtime": 1795452820.0,
+    "seen": 1795849611.2870524,
+    "ast_hash": "35707bd9960ba5281c72af927b79291f",
+    "semantic_hash": ""
+  },
   "pnpm-lock.yaml": {
     "mtime": 1795618087.4419806,
     "seen": 1795849431.6409993,
