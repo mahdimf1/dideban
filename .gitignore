@@ -26,3 +26,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 *.tsbuildinfo
+
+# graphify (keep graph.json + GRAPH_REPORT.md; ignore rebuild cache)
+graphify-out/cache/
