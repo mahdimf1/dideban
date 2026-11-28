@@ -1,11 +1,11 @@
 {
   "0": "fa",
-  "1": "next",
+  "1": "StoreHeader",
   "2": "package.json",
   "3": "format.ts",
   "4": "compilerOptions",
   "5": "components.json",
-  "6": "store-chrome.tsx",
+  "6": "[slug]/page.tsx",
   "7": "with",
   "8": "dependencies",
   "9": "web",
@@ -15,7 +15,7 @@
   "13": "postcss.config.mjs",
   "14": "cart-provider.tsx",
   "15": "pull.sh",
-  "16": "cart-provider.tsx",
+  "16": "auth-provider.tsx",
   "17": "web",
   "18": "scripts",
   "19": "eslint.config.mjs",
@@ -23,5 +23,13 @@
   "21": "auth.ts",
   "22": "admin-shell.tsx",
   "23": "smoke-api.mjs",
-  "24": "catalog.ts"
+  "24": "storefront.tsx",
+  "25": "tools-page.tsx",
+  "26": "react",
+  "27": "next",
+  "28": "StoreFooter",
+  "29": "install-page.tsx",
+  "30": "track-page.tsx",
+  "31": "partner-page.tsx",
+  "32": "compare-page.tsx"
 }

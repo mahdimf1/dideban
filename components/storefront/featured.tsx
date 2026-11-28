@@ -23,7 +23,7 @@ export function StoreFeatured({
           <p>پیشنهادهایی که کیفیت‌شان را پس داده‌اند.</p>
         </div>
         <div className="product-tabs" role="group" aria-label="فیلتر محصولات">
-          {["همه محصولات", "دوربین مداربسته", "دستگاه ضبط"].map((tab) => (
+          {["همه محصولات", "دوربین مداربسته", "دستگاه ضبط", "تجهیزات شبکه", "هارد و ذخیره‌سازی"].map((tab) => (
             <button type="button" className={category === tab ? "tab-active" : ""} key={tab} onClick={() => onCategory(tab)}>
               {tab}
             </button>

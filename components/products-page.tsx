@@ -26,7 +26,7 @@ export default function ProductsPage({
   const [query, setQuery] = useState(initialQuery)
   const [cats, setCats] = useState<string[]>(initialCategory ? [initialCategory] : [])
   const [feats, setFeats] = useState<string[]>([])
-  const [max, setMax] = useState(15_000_000)
+  const [max, setMax] = useState(50_000_000)
   const [inStock, setInStock] = useState(false)
   const [sort, setSort] = useState("popular")
 
@@ -73,10 +73,10 @@ export default function ProductsPage({
               {featureFilters.map((f) => <label key={f} className="pg-check"><input type="checkbox" checked={feats.includes(f)} onChange={() => toggle(feats, setFeats, f)} />{f}</label>)}
             </fieldset>
             <fieldset><legend>حداکثر قیمت: {fa(max)} تومان</legend>
-              <input type="range" min={1_000_000} max={15_000_000} step={500_000} value={max} onChange={(e) => setMax(+e.target.value)} aria-label="حداکثر قیمت" />
+              <input type="range" min={1_000_000} max={50_000_000} step={500_000} value={max} onChange={(e) => setMax(+e.target.value)} aria-label="حداکثر قیمت" />
             </fieldset>
             <label className="pg-check"><input type="checkbox" checked={inStock} onChange={() => setInStock(!inStock)} />فقط کالاهای موجود</label>
-            <button className="btn-ghost" type="button" onClick={() => { setCats([]); setFeats([]); setMax(15_000_000); setInStock(false); setQuery("") }}>پاک‌کردن فیلترها</button>
+            <button className="btn-ghost" type="button" onClick={() => { setCats([]); setFeats([]); setMax(50_000_000); setInStock(false); setQuery("") }}>پاک‌کردن فیلترها</button>
           </aside>
           <section aria-live="polite">
             <p className="pg-count">{fa(result.length)} کالا</p>

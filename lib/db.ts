@@ -51,17 +51,40 @@ CREATE INDEX IF NOT EXISTS idx_orders_user ON orders(user_id);
 CREATE INDEX IF NOT EXISTS idx_order_items_order ON order_items(order_id);
 `
 
-function seedIfEmpty(database: DatabaseSync) {
-  const productCount = database.prepare("SELECT COUNT(*) AS c FROM products").get() as { c: number }
-  if (productCount.c === 0) {
-    const insert = database.prepare(
-      `INSERT INTO products (id, name, description, price, stock, image_url, sku, payload)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
-    )
+function syncProducts(database: DatabaseSync) {
+  const upsert = database.prepare(
+    `INSERT INTO products (id, name, description, price, stock, image_url, sku, payload)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+     ON CONFLICT(id) DO UPDATE SET
+       name = excluded.name,
+       description = excluded.description,
+       price = excluded.price,
+       stock = excluded.stock,
+       image_url = excluded.image_url,
+       sku = excluded.sku,
+       payload = excluded.payload`,
+  )
+  const tx = database.prepare("BEGIN")
+  const commit = database.prepare("COMMIT")
+  const rollback = database.prepare("ROLLBACK")
+  tx.run()
+  try {
     for (const p of seedProducts) {
       const { id, name, desc, price, stock, image, sku, ...rest } = p
-      insert.run(id, name, desc, price, stock, image ?? null, sku, JSON.stringify(rest))
+      upsert.run(id, name, desc, price, stock, image ?? null, sku, JSON.stringify(rest))
     }
+    commit.run()
+  } catch (err) {
+    rollback.run()
+    throw err
+  }
+}
+
+function seedIfEmpty(database: DatabaseSync) {
+  const productCount = database.prepare("SELECT COUNT(*) AS c FROM products").get() as { c: number }
+  // Keep catalog current when generated seed grows (e.g. 8 → 520).
+  if (productCount.c < seedProducts.length || process.env.SEED_SYNC_PRODUCTS === "1") {
+    syncProducts(database)
   }
 
   const userCount = database.prepare("SELECT COUNT(*) AS c FROM users").get() as { c: number }

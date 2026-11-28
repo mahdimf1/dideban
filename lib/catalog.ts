@@ -1,7 +1,8 @@
-import type { Product, ProductKind } from "@/lib/data"
+import type { ProductKind } from "@/lib/data"
+import type { CatalogProduct } from "@/lib/generated-products"
 import { getDb, productToJson, type DbProduct } from "@/lib/db"
 
-function rowToProduct(row: DbProduct): Product {
+function rowToProduct(row: DbProduct): CatalogProduct {
   const raw = productToJson(row) as Record<string, unknown>
   return {
     id: row.id,
@@ -22,15 +23,21 @@ function rowToProduct(row: DbProduct): Product {
     features: Array.isArray(raw.features) ? (raw.features as string[]) : [],
     details: Array.isArray(raw.details) ? (raw.details as [string, string][]) : [],
     desc: row.description,
+    designerRole: typeof raw.designerRole === "string" ? raw.designerRole : undefined,
+    channels: typeof raw.channels === "number" ? raw.channels : undefined,
+    capacityTb: typeof raw.capacityTb === "number" ? raw.capacityTb : undefined,
+    ports: typeof raw.ports === "number" ? raw.ports : undefined,
+    nightColor: typeof raw.nightColor === "boolean" ? raw.nightColor : undefined,
+    cameraType: typeof raw.cameraType === "string" ? raw.cameraType : undefined,
   }
 }
 
-export function listProducts(): Product[] {
+export function listProducts(): CatalogProduct[] {
   const rows = getDb().prepare("SELECT * FROM products ORDER BY id").all() as DbProduct[]
   return rows.map(rowToProduct)
 }
 
-export function getProduct(id: number): Product | undefined {
+export function getProduct(id: number): CatalogProduct | undefined {
   const row = getDb().prepare("SELECT * FROM products WHERE id = ?").get(id) as DbProduct | undefined
   return row ? rowToProduct(row) : undefined
 }

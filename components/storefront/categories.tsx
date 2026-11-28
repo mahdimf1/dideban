@@ -1,21 +1,30 @@
 "use client"
 
 import { ArrowLeft, Camera, ChevronLeft, HardDrive, PackageCheck, Wifi } from "lucide-react"
-
-const categories = [
-  { title: "دوربین مداربسته", subtitle: "آنالوگ و تحت شبکه", icon: Camera, tone: "cat-blue", amount: "۲۴۸ محصول" },
-  { title: "دستگاه ضبط", subtitle: "DVR و NVR", icon: HardDrive, tone: "cat-violet", amount: "۸۶ محصول" },
-  { title: "پکیج‌های آماده", subtitle: "راهکار کامل نظارتی", icon: PackageCheck, tone: "cat-teal", amount: "۳۲ پکیج" },
-  { title: "تجهیزات شبکه", subtitle: "سوئیچ، کابل و PoE", icon: Wifi, tone: "cat-amber", amount: "۱۱۲ محصول" },
-]
+import { fa } from "@/lib/format"
 
 export function StoreCategories({
   category,
   onSelect,
+  counts,
 }: {
   category: string
   onSelect: (title: string) => void
+  counts: { cameras: number; recorders: number; network: number; storage: number }
 }) {
+  const categories = [
+    { title: "دوربین مداربسته", subtitle: "IP و آنالوگ", icon: Camera, tone: "cat-blue", amount: `${fa(counts.cameras)} محصول` },
+    { title: "دستگاه ضبط", subtitle: "NVR و DVR", icon: HardDrive, tone: "cat-violet", amount: `${fa(counts.recorders)} محصول` },
+    { title: "تجهیزات شبکه", subtitle: "سوئیچ، کابل و PoE", icon: Wifi, tone: "cat-amber", amount: `${fa(counts.network)} محصول` },
+    {
+      title: "هارد و ذخیره‌سازی",
+      subtitle: "هارد نظارتی",
+      icon: PackageCheck,
+      tone: "cat-teal",
+      amount: `${fa(counts.storage)} محصول`,
+    },
+  ]
+
   return (
     <section className="category-section" id="categories">
       <div className="section-heading">

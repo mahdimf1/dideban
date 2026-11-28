@@ -1,3 +1,5 @@
+import { generatedProducts, type CatalogProduct } from "@/lib/generated-products"
+
 export type ProductKind = "bullet" | "dome" | "nvr" | "drive"
 
 export type Product = {
@@ -27,18 +29,16 @@ export const productKindImages: Partial<Record<ProductKind, string>> = {}
 
 export const featureFilters = ["رنگی در شب", "IP67", "میکروفون", "PoE", "4K", "هوش مصنوعی"]
 
-export const products: Product[] = [
-  { id: 1, name: "دوربین بولت داهوا ۵ مگاپیکسل", brand: "داهوا", category: "دوربین مداربسته", price: 4850000, oldPrice: 5400000, badge: "پرفروش", kind: "bullet", color: "#eaf1fb", specs: "۵MP · دید در شب رنگی · IP67", rating: 4.9, reviews: 128, stock: 14, sku: "DH-HFW1500", features: ["رنگی در شب", "IP67", "میکروفون"], desc: "دوربین بولت مناسب حیاط، پارکینگ و ورودی با تصویر رنگی در شب و بدنهٔ مقاوم در برابر باران.", details: [["رزولوشن", "۵ مگاپیکسل"], ["لنز", "۳٫۶ میلی‌متر"], ["دید در شب", "رنگی تا ۳۰ متر"], ["استاندارد", "IP67"], ["تغذیه", "۱۲ ولت DC"]] },
-  { id: 2, name: "دوربین دام هایک‌ویژن ۴ مگاپیکسل", brand: "هایک‌ویژن", category: "دوربین مداربسته", price: 3790000, oldPrice: 4250000, badge: "۱۲٪ تخفیف", kind: "dome", color: "#edf5f1", specs: "۴MP · تشخیص حرکت · میکروفون", rating: 4.8, reviews: 86, stock: 22, sku: "HK-D1T43", features: ["میکروفون", "PoE", "هوش مصنوعی"], desc: "دوربین دام شبکه‌ای با تشخیص انسان و خودرو و میکروفون داخلی برای فضاهای داخلی و مغازه.", details: [["رزولوشن", "۴ مگاپیکسل"], ["لنز", "۲٫۸ میلی‌متر"], ["دید در شب", "IR تا ۳۰ متر"], ["تغذیه", "PoE استاندارد 802.3af"], ["صدا", "میکروفون داخلی"]] },
-  { id: 3, name: "دستگاه ضبط NVR هشت کانال", brand: "داهوا", category: "دستگاه ضبط", price: 8950000, badge: "گارانتی ۲۴ ماهه", kind: "nvr", color: "#f2effa", specs: "۸ کانال · 4K · پشتیبانی PoE", rating: 4.7, reviews: 54, stock: 9, sku: "NVR-4108-8P", features: ["4K", "PoE"], desc: "دستگاه ضبط با ۸ پورت PoE داخلی؛ بدون نیاز به سوئیچ جداگانه برای سیستم‌های کوچک.", details: [["کانال", "۸ کانال IP"], ["پورت PoE", "۸ پورت"], ["خروجی", "4K HDMI"], ["هارد", "یک اسلات تا ۱۰ ترابایت"], ["فشرده‌سازی", "H.265+"]] },
-  { id: 4, name: "هارد بنفش وسترن دیجیتال ۲TB", brand: "وسترن دیجیتال", category: "هارد و ذخیره‌سازی", price: 3250000, badge: "موجود در انبار", kind: "drive", color: "#eff1f5", specs: "۲ ترابایت · مناسب ضبط ۲۴/۷", rating: 4.9, reviews: 92, stock: 31, sku: "WD20PURZ", features: [], desc: "هارد مخصوص ضبط پیوستهٔ تصویر با طول عمر بالا و مصرف کم.", details: [["ظرفیت", "۲ ترابایت"], ["کش", "۲۵۶ مگابایت"], ["کاربرد", "ضبط ۲۴ ساعته"], ["گارانتی", "۱۲ ماه"]] },
-  { id: 5, name: "دوربین چرخان PTZ با زوم ۲۵ برابر", brand: "هایک‌ویژن", category: "دوربین مداربسته", price: 12900000, badge: "جدید", kind: "dome", color: "#e9f3f8", specs: "۴K · ردیابی خودکار · IP66", rating: 4.8, reviews: 31, stock: 5, sku: "PTZ-8725", features: ["4K", "IP67", "PoE", "هوش مصنوعی"], desc: "برای پارکینگ، کارخانه و محوطه‌های بزرگ؛ با ردیابی خودکار هدف و زوم نوری قدرتمند.", details: [["رزولوشن", "۸ مگاپیکسل"], ["زوم", "۲۵ برابر نوری"], ["چرخش", "۳۶۰ درجه"], ["تغذیه", "PoE+"], ["استاندارد", "IP66"]] },
-  { id: 6, name: "دستگاه ضبط NVR شانزده کانال", brand: "داهوا", category: "دستگاه ضبط", price: 14500000, badge: "پیشنهاد کارشناس", kind: "nvr", color: "#f0eef9", specs: "۱۶ کانال · ۲ هارد · هوش مصنوعی", rating: 4.8, reviews: 40, stock: 6, sku: "NVR-5216-16P", features: ["4K", "PoE", "هوش مصنوعی"], desc: "راهکار مناسب مغازه‌های بزرگ و ساختمان‌های اداری با دو اسلات هارد و تحلیل تصویر.", details: [["کانال", "۱۶ کانال IP"], ["پورت PoE", "۱۶ پورت"], ["هارد", "دو اسلات"], ["هوش مصنوعی", "تشخیص انسان و خودرو"]] },
-  { id: 7, name: "هارد نظارتی ۴ ترابایت", brand: "سیگیت", category: "هارد و ذخیره‌سازی", price: 5400000, badge: "پرفروش", kind: "drive", color: "#edf0f6", specs: "۴ ترابایت · SkyHawk", rating: 4.9, reviews: 77, stock: 3, sku: "ST4000VX", features: [], desc: "ظرفیت مناسب برای ۸ دوربین با ضبط پیوسته در حدود یک ماه.", details: [["ظرفیت", "۴ ترابایت"], ["کاربرد", "ضبط ۲۴ ساعته"], ["گارانتی", "۱۲ ماه"]] },
-  { id: 8, name: "سوئیچ PoE هشت پورت گیگابیت", brand: "تی‌پی‌لینک", category: "تجهیزات شبکه", price: 2150000, badge: "موجود در انبار", kind: "nvr", color: "#eef3f7", specs: "۱۲۰ وات · گیگابیت", rating: 4.6, reviews: 48, stock: 17, sku: "TL-SG1008P", features: ["PoE"], desc: "تغذیه و انتقال داده برای دوربین‌های تحت شبکه روی یک کابل.", details: [["پورت", "۸ پورت گیگابیت"], ["بودجه PoE", "۱۲۰ وات"], ["حالت", "بدون مدیریت"]] },
+export const categoryList = [
+  "دوربین تحت شبکه IP",
+  "دوربین آنالوگ",
+  "دستگاه NVR",
+  "دستگاه DVR",
+  "هارد و ذخیره‌سازی",
+  "تجهیزات شبکه",
 ]
 
-export const categoryList = ["دوربین مداربسته", "دستگاه ضبط", "هارد و ذخیره‌سازی", "تجهیزات شبکه"]
+export const products: CatalogProduct[] = generatedProducts
 
 // ---------- Admin demo data ----------
 type Row = Record<string, string | number>
@@ -62,7 +62,14 @@ export const adminCustomers: Row[] = [
 ]
 export const customerTones: Record<string, string> = { "ویژه": "purple", "طلایی": "amber", "نقره‌ای": "blue", "برنزی": "green" }
 
-export const adminInventory: Row[] = products.map((p, i) => ({ id: p.sku, name: p.name, warehouse: i % 3 === 0 ? "انبار مرکزی" : i % 3 === 1 ? "انبار تهران" : "انبار شعبه", stock: p.stock, min: 5, price: p.price }))
+export const adminInventory: Row[] = products.slice(0, 40).map((p, i) => ({
+  id: p.sku,
+  name: p.name,
+  warehouse: i % 3 === 0 ? "انبار مرکزی" : i % 3 === 1 ? "انبار تهران" : "انبار شعبه",
+  stock: p.stock,
+  min: 5,
+  price: p.price,
+}))
 
 export const adminTransactions: Row[] = [
   { id: "TX-90412", ref: "ORD-2840", method: "درگاه بانکی", amount: 8420000, status: "موفق", date: "امروز، ۱۰:۱۹" },

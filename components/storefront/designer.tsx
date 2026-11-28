@@ -1,36 +1,46 @@
 "use client"
 
-import { useState } from "react"
+import { useMemo, useState } from "react"
 import { Check, ShoppingBag } from "lucide-react"
+import type { CatalogProduct } from "@/lib/generated-products"
+import { buildDesignerQuote } from "@/lib/designer-quote"
+import { toman } from "@/lib/format"
 
-export function SystemDesigner({ onAdd }: { onAdd: (item: { name: string; price: number }) => void }) {
+export function SystemDesigner({
+  catalog,
+  onAddLines,
+}: {
+  catalog: CatalogProduct[]
+  onAddLines: (lines: { id: string; name: string; price: number; qty: number }[]) => void
+}) {
   const [spaceType, setSpaceType] = useState("ویلا و خانه")
   const [cameraCount, setCameraCount] = useState(4)
   const [nightMode, setNightMode] = useState("رنگی در شب")
   const [recordingDays, setRecordingDays] = useState(15)
   const [added, setAdded] = useState(false)
 
-  const cameraCost = cameraCount * (nightMode === "رنگی در شب" ? 3_450_000 : 3_150_000)
-  const recorderCost = cameraCount === 4 ? 3_900_000 : cameraCount === 8 ? 7_600_000 : 13_900_000
-  const storageCost = recordingDays === 15 ? 4_600_000 : recordingDays === 30 ? 8_900_000 : 17_000_000
-  const switchCost = cameraCount === 4 ? 2_150_000 : cameraCount === 8 ? 3_800_000 : 5_200_000
-  const cableCost = Math.ceil(cameraCount / 4) * 840_000
-  const subtotal = cameraCost + recorderCost + storageCost + switchCost + cableCost
-  const total = Math.round(subtotal * 0.95)
+  const quote = useMemo(
+    () =>
+      buildDesignerQuote(catalog, {
+        cameraCount,
+        nightColor: nightMode === "رنگی در شب",
+        recordingDays,
+      }),
+    [catalog, cameraCount, nightMode, recordingDays],
+  )
+
   const number = (value: number) => new Intl.NumberFormat("fa-IR").format(value)
-  const recorderChannels = cameraCount === 4 ? 4 : cameraCount === 8 ? 8 : 16
-  const storageCapacity = recordingDays === 15 ? 4 : recordingDays === 30 ? 8 : 16
-  const switchPorts = cameraCount === 4 ? 8 : cameraCount === 8 ? 16 : 24
-  const items = [
-    { name: `${number(cameraCount)} عدد دوربین ${nightMode === "رنگی در شب" ? "رنگی در شب" : "مادون‌قرمز"}`, price: cameraCost },
-    { name: `دستگاه NVR ${number(recorderChannels)} کانال`, price: recorderCost },
-    { name: `هارد نظارتی ${number(storageCapacity)} ترابایت × ${storageCapacity > 8 ? "۲" : "۱"}`, price: storageCost },
-    { name: `سوئیچ ${number(switchPorts)} پورت PoE`, price: switchCost },
-    { name: "کابل شبکه و متعلقات", price: cableCost },
-  ]
 
   function addPackage() {
-    onAdd({ name: `بسته نظارتی ${spaceType}، ${number(cameraCount)} دوربین`, price: total })
+    const factor = quote.subtotal > 0 ? quote.total / quote.subtotal : 1
+    onAddLines(
+      quote.lines.map((line) => ({
+        id: String(line.productId),
+        name: line.name,
+        price: Math.round(line.price * factor),
+        qty: line.qty,
+      })),
+    )
     setAdded(true)
   }
 
@@ -39,7 +49,7 @@ export function SystemDesigner({ onAdd }: { onAdd: (item: { name: string; price:
       <div className="system-designer-heading">
         <span className="section-kicker">طراحی در چند قدم</span>
         <h2 id="designer-title">سیستم هوشمند نظارتی</h2>
-        <p>مشخصات محل را بگویید؛ بستهٔ کامل پیشنهادی را یک‌جا بخرید.</p>
+        <p>مشخصات محل را بگویید؛ فاکتور از قیمت واقعی کاتالوگ ساخته می‌شود.</p>
       </div>
       <div className="system-designer-layout">
         <div className="system-designer-controls">
@@ -120,38 +130,38 @@ export function SystemDesigner({ onAdd }: { onAdd: (item: { name: string; price:
             </div>
           </fieldset>
         </div>
-        <aside className="designer-summary" aria-label="بستهٔ پیشنهادی شما">
-          <h3>بستهٔ پیشنهادی شما</h3>
+        <aside className="designer-summary" aria-label="فاکتور پیشنهادی">
+          <h3>فاکتور پیشنهادی شما</h3>
           <ul>
-            {items.map((item) => (
-              <li key={item.name}>
+            {quote.lines.map((item) => (
+              <li key={`${item.productId}-${item.name}`}>
                 <span>{item.name}</span>
-                <b>{number(item.price)}</b>
+                <b>{toman(item.lineTotal)}</b>
               </li>
             ))}
           </ul>
           <div className="designer-total-row">
             <div>
-              <strong>
-                {number(total)} <small>تومان</small>
-              </strong>
-              <span>تخفیف بسته: ۵٪</span>
+              <strong>{toman(quote.total)}</strong>
+              <span>
+                جمع جزء {toman(quote.subtotal)} · تخفیف بسته {number(quote.discountPct)}٪
+              </span>
             </div>
-            <button type="button" onClick={addPackage}>
+            <button type="button" onClick={addPackage} disabled={!catalog.length}>
               {added ? (
                 <>
                   <Check size={17} /> افزوده شد
                 </>
               ) : (
                 <>
-                  <ShoppingBag size={17} /> افزودن بسته به سبد
+                  <ShoppingBag size={17} /> افزودن فاکتور به سبد
                 </>
               )}
             </button>
           </div>
           {added && (
             <p className="designer-success" role="status">
-              <Check size={14} /> بستهٔ {spaceType} با {number(cameraCount)} دوربین به سبد خرید اضافه شد.
+              <Check size={14} /> فاکتور {spaceType} با {number(cameraCount)} دوربین به سبد اضافه شد (اقلام واقعی کاتالوگ).
             </p>
           )}
         </aside>
