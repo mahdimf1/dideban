@@ -1,6 +1,7 @@
 services:
   web:
-    build: .
+    image: ghcr.io/mahdimf1/dideban:latest
+    pull_policy: always
     container_name: dideban
     restart: unless-stopped
     ports:
