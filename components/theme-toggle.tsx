@@ -1,23 +1,37 @@
 "use client"
 
-import { useEffect, useState } from "react"
+import { useCallback, useSyncExternalStore } from "react"
 import { Moon, Sun } from "lucide-react"
 
+function subscribe(onStoreChange: () => void) {
+  const observer = new MutationObserver(onStoreChange)
+  observer.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] })
+  window.addEventListener("storage", onStoreChange)
+  return () => {
+    observer.disconnect()
+    window.removeEventListener("storage", onStoreChange)
+  }
+}
+
+function getSnapshot() {
+  return document.documentElement.classList.contains("dark")
+}
+
+function getServerSnapshot() {
+  return false
+}
+
 export default function ThemeToggle({ compact = false }: { compact?: boolean }) {
-  const [isDark, setIsDark] = useState(false)
+  const isDark = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot)
 
-  useEffect(() => {
-    setIsDark(document.documentElement.classList.contains("dark"))
-  }, [])
-
-  function toggleTheme() {
+  const toggleTheme = useCallback(() => {
     const next = !document.documentElement.classList.contains("dark")
     document.documentElement.classList.toggle("dark", next)
     try {
+      // Explicit choice only — site default remains light when key is absent/light
       localStorage.setItem("theme", next ? "dark" : "light")
     } catch {}
-    setIsDark(next)
-  }
+  }, [])
 
   return (
     <button

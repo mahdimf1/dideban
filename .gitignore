@@ -33,3 +33,6 @@ graphify-out/cache/
 
 # local staging / extracts
 _incoming/
+
+docs/phase0/*.report.json
+docs/phase0/*.report.html

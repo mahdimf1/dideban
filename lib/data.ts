@@ -10,6 +10,8 @@ export type Product = {
   badge: string
   kind: ProductKind
   color: string
+  /** Optional real product photo; ProductArtwork falls back to CSS art when missing. */
+  image?: string
   specs: string
   rating: number
   reviews: number
@@ -19,6 +21,9 @@ export type Product = {
   details: [string, string][]
   desc: string
 }
+
+/** Optional demo photos by kind. Empty = CSS art fallback (faster LCP). */
+export const productKindImages: Partial<Record<ProductKind, string>> = {}
 
 export const featureFilters = ["رنگی در شب", "IP67", "میکروفون", "PoE", "4K", "هوش مصنوعی"]
 

@@ -1,11 +1,9 @@
 ﻿/** @type {import('next').NextConfig} */
 const nextConfig = {
   output: "standalone",
-  typescript: {
-    ignoreBuildErrors: true,
-  },
+  // Keep optimization on for LCP; standalone still works with the image optimizer in Node.
   images: {
-    unoptimized: true,
+    formats: ["image/avif", "image/webp"],
   },
 }
 

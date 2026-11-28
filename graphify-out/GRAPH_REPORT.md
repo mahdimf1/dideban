@@ -1,85 +1,88 @@
 # Graph Report - dideban  (2026-11-28)
 
 ## Corpus Check
-- 68 files · ~18,374 words
+- 87 files · ~65,107 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 4 file(s) not represented in the graph (top: (none) 4)
+- Unclassified: 6 file(s) not represented in the graph (top: (none) 4, .example 1, .server 1)
 
 ## Summary
-- 362 nodes · 732 edges · 19 communities (13 shown, 6 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
+- 443 nodes · 847 edges · 22 communities (18 shown, 4 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a32e4ecf`
+- Built from commit: `b49291e4`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - fa
-- store-chrome.tsx
+- next
 - package.json
-- react
+- format.ts
 - compilerOptions
 - components.json
-- StoreHeader
+- store-chrome.tsx
 - with
-- products-page.tsx
+- dependencies
 - web
-- CartContextValue
+- button.tsx
 - next.config.mjs
 - pnpm-workspace.yaml
 - postcss.config.mjs
-- app/layout.tsx
+- cart-provider.tsx
 - pull.sh
-- checkout-page.tsx
 - tools-page.tsx
-- Ctx
+- web
+- scripts
+- eslint.config.mjs
+- tokenize-css.mjs
+- checkout-page.tsx
 
 ## God Nodes (most connected - your core abstractions)
 1. `fa()` - 45 edges
-2. `StoreHeader()` - 32 edges
-3. `next` - 30 edges
+2. `next` - 33 edges
+3. `StoreHeader()` - 32 edges
 4. `StoreFooter()` - 29 edges
 5. `DataPage()` - 23 edges
 6. `react` - 23 edges
-7. `lucide-react` - 18 edges
+7. `lucide-react` - 22 edges
 8. `useCart()` - 16 edges
 9. `compilerOptions` - 16 edges
-10. `with` - 13 edges
+10. `ProductDetail()` - 13 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `AdminPage()` --calls--> `AdminDashboard()`  [EXTRACTED]
-  app/admin/page.tsx → components/admin-dashboard.tsx
-- `Page()` --calls--> `CartPage()`  [EXTRACTED]
-  app/cart/page.tsx → components/cart-page.tsx
-- `Page()` --calls--> `CheckoutPage()`  [EXTRACTED]
-  app/checkout/page.tsx → components/checkout-page.tsx
 - `Page()` --calls--> `ComparePage()`  [EXTRACTED]
   app/compare/page.tsx → components/compare-page.tsx
-- `Page()` --calls--> `ContactPage()`  [EXTRACTED]
-  app/contact/page.tsx → components/contact-page.tsx
+- `ComparePage()` --calls--> `fa()`  [EXTRACTED]
+  components/compare-page.tsx → lib/format.ts
+- `Page()` --calls--> `ProductDetail()`  [EXTRACTED]
+  app/products/[id]/page.tsx → components/product-detail.tsx
+- `ProductDetail()` --calls--> `fa()`  [EXTRACTED]
+  components/product-detail.tsx → lib/format.ts
+- `ProductDetail()` --calls--> `toman()`  [EXTRACTED]
+  components/product-detail.tsx → lib/format.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (19 total, 6 thin omitted)
+## Communities (22 total, 4 thin omitted)
 
 ### Community 0 - "fa"
-Cohesion: 0.09
-Nodes (38): Page(), Page(), Page(), wh, Page(), Page(), Page(), car (+30 more)
+Cohesion: 0.07
+Nodes (44): Page(), Page(), Page(), wh, Page(), Page(), Page(), car (+36 more)
 
-### Community 1 - "store-chrome.tsx"
-Cohesion: 0.09
-Nodes (29): metadata, Page(), HomePage(), Page(), CartContext, CartItem, COUPONS, useCart() (+21 more)
+### Community 1 - "next"
+Cohesion: 0.10
+Nodes (22): metadata, Page(), HomePage(), Page(), useCart(), ComparePage(), useCompare(), ProductArtwork() (+14 more)
 
 ### Community 2 - "package.json"
-Cohesion: 0.06
-Nodes (44): Button(), buttonVariants, cn(), dependencies, @base-ui/react@^1.5.0, class-variance-authority@^0.7.1, clsx@^2.1.1, lucide-react@^1.16.0 (+36 more)
+Cohesion: 0.12
+Nodes (23): devDependencies, eslint@^9.39.5, @eslint/eslintrc@^3.3.7, postcss@^8.5, tailwindcss@^4.3.3, @tailwindcss/postcss@^4.3.3, @types/node@^24, @types/react@^19 (+15 more)
 
-### Community 3 - "react"
-Cohesion: 0.10
-Nodes (19): AdminLayout(), AdminPage(), metadata, metadata, Page(), AdminDashboard(), chartData, orders (+11 more)
+### Community 3 - "format.ts"
+Cohesion: 0.15
+Nodes (14): AdminPage(), metadata, AdminDashboard(), chartData, orders, SalesChart(), ProductFeedback(), QA (+6 more)
 
 ### Community 4 - "compilerOptions"
 Cohesion: 0.11
@@ -89,51 +92,71 @@ Nodes (18): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModu
 Cohesion: 0.11
 Nodes (17): aliases, components, hooks, lib, ui, utils, iconLibrary, rsc (+9 more)
 
-### Community 6 - "StoreHeader"
-Cohesion: 0.09
-Nodes (21): metadata, Page(), metadata, Page(), metadata, Page(), Page(), NotFound() (+13 more)
+### Community 6 - "store-chrome.tsx"
+Cohesion: 0.06
+Nodes (37): AdminLayout(), metadata, Page(), metadata, Page(), metadata, Page(), Page() (+29 more)
 
 ### Community 7 - "with"
 Cohesion: 0.06
 Nodes (33): runs-on, steps, env, GH_TOKEN, IMAGE, jobs, build, name (+25 more)
 
-### Community 8 - "products-page.tsx"
-Cohesion: 0.32
-Nodes (6): metadata, Page(), ProductsPage(), sorts, categoryList, featureFilters
+### Community 8 - "dependencies"
+Cohesion: 0.17
+Nodes (12): dependencies, class-variance-authority@^0.7.1, lucide-react@^1.16.0, next@16.4.6, react@^19, react-dom@^19, shadcn@^4.11.0, tw-animate-css@^1.4.0 (+4 more)
 
 ### Community 9 - "web"
 Cohesion: 0.22
 Nodes (8): services, web, container_name, environment, image, ports, pull_policy, restart
 
-### Community 14 - "app/layout.tsx"
-Cohesion: 0.28
-Nodes (6): metadata, RootLayout(), vazir, viewport, CartProvider(), CompareProvider()
+### Community 10 - "button.tsx"
+Cohesion: 0.24
+Nodes (9): Button(), buttonVariants, cn(), @base-ui/react@^1.5.0, clsx@^2.1.1, tailwind-merge@^3.3.1, @base-ui/react, clsx (+1 more)
 
-### Community 16 - "checkout-page.tsx"
-Cohesion: 0.21
-Nodes (12): metadata, Page(), metadata, Page(), CartPage(), Summary(), FREE_SHIPPING_FROM, CheckoutPage() (+4 more)
+### Community 14 - "cart-provider.tsx"
+Cohesion: 0.06
+Nodes (29): metadata, RootLayout(), vazir, viewport, CartContext, CartContextValue, CartItem, CartProvider() (+21 more)
 
-### Community 17 - "tools-page.tsx"
+### Community 16 - "tools-page.tsx"
 Cohesion: 0.39
 Nodes (6): metadata, Page(), bitrates, Poe(), Storage(), ToolsPage()
 
+### Community 17 - "web"
+Cohesion: 0.15
+Nodes (12): NEXT_PUBLIC_SITE_URL, args, context, dockerfile, services, web, build, container_name (+4 more)
+
+### Community 18 - "scripts"
+Cohesion: 0.33
+Nodes (6): scripts, build, dev, lint, start, typecheck
+
+### Community 19 - "eslint.config.mjs"
+Cohesion: 0.40
+Nodes (3): config, eslint-config-next@^16.4.6, eslint-config-next
+
+### Community 20 - "tokenize-css.mjs"
+Cohesion: 0.07
+Nodes (21): css, end, sizes, start, admin, css, designerStart, head (+13 more)
+
+### Community 21 - "checkout-page.tsx"
+Cohesion: 0.21
+Nodes (12): metadata, Page(), metadata, Page(), CartPage(), Summary(), FREE_SHIPPING_FROM, CheckoutPage() (+4 more)
+
 ## Knowledge Gaps
-- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `next` connect `react` to `store-chrome.tsx`, `package.json`, `StoreHeader`, `products-page.tsx`, `app/layout.tsx`, `checkout-page.tsx`, `tools-page.tsx`?**
-  _High betweenness centrality (0.149) - this node is a cross-community bridge._
+- **Why does `next` connect `next` to `fa`, `package.json`, `format.ts`, `store-chrome.tsx`, `dependencies`, `cart-provider.tsx`, `tools-page.tsx`, `checkout-page.tsx`?**
+  _High betweenness centrality (0.123) - this node is a cross-community bridge._
 - **Should `fa` be split into smaller, more focused modules?**
-  _Cohesion score 0.09276018099547512 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `store-chrome.tsx` to `fa`, `package.json`, `react`, `StoreHeader`, `products-page.tsx`, `checkout-page.tsx`, `tools-page.tsx`?**
-  _High betweenness centrality (0.094) - this node is a cross-community bridge._
-- **Should `store-chrome.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.09013605442176871 - nodes in this community are weakly interconnected._
-- **Why does `fa()` connect `fa` to `store-chrome.tsx`, `react`, `StoreHeader`, `products-page.tsx`, `checkout-page.tsx`, `tools-page.tsx`?**
-  _High betweenness centrality (0.073) - this node is a cross-community bridge._
+  _Cohesion score 0.07364114552893045 - nodes in this community are weakly interconnected._
+- **Why does `react` connect `store-chrome.tsx` to `fa`, `next`, `package.json`, `format.ts`, `dependencies`, `cart-provider.tsx`, `tools-page.tsx`, `checkout-page.tsx`?**
+  _High betweenness centrality (0.095) - this node is a cross-community bridge._
+- **Should `next` be split into smaller, more focused modules?**
+  _Cohesion score 0.10188261351052048 - nodes in this community are weakly interconnected._
+- **Why does `fa()` connect `fa` to `next`, `format.ts`, `store-chrome.tsx`, `tools-page.tsx`, `checkout-page.tsx`?**
+  _High betweenness centrality (0.055) - this node is a cross-community bridge._
 - **Should `package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.06105457909343201 - nodes in this community are weakly interconnected._
-- **Should `react` be split into smaller, more focused modules?**
-  _Cohesion score 0.0967741935483871 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11594202898550725 - nodes in this community are weakly interconnected._
+- **Should `compilerOptions` be split into smaller, more focused modules?**
+  _Cohesion score 0.10526315789473684 - nodes in this community are weakly interconnected._

@@ -45,7 +45,7 @@ export default function ProductDetail({ product }: { product: Product }) {
         <nav className="pg-crumbs" aria-label="مسیر"><Link href="/">خانه</Link> / <Link href="/products">محصولات</Link> / <Link href={`/products?cat=${encodeURIComponent(product.category)}`}>{product.category}</Link></nav>
         <div className="pd-grid">
           <div className="pd-media">
-            <div className="pd-art"><ProductArtwork kind={product.kind} tone={product.color} /></div>
+            <div className="pd-art"><ProductArtwork kind={product.kind} tone={product.color} image={product.image} alt={product.name} /></div>
             {isCamera && (<><h2 className="pd-sub">مقایسه تصویر روز و شب</h2><DayNight /></>)}
           </div>
           <div className="pd-buy">

@@ -1,6 +1,6 @@
 "use client"
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react"
+import { createContext, useCallback, useContext, useMemo, useSyncExternalStore } from "react"
 
 export type CartItem = { id: string; name: string; price: number; qty: number; kind?: string }
 
@@ -23,55 +23,88 @@ type CartContextValue = {
 const CartContext = createContext<CartContextValue | null>(null)
 const KEY = "didban-cart"
 
+type StoredCart = { items: CartItem[]; coupon: string }
+const EMPTY: StoredCart = { items: [], coupon: "" }
+
+function parseCart(raw: string | null): StoredCart {
+  if (!raw) return EMPTY
+  try {
+    const data = JSON.parse(raw) as { items?: unknown; coupon?: unknown }
+    return {
+      items: Array.isArray(data.items) ? (data.items as CartItem[]) : [],
+      coupon: typeof data.coupon === "string" ? data.coupon : "",
+    }
+  } catch {
+    return EMPTY
+  }
+}
+
+const listeners = new Set<() => void>()
+
+function emit() {
+  for (const listener of listeners) listener()
+}
+
+function subscribe(onStoreChange: () => void) {
+  listeners.add(onStoreChange)
+  window.addEventListener("storage", onStoreChange)
+  return () => {
+    listeners.delete(onStoreChange)
+    window.removeEventListener("storage", onStoreChange)
+  }
+}
+
+function getSnapshot() {
+  return localStorage.getItem(KEY)
+}
+
+function getServerSnapshot() {
+  return null
+}
+
+function writeCart(next: StoredCart) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(next))
+  } catch {}
+  emit()
+}
+
 export function CartProvider({ children }: { children: React.ReactNode }) {
-  const [items, setItems] = useState<CartItem[]>([])
-  const [coupon, setCoupon] = useState("")
-  const [ready, setReady] = useState(false)
-
-  useEffect(() => {
-    try {
-      const raw = localStorage.getItem(KEY)
-      if (raw) {
-        const data = JSON.parse(raw)
-        if (Array.isArray(data.items)) setItems(data.items)
-        if (typeof data.coupon === "string") setCoupon(data.coupon)
-      }
-    } catch {}
-    setReady(true)
-  }, [])
-
-  useEffect(() => {
-    if (!ready) return
-    try {
-      localStorage.setItem(KEY, JSON.stringify({ items, coupon }))
-    } catch {}
-  }, [items, coupon, ready])
+  const raw = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot)
+  const { items, coupon } = useMemo(() => parseCart(raw), [raw])
 
   const add = useCallback((item: Omit<CartItem, "qty">, qty = 1) => {
-    setItems((prev) => {
-      const found = prev.find((i) => i.id === item.id)
-      if (found) return prev.map((i) => (i.id === item.id ? { ...i, qty: Math.min(i.qty + qty, 99) } : i))
-      return [...prev, { ...item, qty }]
-    })
+    const current = parseCart(localStorage.getItem(KEY))
+    const found = current.items.find((i) => i.id === item.id)
+    const nextItems = found
+      ? current.items.map((i) => (i.id === item.id ? { ...i, qty: Math.min(i.qty + qty, 99) } : i))
+      : [...current.items, { ...item, qty }]
+    writeCart({ ...current, items: nextItems })
   }, [])
 
   const setQty = useCallback((id: string, qty: number) => {
-    setItems((prev) => prev.map((i) => (i.id === id ? { ...i, qty: Math.max(1, Math.min(qty, 99)) } : i)))
+    const current = parseCart(localStorage.getItem(KEY))
+    writeCart({
+      ...current,
+      items: current.items.map((i) => (i.id === id ? { ...i, qty: Math.max(1, Math.min(qty, 99)) } : i)),
+    })
   }, [])
 
-  const remove = useCallback((id: string) => setItems((prev) => prev.filter((i) => i.id !== id)), [])
+  const remove = useCallback((id: string) => {
+    const current = parseCart(localStorage.getItem(KEY))
+    writeCart({ ...current, items: current.items.filter((i) => i.id !== id) })
+  }, [])
+
   const clear = useCallback(() => {
-    setItems([])
-    setCoupon("")
+    writeCart(EMPTY)
   }, [])
 
   const applyCoupon = useCallback((code: string) => {
     const c = code.trim().toUpperCase()
-    if (c in COUPONS) {
-      setCoupon(c)
-      return true
-    }
-    return false
+    if (!(c in COUPONS)) return false
+    const current = parseCart(localStorage.getItem(KEY))
+    writeCart({ ...current, coupon: c })
+    return true
   }, [])
 
   const value = useMemo<CartContextValue>(() => {

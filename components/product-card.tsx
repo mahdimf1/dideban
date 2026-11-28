@@ -18,7 +18,7 @@ export function ProductCard({ product }: { product: Product }) {
   return (
     <article className="store-product-card">
       <div className="product-visual">
-        <Link href={href} aria-label={product.name}><ProductArtwork kind={product.kind} tone={product.color} /></Link>
+        <Link href={href} aria-label={product.name}><ProductArtwork kind={product.kind} tone={product.color} image={product.image} alt={product.name} /></Link>
         <span className={`product-badge ${product.badge.includes("تخفیف") ? "discount-badge" : ""}`}>{product.badge}</span>
         <button className={`favorite-button ${saved ? "is-saved" : ""}`} aria-label={saved ? "حذف از علاقه‌مندی‌ها" : "افزودن به علاقه‌مندی‌ها"} aria-pressed={saved} onClick={() => setSaved(!saved)}>
           <Heart size={17} fill={saved ? "currentColor" : "none"} />

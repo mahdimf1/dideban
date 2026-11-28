@@ -48,7 +48,7 @@ export default function ComparePage() {
                   {list.map((p) => (
                     <th key={p.id} scope="col">
                       <button type="button" className="cart-del cmp-x" aria-label={`حذف ${p.name} از مقایسه`} onClick={() => remove(p.id)}><X size={16} /></button>
-                      <div className="cmp-art"><ProductArtwork kind={p.kind} tone={p.color} /></div>
+                      <div className="cmp-art"><ProductArtwork kind={p.kind} tone={p.color} image={p.image} alt={p.name} /></div>
                       <Link href={`/products/${p.id}`}>{p.name}</Link>
                       <button type="button" className="btn-primary cmp-add" onClick={() => add({ id: `p-${p.id}`, name: p.name, price: p.price })}><ShoppingCart size={15} /> افزودن به سبد</button>
                     </th>

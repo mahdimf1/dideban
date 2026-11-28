@@ -1,16 +1,14 @@
 "use client"
 
-import { useEffect, useMemo, useState } from "react"
+import { useMemo, useState } from "react"
 import Link from "next/link"
 import TodayLabel from "@/components/today-label"
 import { persianDate } from "@/lib/format"
-import ThemeToggle from "@/components/theme-toggle"
 import {
-  Activity, AlertTriangle, ArrowDownLeft, ArrowLeft, ArrowUpLeft, ArrowUpRight,
-  Bell, Boxes, CalendarDays, Camera, Check, ChevronDown, CircleHelp, ClipboardList,
-  CreditCard, Download, FileText, Headphones, LayoutDashboard, LifeBuoy, Menu,
-  MoreHorizontal, Package, Plus, Search, Settings2, Shield, ShoppingBag, ShoppingCart,
-  Truck, Users, Wallet, X,
+  Activity, AlertTriangle, ArrowDownLeft, ArrowLeft, ArrowUpRight,
+  Boxes, CalendarDays, Camera, Check, ChevronDown, CircleHelp,
+  Download, MoreHorizontal, Package, Plus, Search, ShoppingBag, ShoppingCart,
+  Truck, Users, Wallet,
 } from "lucide-react"
 
 const orders = [
@@ -24,16 +22,17 @@ const chartData = [32, 39, 35, 48, 42, 58, 52, 61, 55, 72, 63, 82, 70, 88, 76, 9
 
 function SalesChart({ range }: { range: string }) {
   const data = range === "۷ روز گذشته" ? chartData.slice(-7) : chartData
-  const [labels, setLabels] = useState<string[]>([])
-  useEffect(() => {
+  // Fixed anchor keeps render pure (demo chart); labels stay Persian calendar.
+  const labels = useMemo(() => {
     const day = 86_400_000
+    const anchor = Date.UTC(2026, 10, 28, 12, 0, 0)
     const n = data.length
     const idx = [0, 1, 2, 3, 4, 5, 6].map((i) => Math.round((i / 6) * (n - 1)))
-    setLabels(idx.map((i) => persianDate(new Date(Date.now() - (n - 1 - i) * day), { day: "numeric", month: "long" })))
+    return idx.map((i) => persianDate(new Date(anchor - (n - 1 - i) * day), { day: "numeric", month: "long" }))
   }, [data.length])
   const points = data.map((value, index) => `${(index / (data.length - 1)) * 800},${150 - value * 1.28}`).join(" ")
   const area = `0,150 ${points} 800,150`
-  return <div className="chart-wrap"><div className="chart-y-labels"><span>۱۲۰ میلیون</span><span>۹۰</span><span>۶۰</span><span>۳۰</span><span>۰</span></div><div className="chart-main"><svg className="sales-chart" viewBox="0 0 800 160" preserveAspectRatio="none" role="img" aria-label="نمودار روند فروش"><defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stopColor="#1769ff" stopOpacity=".18"/><stop offset="100%" stopColor="#1769ff" stopOpacity="0"/></linearGradient></defs>{[0, 37.5, 75, 112.5, 150].map(y => <line key={y} x1="0" y1={y} x2="800" y2={y} className="chart-grid" strokeDasharray="3 5" vectorEffect="non-scaling-stroke"/>)}<polygon points={area} fill="url(#chartFill)"/><polyline points={points} fill="none" stroke="#1769ff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/></svg><div className="chart-x-labels">{labels.map((l, i) => <span key={i}>{l}</span>)}</div></div></div>
+  return <div className="chart-wrap"><div className="chart-y-labels"><span>۱۲۰ میلیون</span><span>۹۰</span><span>۶۰</span><span>۳۰</span><span>۰</span></div><div className="chart-main"><svg className="sales-chart" viewBox="0 0 800 160" preserveAspectRatio="none" role="img" aria-label="نمودار روند فروش"><defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stopColor="#1769ff" stopOpacity=".18"/><stop offset="100%" stopColor="#1769ff" stopOpacity="0"/></linearGradient></defs>{[0, 37.5, 75, 112.5, 150].map(y => <line key={y} x1="0" y1={y} x2="800" y2={y} className="chart-grid" strokeDasharray="3 5" vectorEffect="non-scaling-stroke"/>)}<polygon points={area} fill="url(#chartFill)"/><polyline points={points} fill="none" stroke="#1769ff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/></svg><div className="chart-x-labels" suppressHydrationWarning>{labels.map((l, i) => <span key={i}>{l}</span>)}</div></div></div>
 }
 
 export default function AdminDashboard() {

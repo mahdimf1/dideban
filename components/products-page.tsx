@@ -1,6 +1,7 @@
 "use client"
 
 import { useMemo, useState } from "react"
+import Link from "next/link"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
 import { ProductCard } from "@/components/product-card"
 import { categoryList, featureFilters, products } from "@/lib/data"
@@ -46,7 +47,7 @@ export default function ProductsPage({ initialQuery = "", initialCategory = "" }
     <main className="storefront" dir="rtl">
       <StoreHeader search={query} onSearch={setQuery} />
       <div className="pg-wrap">
-        <nav className="pg-crumbs" aria-label="مسیر"><a href="/">خانه</a> / <span>محصولات</span></nav>
+        <nav className="pg-crumbs" aria-label="مسیر"><Link href="/">خانه</Link> / <span>محصولات</span></nav>
         <div className="pg-head">
           <h1 className="pg-title">محصولات</h1>
           <label className="pg-sort">مرتب‌سازی
