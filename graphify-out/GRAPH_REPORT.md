@@ -1,17 +1,17 @@
 # Graph Report - dideban  (2026-11-28)
 
 ## Corpus Check
-- 51 files · ~15,136 words
+- 51 files · ~15,199 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 4)
 
 ## Summary
-- 297 nodes · 569 edges · 16 communities (11 shown, 5 thin omitted)
+- 300 nodes · 572 edges · 16 communities (11 shown, 5 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f314318f`
+- Built from commit: `ab9d191c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -19,12 +19,12 @@
 - fa
 - store-chrome.tsx
 - package.json
-- admin-dashboard.tsx
+- react
 - compilerOptions
 - components.json
-- next
+- install-page.tsx
 - with
-- product-detail.tsx
+- products-page.tsx
 - web
 - CartContextValue
 - next.config.mjs
@@ -68,15 +68,15 @@ Nodes (38): Page(), Page(), Page(), wh, Page(), Page(), Page(), car (+30 more)
 
 ### Community 1 - "store-chrome.tsx"
 Cohesion: 0.09
-Nodes (33): AdminLayout(), metadata, Page(), metadata, Page(), HomePage(), AdminShell(), all (+25 more)
+Nodes (37): metadata, Page(), metadata, Page(), HomePage(), Page(), metadata, Page() (+29 more)
 
 ### Community 2 - "package.json"
 Cohesion: 0.06
 Nodes (44): Button(), buttonVariants, cn(), dependencies, @base-ui/react@^1.5.0, class-variance-authority@^0.7.1, clsx@^2.1.1, lucide-react@^1.16.0 (+36 more)
 
-### Community 3 - "admin-dashboard.tsx"
-Cohesion: 0.33
-Nodes (8): AdminPage(), metadata, AdminDashboard(), chartData, orders, SalesChart(), TodayLabel(), persianDate()
+### Community 3 - "react"
+Cohesion: 0.15
+Nodes (15): AdminLayout(), AdminPage(), metadata, AdminDashboard(), chartData, orders, SalesChart(), AdminShell() (+7 more)
 
 ### Community 4 - "compilerOptions"
 Cohesion: 0.11
@@ -86,17 +86,17 @@ Nodes (18): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModu
 Cohesion: 0.11
 Nodes (17): aliases, components, hooks, lib, ui, utils, iconLibrary, rsc (+9 more)
 
-### Community 6 - "next"
-Cohesion: 0.21
-Nodes (10): metadata, Page(), metadata, Page(), InstallPage(), bitrates, Poe(), Storage() (+2 more)
+### Community 6 - "install-page.tsx"
+Cohesion: 0.28
+Nodes (6): metadata, Page(), cities, InstallPage(), services, steps
 
 ### Community 7 - "with"
-Cohesion: 0.07
-Nodes (29): runs-on, steps, env, IMAGE, jobs, build, name, on (+21 more)
+Cohesion: 0.06
+Nodes (32): runs-on, steps, env, GH_TOKEN, IMAGE, jobs, build, name (+24 more)
 
-### Community 8 - "product-detail.tsx"
-Cohesion: 0.16
-Nodes (13): Page(), metadata, Page(), ProductArtwork(), ProductCard(), DayNight(), ProductDetail(), ProductsPage() (+5 more)
+### Community 8 - "products-page.tsx"
+Cohesion: 0.32
+Nodes (6): metadata, Page(), ProductsPage(), sorts, categoryList, featureFilters
 
 ### Community 9 - "web"
 Cohesion: 0.22
@@ -112,17 +112,17 @@ Nodes (5): metadata, RootLayout(), vazir, viewport, CartProvider()
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `next` connect `next` to `store-chrome.tsx`, `package.json`, `admin-dashboard.tsx`, `product-detail.tsx`, `app/layout.tsx`?**
-  _High betweenness centrality (0.111) - this node is a cross-community bridge._
+- **Why does `next` connect `store-chrome.tsx` to `package.json`, `react`, `install-page.tsx`, `products-page.tsx`, `app/layout.tsx`?**
+  _High betweenness centrality (0.109) - this node is a cross-community bridge._
 - **Should `fa` be split into smaller, more focused modules?**
   _Cohesion score 0.09276018099547512 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `store-chrome.tsx` to `fa`, `package.json`, `admin-dashboard.tsx`, `next`, `product-detail.tsx`?**
-  _High betweenness centrality (0.097) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `fa`, `store-chrome.tsx`, `package.json`, `install-page.tsx`, `products-page.tsx`?**
+  _High betweenness centrality (0.095) - this node is a cross-community bridge._
 - **Should `store-chrome.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.09061224489795919 - nodes in this community are weakly interconnected._
-- **Why does `fa()` connect `fa` to `product-detail.tsx`, `store-chrome.tsx`, `next`?**
-  _High betweenness centrality (0.061) - this node is a cross-community bridge._
+  _Cohesion score 0.09220779220779221 - nodes in this community are weakly interconnected._
+- **Why does `fa()` connect `fa` to `products-page.tsx`, `store-chrome.tsx`?**
+  _High betweenness centrality (0.060) - this node is a cross-community bridge._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.06105457909343201 - nodes in this community are weakly interconnected._
-- **Should `compilerOptions` be split into smaller, more focused modules?**
-  _Cohesion score 0.10526315789473684 - nodes in this community are weakly interconnected._
+- **Should `react` be split into smaller, more focused modules?**
+  _Cohesion score 0.14855072463768115 - nodes in this community are weakly interconnected._
