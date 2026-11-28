@@ -6,6 +6,7 @@ import { Check, Minus, Plus, ShieldCheck, ShoppingCart, Truck } from "lucide-rea
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
 import { ProductArtwork } from "@/components/product-art"
 import { ProductCard } from "@/components/product-card"
+import ProductFeedback from "@/components/product-feedback"
 import { useCart } from "@/components/cart-provider"
 import { fa, toman } from "@/lib/format"
 import { products, type Product } from "@/lib/data"
@@ -81,6 +82,8 @@ export default function ProductDetail({ product }: { product: Product }) {
             {product.details.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}
           </tbody></table>
         </section>
+        <h2 className="pd-sub">نظرات و پرسش‌ها</h2>
+        <ProductFeedback />
         {related.length > 0 && (
           <section>
             <h2 className="pd-sub">محصولات مرتبط</h2>

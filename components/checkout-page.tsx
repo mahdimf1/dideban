@@ -43,7 +43,12 @@ export default function CheckoutPage() {
     if (pay === "cod" && f.province !== "تهران") er.pay = "پرداخت در محل فقط برای تهران فعال است."
     setErrors(er)
     if (Object.keys(er).length) return
-    setOrder({ code: `DB-${Math.floor(100000 + Math.random() * 900000)}`, total: subtotal - discount + shipPrice })
+    const created = { code: `DB-${Math.floor(100000 + Math.random() * 900000)}`, total: subtotal - discount + shipPrice }
+    try {
+      const prev = JSON.parse(localStorage.getItem("didban-orders") ?? "[]")
+      localStorage.setItem("didban-orders", JSON.stringify([{ ...created, at: Date.now() }, ...(Array.isArray(prev) ? prev : [])].slice(0, 20)))
+    } catch {}
+    setOrder(created)
     clear()
   }
 

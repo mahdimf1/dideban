@@ -5,7 +5,7 @@
   "3": "react",
   "4": "compilerOptions",
   "5": "components.json",
-  "6": "install-page.tsx",
+  "6": "StoreHeader",
   "7": "with",
   "8": "products-page.tsx",
   "9": "web",
@@ -14,5 +14,8 @@
   "12": "pnpm-workspace.yaml",
   "13": "postcss.config.mjs",
   "14": "app/layout.tsx",
-  "15": "pull.sh"
+  "15": "pull.sh",
+  "16": "checkout-page.tsx",
+  "17": "tools-page.tsx",
+  "18": "Ctx"
 }

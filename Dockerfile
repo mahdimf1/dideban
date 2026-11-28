@@ -10,6 +10,8 @@ RUN corepack enable && corepack prepare pnpm@12.3.4 --activate
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
+ARG NEXT_PUBLIC_SITE_URL=http://37.152.183.66:3000
+ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL
 RUN pnpm build
 
 FROM node:22-alpine AS runner

@@ -2,7 +2,8 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { Heart, ShoppingCart } from "lucide-react"
+import { Heart, Scale, ShoppingCart } from "lucide-react"
+import { useCompare } from "@/components/compare-provider"
 import { ProductArtwork } from "@/components/product-art"
 import { useCart } from "@/components/cart-provider"
 import { fa } from "@/lib/format"
@@ -11,6 +12,8 @@ import type { Product } from "@/lib/data"
 export function ProductCard({ product }: { product: Product }) {
   const [saved, setSaved] = useState(false)
   const { add } = useCart()
+  const compare = useCompare()
+  const inCompare = compare.has(product.id)
   const href = `/products/${product.id}`
   return (
     <article className="store-product-card">
@@ -35,6 +38,9 @@ export function ProductCard({ product }: { product: Product }) {
             <ShoppingCart size={17} />
           </button>
         </div>
+        <button type="button" className={`compare-toggle ${inCompare ? "on" : ""}`} aria-pressed={inCompare} disabled={!inCompare && compare.full} onClick={() => compare.toggle(product.id)} title={!inCompare && compare.full ? "حداکثر ۴ کالا قابل مقایسه است" : undefined}>
+          <Scale size={14} /> {inCompare ? "در فهرست مقایسه" : "افزودن به مقایسه"}
+        </button>
       </div>
     </article>
   )

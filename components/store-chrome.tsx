@@ -12,7 +12,9 @@ const links = [
   { href: "/", label: "خانه" },
   { href: "/products", label: "محصولات" },
   { href: "/#designer", label: "طراح سیستم" },
-  { href: "/tools", label: "ابزارهای محاسبه" },
+  { href: "/tools", label: "ابزارها" },
+  { href: "/compare", label: "مقایسه" },
+  { href: "/learn", label: "آموزش" },
   { href: "/install", label: "رزرو نصب" },
 ]
 
@@ -97,6 +99,9 @@ export function StoreFooter() {
         <Link href="/#designer">طراحی سیستم نظارتی</Link>
         <Link href="/tools">ابزارهای محاسبه</Link>
         <Link href="/install">رزرو نصب</Link>
+        <Link href="/track">پیگیری سفارش</Link>
+        <Link href="/partner">همکاری و خرید سازمانی</Link>
+        <Link href="/contact">تماس با ما</Link>
         <Link href="/admin">ورود مدیران</Link>
       </div>
       <div className="footer-contact">

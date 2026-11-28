@@ -29,3 +29,6 @@ next-env.d.ts
 
 # graphify (keep graph.json + GRAPH_REPORT.md; ignore rebuild cache)
 graphify-out/cache/
+
+# local staging / extracts
+_incoming/
