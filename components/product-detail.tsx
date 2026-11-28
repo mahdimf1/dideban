@@ -33,7 +33,7 @@ export default function ProductDetail({ product }: { product: Product }) {
   const related = products.filter((p) => p.id !== product.id && (p.category === product.category || p.kind === product.kind)).slice(0, 4)
 
   function addToCart() {
-    add({ id: `p-${product.id}`, name: product.name, price: product.price }, qty)
+    add({ id: String(product.id), name: product.name, price: product.price }, qty)
     setDone(true)
     setTimeout(() => setDone(false), 2200)
   }

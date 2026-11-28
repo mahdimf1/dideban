@@ -15,10 +15,13 @@
   "13": "postcss.config.mjs",
   "14": "cart-provider.tsx",
   "15": "pull.sh",
-  "16": "tools-page.tsx",
+  "16": "cart-provider.tsx",
   "17": "web",
   "18": "scripts",
   "19": "eslint.config.mjs",
   "20": "tokenize-css.mjs",
-  "21": "checkout-page.tsx"
+  "21": "auth.ts",
+  "22": "admin-shell.tsx",
+  "23": "smoke-api.mjs",
+  "24": "catalog.ts"
 }

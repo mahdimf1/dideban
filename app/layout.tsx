@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next"
 import { Vazirmatn } from "next/font/google"
+import { AuthProvider } from "@/components/auth-provider"
 import { CartProvider } from "@/components/cart-provider"
 import { CompareProvider } from "@/components/compare-provider"
 import "./globals.css"
@@ -27,7 +28,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="antialiased">
-        <CartProvider><CompareProvider>{children}</CompareProvider></CartProvider>
+        <AuthProvider>
+          <CartProvider>
+            <CompareProvider>{children}</CompareProvider>
+          </CartProvider>
+        </AuthProvider>
       </body>
     </html>
   )

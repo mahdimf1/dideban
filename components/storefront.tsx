@@ -3,14 +3,14 @@
 import { useMemo, useState } from "react"
 import { useCart } from "@/components/cart-provider"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
-import { products } from "@/lib/data"
+import type { Product } from "@/lib/data"
 import { StoreHero } from "@/components/storefront/hero"
 import { SystemDesigner } from "@/components/storefront/designer"
 import { StoreCategories } from "@/components/storefront/categories"
 import { StoreFeatured } from "@/components/storefront/featured"
 import { StoreServices } from "@/components/storefront/services"
 
-export default function Storefront() {
+export default function Storefront({ products }: { products: Product[] }) {
   const { add } = useCart()
   const [category, setCategory] = useState("همه محصولات")
   const [search, setSearch] = useState("")
@@ -21,7 +21,7 @@ export default function Storefront() {
           (category === "همه محصولات" || product.category === category) &&
           `${product.name} ${product.category} ${product.specs}`.toLowerCase().includes(search.trim().toLowerCase()),
       ),
-    [category, search],
+    [products, category, search],
   )
 
   return (

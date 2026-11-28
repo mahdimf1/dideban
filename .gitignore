@@ -34,5 +34,8 @@ graphify-out/cache/
 # local staging / extracts
 _incoming/
 
+# phase-1 sqlite
+/data/
+
 docs/phase0/*.report.json
 docs/phase0/*.report.html

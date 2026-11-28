@@ -34,7 +34,7 @@ export function ProductCard({ product }: { product: Product }) {
             <strong>{fa(product.price)}</strong><span>تومان</span>
             {product.oldPrice && <del>{fa(product.oldPrice)}</del>}
           </div>
-          <button className="add-cart-button" aria-label={`افزودن ${product.name} به سبد خرید`} onClick={() => add({ id: `p-${product.id}`, name: product.name, price: product.price })}>
+          <button className="add-cart-button" aria-label={`افزودن ${product.name} به سبد خرید`} onClick={() => add({ id: String(product.id), name: product.name, price: product.price })}>
             <ShoppingCart size={17} />
           </button>
         </div>

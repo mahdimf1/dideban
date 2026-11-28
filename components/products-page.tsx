@@ -4,7 +4,7 @@ import { useMemo, useState } from "react"
 import Link from "next/link"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
 import { ProductCard } from "@/components/product-card"
-import { categoryList, featureFilters, products } from "@/lib/data"
+import { categoryList, featureFilters, type Product } from "@/lib/data"
 import { fa } from "@/lib/format"
 
 const sorts = [
@@ -14,7 +14,15 @@ const sorts = [
   { v: "rating", l: "بیشترین امتیاز" },
 ]
 
-export default function ProductsPage({ initialQuery = "", initialCategory = "" }: { initialQuery?: string; initialCategory?: string }) {
+export default function ProductsPage({
+  products,
+  initialQuery = "",
+  initialCategory = "",
+}: {
+  products: Product[]
+  initialQuery?: string
+  initialCategory?: string
+}) {
   const [query, setQuery] = useState(initialQuery)
   const [cats, setCats] = useState<string[]>(initialCategory ? [initialCategory] : [])
   const [feats, setFeats] = useState<string[]>([])
@@ -41,7 +49,7 @@ export default function ProductsPage({ initialQuery = "", initialCategory = "" }
       rating: (a: typeof list[number], b: typeof list[number]) => b.rating - a.rating,
     }[sort as "popular"]
     return [...list].sort(by)
-  }, [query, cats, feats, max, inStock, sort])
+  }, [products, query, cats, feats, max, inStock, sort])
 
   return (
     <main className="storefront" dir="rtl">

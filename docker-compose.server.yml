@@ -14,3 +14,12 @@
       - NODE_ENV=production
       - PORT=3000
       - HOSTNAME=0.0.0.0
+      - DATA_DIR=/app/data
+      - AUTH_SECRET=${AUTH_SECRET:-change-me-in-production-please}
+      - SEED_ADMIN_EMAIL=${SEED_ADMIN_EMAIL:-admin@dideban.local}
+      - SEED_ADMIN_PASSWORD=${SEED_ADMIN_PASSWORD:-ChangeMeAdmin1!}
+    volumes:
+      - dideban-data:/app/data
+
+volumes:
+  dideban-data:

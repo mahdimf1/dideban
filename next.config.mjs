@@ -5,6 +5,8 @@ const nextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  // node:sqlite is Node built-in; keep it out of the bundler.
+  serverExternalPackages: [],
 }
 
 export default nextConfig

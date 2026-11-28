@@ -21,6 +21,7 @@ type CartContextValue = {
 }
 
 const CartContext = createContext<CartContextValue | null>(null)
+// shortcut: guest cart stays in localStorage until checkout posts to /api/orders
 const KEY = "didban-cart"
 
 type StoredCart = { items: CartItem[]; coupon: string }

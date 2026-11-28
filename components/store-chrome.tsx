@@ -5,6 +5,7 @@ import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
 import { ArrowLeft, BadgeCheck, Headphones, Menu, Search, ShieldCheck, ShoppingBag, Sparkles, Truck, X } from "lucide-react"
 import ThemeToggle from "@/components/theme-toggle"
+import { useAuth } from "@/components/auth-provider"
 import { useCart } from "@/components/cart-provider"
 import { fa } from "@/lib/format"
 
@@ -24,6 +25,7 @@ export function StoreHeader({ search, onSearch }: { search?: string; onSearch?: 
   const pathname = usePathname()
   const router = useRouter()
   const { count } = useCart()
+  const { user } = useAuth()
   const value = onSearch ? (search ?? "") : local
 
   return (
@@ -58,6 +60,9 @@ export function StoreHeader({ search, onSearch }: { search?: string; onSearch?: 
             <input value={value} onChange={(e) => (onSearch ? onSearch(e.target.value) : setLocal(e.target.value))} placeholder="دنبال چه چیزی می‌گردید؟" aria-label="جستجوی محصولات" />
           </form>
           <ThemeToggle compact />
+          <Link href="/account" className="store-cart" aria-label={user ? `حساب ${user.email}` : "ورود یا ثبت‌نام"}>
+            <span>{user ? "حساب" : "ورود"}</span>
+          </Link>
           <Link href="/cart" className="store-cart" aria-label={`سبد خرید، ${fa(count)} کالا`}>
             <ShoppingBag size={19} />
             <span>سبد خرید</span>
