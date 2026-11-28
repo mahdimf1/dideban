@@ -1,0 +1,16 @@
+﻿services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.server
+      args:
+        NEXT_PUBLIC_SITE_URL: http://37.152.183.66:3000
+    image: dideban-web:latest
+    container_name: dideban
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOSTNAME=0.0.0.0
