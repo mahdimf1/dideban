@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:server": "node scripts/test-pricing-db-auth.cjs && node scripts/test-orders.cjs && node scripts/test-lifecycle.cjs && node scripts/test-catalog.cjs && node scripts/test-sessions.cjs && node scripts/test-modules.cjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",

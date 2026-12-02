@@ -2,15 +2,20 @@
 
 import { useState } from "react"
 import { BadgePercent, CheckCircle2, FileText, Landmark } from "lucide-react"
+import Link from "next/link"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
+import { useAuth } from "@/components/auth-provider"
+import { apiSend } from "@/lib/client-api"
+import { PARTNER_DISCOUNT } from "@/lib/pricing"
 
 const perks = [
-  { icon: BadgePercent, t: "قیمت ویژه همکاران", d: "تعرفهٔ جداگانه با تخفیف پلکانی بر اساس حجم خرید." },
+  { icon: BadgePercent, t: "قیمت ویژه همکاران", d: `${Math.round(PARTNER_DISCOUNT * 100)} درصد تخفیف همکاری روی همهٔ سفارش‌ها پس از تأیید حساب.` },
   { icon: FileText, t: "پیش‌فاکتور رسمی", d: "صدور سریع پیش‌فاکتور و فاکتور رسمی با مالیات." },
   { icon: Landmark, t: "خرید اعتباری", d: "امکان خرید اعتباری و چک پس از تأیید حساب." },
 ]
 
 export default function PartnerPage() {
+  const { user } = useAuth()
   const [f, setF] = useState({ company: "", name: "", phone: "", type: "نصاب و پیمانکار" })
   const [err, setErr] = useState<Record<string, string>>({})
   const [done, setDone] = useState(false)
@@ -22,7 +27,10 @@ export default function PartnerPage() {
     if (f.name.trim().length < 3) er.name = "نام را وارد کنید."
     if (!/^09\d{9}$/.test(f.phone.replace(/[۰-۹]/g, (d) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))))) er.phone = "شماره موبایل معتبر نیست."
     setErr(er)
-    if (!Object.keys(er).length) setDone(true)
+    if (Object.keys(er).length) return
+    apiSend("POST", "/api/partner-requests", { company: f.company, name: f.name, phone: f.phone, kind: f.type })
+      .then(() => setDone(true))
+      .catch((err: Error) => setErr({ name: err.message }))
   }
 
   return (
@@ -33,7 +41,9 @@ export default function PartnerPage() {
         <p className="pg-lead">اگر نصاب، پیمانکار، فروشنده یا شرکت هستید، حساب همکار بگیرید.</p>
         <div className="learn-grid">{perks.map(({ icon: I, t, d }) => <div key={t} className="learn-card"><I size={26} /><h2>{t}</h2><p>{d}</p></div>)}</div>
         {done ? (
-          <div className="pg-done" role="status"><CheckCircle2 size={48} /><h2>درخواست شما ثبت شد</h2><p className="pg-note">پس از بررسی، کارشناس فروش با شما تماس می‌گیرد. (نمایشی)</p></div>
+          <div className="pg-done" role="status"><CheckCircle2 size={48} /><h2>درخواست شما ثبت شد</h2><p className="pg-note">پس از بررسی، کارشناس فروش با شما تماس می‌گیرد.</p></div>
+        ) : !user ? (
+          <p className="pg-note"><Link href="/account?next=/partner">وارد حساب خود شوید</Link> تا درخواست همکاری ثبت کنید.</p>
         ) : (
           <form className="fm-card partner-form" onSubmit={submit} noValidate>
             <legend>درخواست حساب همکار</legend>

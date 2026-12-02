@@ -1,16 +1,19 @@
 "use client"
 
 import { createContext, useCallback, useContext, useMemo, useSyncExternalStore } from "react"
+import { COUPONS, FREE_SHIPPING_FROM, bundleDiscountOf, computeTotals, isValidCoupon } from "@/lib/pricing"
 
-export type CartItem = { id: string; name: string; price: number; qty: number; kind?: string }
+export type CartItem = { id: string; name: string; price: number; qty: number; kind?: string; bundle?: boolean }
 
-export const COUPONS: Record<string, number> = { DIDBAN10: 0.1, NASB5: 0.05 }
-export const FREE_SHIPPING_FROM = 10_000_000
+// Prices, coupons and shipping rules live in lib/pricing.ts so the server can enforce the same rules.
+export { COUPONS, FREE_SHIPPING_FROM }
 
 type CartContextValue = {
   items: CartItem[]
   count: number
   subtotal: number
+  bundleSubtotal: number
+  bundleDiscount: number
   coupon: string
   discount: number
   add: (item: Omit<CartItem, "qty">, qty?: number) => void
@@ -102,7 +105,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   const applyCoupon = useCallback((code: string) => {
     const c = code.trim().toUpperCase()
-    if (!(c in COUPONS)) return false
+    if (!isValidCoupon(c)) return false
     const current = parseCart(localStorage.getItem(KEY))
     writeCart({ ...current, coupon: c })
     return true
@@ -110,12 +113,16 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   const value = useMemo<CartContextValue>(() => {
     const subtotal = items.reduce((sum, i) => sum + i.price * i.qty, 0)
+    const bundleSubtotal = items.filter((i) => i.bundle).reduce((sum, i) => sum + i.price * i.qty, 0)
+    const totals = computeTotals({ subtotal, bundleSubtotal, coupon })
     return {
       items,
       count: items.reduce((sum, i) => sum + i.qty, 0),
       subtotal,
+      bundleSubtotal,
+      bundleDiscount: bundleDiscountOf(bundleSubtotal),
       coupon,
-      discount: Math.round(subtotal * (COUPONS[coupon] ?? 0)),
+      discount: totals.couponDiscount,
       add,
       setQty,
       remove,

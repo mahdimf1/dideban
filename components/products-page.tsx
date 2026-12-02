@@ -4,7 +4,7 @@ import { useMemo, useState } from "react"
 import Link from "next/link"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
 import { ProductCard } from "@/components/product-card"
-import { categoryList, featureFilters, type Product } from "@/lib/data"
+import { categoryList, featureFilters, type Product } from "@/lib/catalog-meta"
 import { fa } from "@/lib/format"
 
 const sorts = [

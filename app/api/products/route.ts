@@ -10,6 +10,17 @@ export async function GET(req: Request) {
   const offset = (page - 1) * limit
 
   const db = getDb()
+
+  // /api/products?ids=1,2,3 : full records for specific products (used by the compare page).
+  const idsParam = url.searchParams.get("ids")
+  if (idsParam !== null) {
+    const ids = [...new Set(idsParam.split(",").map(Number).filter((n) => Number.isInteger(n) && n > 0))].slice(0, 8)
+    if (ids.length === 0) return json({ items: [] })
+    const marks = ids.map(() => "?").join(",")
+    const found = db.prepare(`SELECT * FROM products WHERE id IN (${marks})`).all(...ids) as DbProduct[]
+    return json({ items: found.map(productToJson) })
+  }
+
   const total = (db.prepare("SELECT COUNT(*) AS c FROM products").get() as { c: number }).c
   const rows = db
     .prepare("SELECT * FROM products ORDER BY id LIMIT ? OFFSET ?")

@@ -1,4 +1,4 @@
-﻿# Built on GitHub Actions (docker.io works there). Server only pulls the final image from GHCR.
+# Built on GitHub Actions (docker.io works there). Server only pulls the final image from GHCR.
 FROM docker.arvancloud.ir/library/node:22-alpine AS deps
 RUN corepack enable && corepack prepare pnpm@12.3.4 --activate
 WORKDIR /app
@@ -26,6 +26,7 @@ RUN addgroup --system --gid 1001 nodejs && adduser --system --uid 1001 nextjs \
 COPY --from=builder /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+COPY --from=builder --chown=nextjs:nodejs /app/scripts/backup.cjs ./scripts/backup.cjs
 
 USER nextjs
 EXPOSE 3000

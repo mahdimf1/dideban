@@ -32,12 +32,11 @@ export function SystemDesigner({
   const number = (value: number) => new Intl.NumberFormat("fa-IR").format(value)
 
   function addPackage() {
-    const factor = quote.subtotal > 0 ? quote.total / quote.subtotal : 1
     onAddLines(
       quote.lines.map((line) => ({
         id: String(line.productId),
         name: line.name,
-        price: Math.round(line.price * factor),
+        price: line.price, // full price: the 5% bundle discount is applied by the cart and re-checked by the server
         qty: line.qty,
       })),
     )

@@ -8,31 +8,35 @@ import {
   Menu, Package, Search, Settings2, Shield, ShoppingCart, Truck, Users, Wallet, X,
 } from "lucide-react"
 import ThemeToggle from "@/components/theme-toggle"
+import { useAuth } from "@/components/auth-provider"
+import { ROLE_LABEL, type Permission } from "@/lib/permissions"
 
-const navGroups = [
+type NavItem = { label: string; href: string; icon: typeof Package; perms: Permission[] }
+const navGroups: { title: string; items: NavItem[] }[] = [
   { title: "مدیریت فروشگاه", items: [
-    { label: "داشبورد", href: "/admin", icon: LayoutDashboard },
-    { label: "سفارش‌ها", href: "/admin/orders", icon: ShoppingCart, count: "۶" },
-    { label: "محصولات", href: "/admin/products", icon: Camera },
-    { label: "انبار و موجودی", href: "/admin/inventory", icon: Package, alert: true },
+    { label: "داشبورد", href: "/admin", icon: LayoutDashboard, perms: ["stats.read"] },
+    { label: "سفارش‌ها", href: "/admin/orders", icon: ShoppingCart, perms: ["orders.read"] },
+    { label: "محصولات", href: "/admin/products", icon: Camera, perms: ["products.read"] },
+    { label: "انبار و موجودی", href: "/admin/inventory", icon: Package, perms: ["products.read"] },
   ]},
   { title: "ارتباط با مشتری", items: [
-    { label: "مشتریان", href: "/admin/customers", icon: Users },
-    { label: "خدمات و گارانتی", href: "/admin/warranty", icon: Shield },
-    { label: "تیکت‌های پشتیبانی", href: "/admin/support", icon: Headphones, count: "۲" },
+    { label: "مشتریان", href: "/admin/customers", icon: Users, perms: ["customers.read"] },
+    { label: "تیکت‌ها و پیام‌ها", href: "/admin/support", icon: Headphones, perms: ["tickets.manage"] },
+    { label: "نظرات و پرسش‌ها", href: "/admin/moderation", icon: Shield, perms: ["reviews.moderate"] },
+    { label: "همکاران", href: "/admin/partners", icon: Wallet, perms: ["partners.manage"] },
   ]},
-  { title: "مالی، ارسال و گزارش", items: [
-    { label: "تراکنش‌ها", href: "/admin/finance", icon: CreditCard },
-    { label: "ارسال و رهگیری", href: "/admin/shipping", icon: Truck },
-    { label: "گزارش‌ها", href: "/admin/reports", icon: FileText },
+  { title: "گزارش", items: [
+    { label: "گزارش‌ها", href: "/admin/reports", icon: FileText, perms: ["reports.read", "products.read"] },
   ]},
 ]
 
-const all = [...navGroups.flatMap((g) => g.items), { label: "تنظیمات", href: "/admin/settings" }]
+const all = [...navGroups.flatMap((g) => g.items), { label: "حساب من", href: "/admin/settings" }]
 
 export default function AdminShell({ children }: { children: React.ReactNode }) {
   const [open, setOpen] = useState(false)
   const pathname = usePathname()
+  const { user, permissions, logout } = useAuth()
+  const allowed = (perms: Permission[]) => perms.some((p) => permissions.includes(p))
   const isActive = (href: string) => (href === "/admin" ? pathname === "/admin" : pathname.startsWith(href))
   const current = all.find((i) => isActive(i.href))?.label ?? "پنل مدیریت"
 
@@ -51,14 +55,12 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
           <ChevronDown size={15} className="muted" />
         </div>
         <nav className="nav-scroll" aria-label="منوی مدیریت">
-          {navGroups.map((g) => (
+          {navGroups.map((g) => ({ ...g, items: g.items.filter((i) => allowed(i.perms)) })).filter((g) => g.items.length > 0).map((g) => (
             <div className="nav-group" key={g.title}>
               <div className="nav-label">{g.title}</div>
-              {g.items.map(({ label, href, icon: Icon, count, alert }: { label: string; href: string; icon: typeof Package; count?: string; alert?: boolean }) => (
+              {g.items.map(({ label, href, icon: Icon }) => (
                 <Link key={href} href={href} onClick={() => setOpen(false)} className={`nav-link ${isActive(href) ? "active" : ""}`} aria-current={isActive(href) ? "page" : undefined}>
                   <Icon size={18} /><span>{label}</span>
-                  {count && <span className={`nav-count ${isActive(href) ? "selected-count" : ""}`}>{count}</span>}
-                  {alert && <i className="nav-alert" />}
                 </Link>
               ))}
             </div>
@@ -70,11 +72,11 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
             <div><b>مشاهده فروشگاه</b><span>نمای مشتریان</span></div>
             <ArrowLeft size={15} />
           </Link>
-          <Link href="/admin/settings" onClick={() => setOpen(false)} className={`nav-link settings-link ${isActive("/admin/settings") ? "active" : ""}`}><Settings2 size={18} /><span>تنظیمات</span></Link>
+          <Link href="/admin/settings" onClick={() => setOpen(false)} className={`nav-link settings-link ${isActive("/admin/settings") ? "active" : ""}`}><Settings2 size={18} /><span>حساب من</span></Link>
           <div className="profile">
-            <div className="profile-avatar">م</div>
-            <div className="profile-info"><b>محمد امینی</b><span>مدیر کل</span></div>
-            <Wallet size={19} className="muted" />
+            <div className="profile-avatar">{(user?.name || user?.email || "?").slice(0, 1).toUpperCase()}</div>
+            <div className="profile-info"><b dir="ltr">{user?.name || user?.email}</b><span>{user ? ROLE_LABEL[user.role] : ""}</span></div>
+            <button type="button" className="icon-button" aria-label="خروج" onClick={() => void logout()}><X size={16} /></button>
           </div>
         </div>
       </aside>
@@ -89,7 +91,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
               <label className="global-search"><Search size={17} /><input aria-label="جستجو در پنل" placeholder="جستجو در پنل..." /></label>
               <ThemeToggle compact />
               <button className="icon-button notif-button" aria-label="اعلان‌ها"><Bell size={19} /><i /></button>
-              <div className="top-avatar">م</div>
+              <div className="top-avatar">{(user?.name || user?.email || "?").slice(0, 1).toUpperCase()}</div>
             </div>
           </header>
           {children}

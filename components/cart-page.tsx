@@ -4,20 +4,27 @@ import { useState } from "react"
 import Link from "next/link"
 import { Minus, Plus, ShoppingBag, Tag, Trash2 } from "lucide-react"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
-import { FREE_SHIPPING_FROM, useCart } from "@/components/cart-provider"
+import { useAuth } from "@/components/auth-provider"
+import { useCart } from "@/components/cart-provider"
+import { FREE_SHIPPING_FROM, computeTotals } from "@/lib/pricing"
 import { fa, toman } from "@/lib/format"
 
-export function Summary({ shipping = 0 }: { shipping?: number }) {
-  const { subtotal, discount, coupon } = useCart()
+export function Summary({ shippingId }: { shippingId?: string }) {
+  const { subtotal, bundleSubtotal, coupon } = useCart()
+  const { user } = useAuth()
+  const t = computeTotals({ subtotal, bundleSubtotal, coupon, shippingId, partner: user?.role === "partner" })
+  const goods = subtotal - t.bundleDiscount - t.partnerDiscount
   return (
     <div className="sum-card">
       <h2>خلاصه سفارش</h2>
       <dl>
         <div><dt>جمع کالاها</dt><dd>{toman(subtotal)}</dd></div>
-        {discount > 0 && <div className="sum-off"><dt>تخفیف ({coupon})</dt><dd>−{toman(discount)}</dd></div>}
-        <div><dt>هزینه ارسال</dt><dd>{shipping ? toman(shipping) : subtotal >= FREE_SHIPPING_FROM ? "رایگان" : "در مرحله بعد"}</dd></div>
+        {t.bundleDiscount > 0 && <div className="sum-off"><dt>تخفیف بسته سیستم نظارتی</dt><dd>−{toman(t.bundleDiscount)}</dd></div>}
+        {t.partnerDiscount > 0 && <div className="sum-off"><dt>تخفیف همکاری</dt><dd>−{toman(t.partnerDiscount)}</dd></div>}
+        {t.couponDiscount > 0 && <div className="sum-off"><dt>تخفیف ({coupon})</dt><dd>−{toman(t.couponDiscount)}</dd></div>}
+        <div><dt>هزینه ارسال</dt><dd>{shippingId ? (t.shipping ? toman(t.shipping) : "رایگان") : goods >= FREE_SHIPPING_FROM ? "رایگان" : "در مرحله بعد"}</dd></div>
       </dl>
-      <div className="sum-total"><span>مبلغ قابل پرداخت</span><strong>{toman(subtotal - discount + shipping)}</strong></div>
+      <div className="sum-total"><span>مبلغ قابل پرداخت</span><strong>{toman(t.total)}</strong></div>
     </div>
   )
 }
@@ -45,7 +52,7 @@ export default function CartPage() {
                 <li key={i.id} className="cart-row">
                   <div className="cart-name">
                     <b>{i.name}</b>
-                    {i.kind === "package" && <small>بسته آماده با تخفیف ویژه</small>}
+                    {(i.bundle || i.kind === "package") && <small>جزو بسته سیستم نظارتی (۵٪ تخفیف)</small>}
                     <span>{toman(i.price)}</span>
                   </div>
                   <div className="qty" role="group" aria-label={`تعداد ${i.name}`}>

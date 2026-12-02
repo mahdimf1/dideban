@@ -1,4 +1,4 @@
-﻿services:
+services:
   web:
     build:
       context: .
@@ -18,6 +18,14 @@
       - AUTH_SECRET=${AUTH_SECRET:-change-me-in-production-please}
       - SEED_ADMIN_EMAIL=${SEED_ADMIN_EMAIL:-admin@dideban.local}
       - SEED_ADMIN_PASSWORD=${SEED_ADMIN_PASSWORD:-ChangeMeAdmin1!}
+      - SEED_SYNC_PRODUCTS=${SEED_SYNC_PRODUCTS:-0}
+      - TRUST_PROXY=${TRUST_PROXY:-0}
+      - ORDER_PENDING_TTL_MIN=${ORDER_PENDING_TTL_MIN:-60}
+      - SMS_PROVIDER=${SMS_PROVIDER:-}
+      - SMS_API_KEY=${SMS_API_KEY:-}
+      - SMS_SENDER=${SMS_SENDER:-}
+      - SMS_OTP_TEMPLATE=${SMS_OTP_TEMPLATE:-}
+      - LOW_STOCK_THRESHOLD=${LOW_STOCK_THRESHOLD:-5}
     volumes:
       - dideban-data:/app/data
 

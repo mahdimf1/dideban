@@ -42,6 +42,9 @@
 .pd-stock.ok{color:#12a150}.pd-stock.low{color:#d97706}
 .pd-actions{display:flex;gap:12px;flex-wrap:wrap}
 .pd-actions .btn-primary{flex:1;min-width:220px}
+.pd-name-en{margin:.25rem 0 .5rem;font-size:14px;color:var(--store-muted);font-weight:600;letter-spacing:.01em}
+.pd-model{margin:0 0 .75rem;font-size:13px;color:var(--store-ink)}
+.pd-model b{font-family:ui-monospace,monospace;font-weight:700}
 .pd-assure{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:13px;color:var(--store-muted)}
 .pd-assure li{display:flex;align-items:center;gap:8px}
 .qty{display:inline-flex;align-items:center;border:1px solid var(--store-line);border-radius:12px;background:var(--store-surface)}

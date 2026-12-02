@@ -2,3 +2,14 @@
 @import './styles/pages-store.css';
 @import './styles/pages-admin.css';
 @import './styles/pages-misc.css';
+/* search suggestions + invoice + legal */
+.store-search{position:relative}
+.search-suggest{position:absolute;top:calc(100% + 6px);inset-inline:0;z-index:30;list-style:none;margin:0;padding:6px;background:var(--store-surface);border:1px solid var(--store-line);border-radius:12px;box-shadow:0 12px 30px rgba(10,26,58,.15);max-height:320px;overflow:auto}
+.search-suggest a{display:block;padding:8px 10px;border-radius:8px;font-size:14px;color:var(--store-ink);text-decoration:none}
+.search-suggest a:hover,.search-suggest a:focus-visible{background:var(--store-canvas)}
+.invoice{max-width:820px;margin:0 auto;background:#fff;color:#111;border:1px solid #d9dee8;border-radius:12px;padding:28px}
+.invoice h1{font-size:20px;margin:0 0 4px}.invoice table{width:100%;border-collapse:collapse;margin:16px 0}
+.invoice th,.invoice td{border:1px solid #d9dee8;padding:8px 10px;text-align:right;font-size:13px}.invoice th{background:#f2f5fa}
+.invoice .inv-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:13px}.invoice .inv-total td{font-weight:800}
+.legal{max-width:760px}.legal p,.legal li{line-height:2.1;font-size:15px}.legal .legal-warn{background:#fff7e0;color:#5b4300;border:1px solid #f0d78c;border-radius:10px;padding:10px 14px;font-size:13px}
+@media print{body *{visibility:hidden}.invoice,.invoice *{visibility:visible}.invoice{position:absolute;inset:0;border:0;max-width:none;padding:0}.no-print{display:none!important}}

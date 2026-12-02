@@ -1,42 +1,7 @@
 import { generatedProducts, type CatalogProduct } from "@/lib/generated-products"
 
-export type ProductKind = "bullet" | "dome" | "nvr" | "drive"
-
-export type Product = {
-  id: number
-  name: string
-  brand: string
-  category: string
-  price: number
-  oldPrice?: number
-  badge: string
-  kind: ProductKind
-  color: string
-  /** Optional real product photo; ProductArtwork falls back to CSS art when missing. */
-  image?: string
-  specs: string
-  rating: number
-  reviews: number
-  stock: number
-  sku: string
-  features: string[]
-  details: [string, string][]
-  desc: string
-}
-
-/** Optional demo photos by kind. Empty = CSS art fallback (faster LCP). */
-export const productKindImages: Partial<Record<ProductKind, string>> = {}
-
-export const featureFilters = ["رنگی در شب", "IP67", "میکروفون", "PoE", "4K", "هوش مصنوعی"]
-
-export const categoryList = [
-  "دوربین تحت شبکه IP",
-  "دوربین آنالوگ",
-  "دستگاه NVR",
-  "دستگاه DVR",
-  "هارد و ذخیره‌سازی",
-  "تجهیزات شبکه",
-]
+import { categoryList } from "@/lib/catalog-meta"
+export * from "@/lib/catalog-meta"
 
 export const products: CatalogProduct[] = generatedProducts
 

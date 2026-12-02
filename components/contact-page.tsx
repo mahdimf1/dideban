@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { CheckCircle2, Clock, Phone } from "lucide-react"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
+import { apiSend } from "@/lib/client-api"
 
 export default function ContactPage() {
   const [f, setF] = useState({ name: "", phone: "", msg: "" })
@@ -17,7 +18,10 @@ export default function ContactPage() {
     if (!/^09\d{9}$/.test(f.phone.replace(/[۰-۹]/g, (d) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))))) er.phone = "شماره موبایل معتبر نیست."
     if (f.msg.trim().length < 10) er.msg = "پیام را کامل‌تر بنویسید."
     setErr(er)
-    if (!Object.keys(er).length) setDone(true)
+    if (Object.keys(er).length) return
+    apiSend("POST", "/api/contact", { name: f.name, phone: f.phone, message: f.msg })
+      .then(() => setDone(true))
+      .catch((err: Error) => setErr({ msg: err.message }))
   }
 
   return (
@@ -27,7 +31,7 @@ export default function ContactPage() {
         <h1 className="pg-title">تماس با ما</h1>
         <p className="pg-lead"><Phone size={15} /> <span dir="ltr">۰۲۱-۹۱۰۰-۰۰۰۰</span> · <Clock size={15} /> هر روز ۹ تا ۲۱</p>
         {done ? (
-          <div className="pg-done" role="status"><CheckCircle2 size={48} /><h2>پیام شما ارسال شد</h2><p className="pg-note">در اولین فرصت پاسخ می‌دهیم. (نمایشی)</p></div>
+          <div className="pg-done" role="status"><CheckCircle2 size={48} /><h2>پیام شما ارسال شد</h2><p className="pg-note">در اولین فرصت پاسخ می‌دهیم.</p></div>
         ) : (
           <form className="fm-card" onSubmit={submit} noValidate>
             <div className="fm-grid">

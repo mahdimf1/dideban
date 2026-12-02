@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { ArrowLeft, SlidersHorizontal } from "lucide-react"
 import { ProductCard } from "@/components/product-card"
-import type { Product } from "@/lib/data"
+import type { Product } from "@/lib/catalog-meta"
 
 export function StoreFeatured({
   category,

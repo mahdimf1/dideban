@@ -1,6 +1,6 @@
 import Image from "next/image"
-import type { ProductKind } from "@/lib/data"
-import { productKindImages } from "@/lib/data"
+import type { ProductKind } from "@/lib/catalog-meta"
+import { productKindImages } from "@/lib/catalog-meta"
 
 type Props = {
   kind: ProductKind | string

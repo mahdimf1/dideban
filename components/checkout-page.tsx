@@ -4,26 +4,19 @@ import { useState } from "react"
 import Link from "next/link"
 import { CheckCircle2 } from "lucide-react"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
-import { FREE_SHIPPING_FROM, useCart } from "@/components/cart-provider"
+import { useCart } from "@/components/cart-provider"
+import { FREE_SHIPPING_FROM, PAYMENT_METHODS, PROVINCES, SHIPPING_METHODS, computeTotals } from "@/lib/pricing"
 import { Summary } from "@/components/cart-page"
 import { useAuth } from "@/components/auth-provider"
 import { apiCreateOrder } from "@/lib/client-api"
 import { toman } from "@/lib/format"
 
-const provinces = ["تهران", "اصفهان", "فارس", "خراسان رضوی", "آذربایجان شرقی", "گیلان", "خوزستان", "کرمان", "سایر استان‌ها"]
-const methods = [
-  { id: "post", label: "پست پیشتاز", note: "۳ تا ۵ روز کاری", price: 85_000 },
-  { id: "tipax", label: "تیپاکس", note: "۲ تا ۴ روز کاری", price: 120_000 },
-  { id: "courier", label: "پیک (فقط تهران)", note: "همان روز", price: 60_000 },
-]
-const payments = [
-  { id: "online", label: "پرداخت آنلاین" },
-  { id: "installment", label: "پرداخت اقساطی" },
-  { id: "cod", label: "پرداخت در محل (تهران)" },
-]
+const provinces = PROVINCES
+const methods = SHIPPING_METHODS
+const payments = PAYMENT_METHODS
 
 export default function CheckoutPage() {
-  const { items, subtotal, discount, clear } = useCart()
+  const { items, subtotal, bundleSubtotal, coupon, clear } = useCart()
   const { user } = useAuth()
   const [f, setF] = useState({ name: "", phone: "", province: "تهران", city: "", address: "", postal: "" })
   const [ship, setShip] = useState("post")
@@ -32,8 +25,8 @@ export default function CheckoutPage() {
   const [busy, setBusy] = useState(false)
   const [order, setOrder] = useState<{ code: string; total: number } | null>(null)
 
-  const free = subtotal >= FREE_SHIPPING_FROM
-  const shipPrice = free ? 0 : methods.find((m) => m.id === ship)!.price
+  const pre = computeTotals({ subtotal, bundleSubtotal, coupon, partner: user?.role === "partner" })
+  const free = subtotal - pre.bundleDiscount - pre.partnerDiscount >= FREE_SHIPPING_FROM
   const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
     setF({ ...f, [k]: e.target.value })
 
@@ -51,23 +44,28 @@ export default function CheckoutPage() {
 
     const apiItems = items
       .map((i) => {
-        const raw = /^\d+$/.test(i.id) ? Number(i.id) : Number(/^p-(\d+)$/.exec(i.id)?.[1])
-        return { product_id: raw, quantity: i.qty }
+        const m = /^(?:p-|b-)?(\d+)$/.exec(i.id)
+        return m ? { product_id: Number(m[1]), quantity: i.qty, bundle: Boolean(i.bundle) } : null
       })
-      .filter((i) => Number.isInteger(i.product_id) && i.product_id > 0)
-    if (!apiItems.length) er.items = "سبد فقط شامل کالاهای فروشگاه باید باشد (پکیج طراح سیستم هنوز در سفارش API نیست)."
+      .filter((i): i is { product_id: number; quantity: number; bundle: boolean } => i !== null && i.product_id > 0)
+    if (!apiItems.length || apiItems.length !== items.length) {
+      er.items = "سبد شامل کالای نامعتبر است؛ سبد را خالی کنید و دوباره کالا اضافه کنید."
+    }
 
     setErrors(er)
     if (Object.keys(er).length) return
 
     setBusy(true)
     try {
-      const created = await apiCreateOrder(apiItems)
-      // shortcut: shipping/address not persisted yet; upgrade when order schema grows
-      setOrder({
-        code: `DB-${created.order.id}`,
-        total: created.order.total_price + shipPrice - discount,
+      // The server recomputes prices, discounts and shipping and stores the address; we only show its result.
+      const created = await apiCreateOrder({
+        items: apiItems,
+        coupon,
+        shipping_method: ship,
+        payment_method: pay,
+        recipient: { name: f.name, phone: f.phone, province: f.province, city: f.city, address: f.address, postal: f.postal },
       })
+      setOrder({ code: `DB-${created.order.id}`, total: created.order.total_price })
       clear()
     } catch (err) {
       setErrors({ submit: err instanceof Error ? err.message : "ثبت سفارش ناموفق بود." })
@@ -195,7 +193,7 @@ export default function CheckoutPage() {
             )}
           </div>
           <aside>
-            <Summary shipping={shipPrice} />
+            <Summary shippingId={ship} />
             <button type="submit" className="btn-primary btn-block" disabled={busy || !user}>
               {busy ? "در حال ثبت…" : user ? "ثبت سفارش" : "ابتدا وارد شوید"}
             </button>

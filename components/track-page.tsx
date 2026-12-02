@@ -1,58 +1,84 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
+import Link from "next/link"
+import { useSearchParams } from "next/navigation"
 import { Check } from "lucide-react"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
+import { useAuth } from "@/components/auth-provider"
+import { apiGetOrder, type OrderItemRow, type OrderRow } from "@/lib/client-api"
+import { labelOf, trackStep } from "@/lib/order-status"
 import { fa, persianDate, toman } from "@/lib/format"
 
 const steps = ["ثبت سفارش", "پرداخت", "آماده‌سازی", "ارسال شده", "تحویل"]
-const demo: Record<string, { step: number; total: number; at?: number }> = {
-  "DB-100001": { step: 3, total: 12_850_000 },
-  "DB-100002": { step: 4, total: 3_250_000 },
-}
 
 export default function TrackPage() {
-  const [code, setCode] = useState("")
-  const [result, setResult] = useState<{ code: string; step: number; total: number; at?: number } | null>(null)
+  const { user } = useAuth()
+  const initial = useSearchParams().get("code") ?? ""
+  const [code, setCode] = useState(initial)
+  const [result, setResult] = useState<{ order: OrderRow; items: OrderItemRow[] } | null>(null)
   const [error, setError] = useState("")
+  const [busy, setBusy] = useState(false)
 
-  function lookup(e: React.FormEvent) {
-    e.preventDefault()
-    const c = code.trim().toUpperCase()
+  async function lookup(raw: string) {
+    const match = /^(?:DB-)?(\d{1,9})$/i.exec(raw.trim())
     setResult(null)
-    let found: { step: number; total: number; at?: number } | undefined = demo[c]
-    if (!found) {
-      try {
-        const mine = JSON.parse(localStorage.getItem("didban-orders") ?? "[]") as { code: string; total: number; at: number }[]
-        const m = mine.find((o) => o.code === c)
-        if (m) found = { step: 0, total: m.total, at: m.at }
-      } catch {}
+    if (!match) return setError("کد پیگیری را به شکل DB-123 وارد کنید.")
+    setBusy(true)
+    try {
+      setResult(await apiGetOrder(Number(match[1])))
+      setError("")
+    } catch (err) {
+      setError(err instanceof Error && err.message !== "Not found" && err.message !== "Forbidden" ? err.message : "سفارشی با این کد در حساب شما پیدا نشد.")
+    } finally {
+      setBusy(false)
     }
-    if (found) { setResult({ code: c, ...found }); setError("") }
-    else setError("سفارشی با این کد پیدا نشد. برای نمونه DB-100001 را امتحان کنید.")
   }
+
+  useEffect(() => {
+    if (user && initial) void lookup(initial)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [user, initial])
+
+  const step = result ? trackStep(result.order.status) : null
 
   return (
     <main className="storefront" dir="rtl">
       <StoreHeader />
       <div className="pg-wrap">
         <h1 className="pg-title">پیگیری سفارش</h1>
-        <form className="fm-card track-form" onSubmit={lookup}>
-          <div className="fm-field"><label htmlFor="tc">کد پیگیری سفارش</label><input id="tc" dir="ltr" placeholder="DB-123456" value={code} onChange={(e) => setCode(e.target.value)} /></div>
-          <button className="btn-primary" type="submit">پیگیری</button>
-        </form>
+        {!user ? (
+          <p className="pg-note">
+            برای پیگیری سفارش ابتدا <Link href={`/account?next=${encodeURIComponent("/track" + (initial ? `?code=${initial}` : ""))}`}>وارد حساب خود شوید</Link>.
+          </p>
+        ) : (
+          <form className="fm-card track-form" onSubmit={(e) => { e.preventDefault(); void lookup(code) }}>
+            <div className="fm-field"><label htmlFor="tc">کد پیگیری سفارش</label><input id="tc" dir="ltr" placeholder="DB-123" value={code} onChange={(e) => setCode(e.target.value)} /></div>
+            <button className="btn-primary" type="submit" disabled={busy}>{busy ? "…" : "پیگیری"}</button>
+          </form>
+        )}
         <p role="alert" className="fm-err">{error}</p>
         {result && (
           <section className="fm-card" aria-live="polite">
-            <p>سفارش <b dir="ltr">{result.code}</b> · مبلغ {toman(result.total)}{result.at ? ` · ثبت‌شده در ${persianDate(new Date(result.at))}` : ""}</p>
-            <ol className="track-steps">
-              {steps.map((s, i) => (
-                <li key={s} className={i < result.step ? "done" : i === result.step ? "now" : ""} aria-current={i === result.step ? "step" : undefined}>
-                  <span>{i < result.step ? <Check size={14} /> : fa(i + 1)}</span>{s}
-                </li>
-              ))}
-            </ol>
-            <p className="pg-note">وضعیت‌ها نمایشی‌اند و در نسخهٔ نهایی از سیستم سفارش و حامل‌های ارسال خوانده می‌شوند.</p>
+            <p>
+              سفارش <b dir="ltr">DB-{result.order.id}</b> · {labelOf(result.order.status)} · مبلغ {toman(result.order.total_price)} ·{" "}
+              {persianDate(new Date(result.order.created_at.replace(" ", "T") + "Z"))}
+            </p>
+            {step === null ? (
+              <p className="pg-note">این سفارش {labelOf(result.order.status)} است.</p>
+            ) : (
+              <ol className="track-steps">
+                {steps.map((s, i) => (
+                  <li key={s} className={i < step ? "done" : i === step ? "now" : ""} aria-current={i === step ? "step" : undefined}>
+                    <span>{i < step ? <Check size={14} /> : fa(i + 1)}</span>{s}
+                  </li>
+                ))}
+              </ol>
+            )}
+            {result.order.tracking_code && <p>کد رهگیری مرسوله ({result.order.carrier}): <b dir="ltr">{result.order.tracking_code}</b></p>}
+            <ul className="fb-list">
+              {result.items.map((it, i) => <li key={i}>{it.name} × {fa(it.quantity)} · {toman(it.price_at_time * it.quantity)}</li>)}
+            </ul>
           </section>
         )}
       </div>

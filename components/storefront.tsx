@@ -44,7 +44,7 @@ export default function Storefront({ products }: { products: CatalogProduct[] })
         catalog={products}
         onAddLines={(lines) => {
           for (const line of lines) {
-            add({ id: line.id, name: line.name, price: line.price }, line.qty)
+            add({ id: `b-${line.id}`, name: line.name, price: line.price, bundle: true }, line.qty)
           }
         }}
       />

@@ -11,9 +11,20 @@ services:
       - PORT=3000
       - HOSTNAME=0.0.0.0
       - DATA_DIR=/app/data
-      - AUTH_SECRET=${AUTH_SECRET:-change-me-in-production-please}
-      - SEED_ADMIN_EMAIL=${SEED_ADMIN_EMAIL:-admin@dideban.local}
-      - SEED_ADMIN_PASSWORD=${SEED_ADMIN_PASSWORD:-ChangeMeAdmin1!}
+      # No defaults on purpose: the stack refuses to start until these are set in .env (see .env.example).
+      - AUTH_SECRET=${AUTH_SECRET:?Set AUTH_SECRET (random, 32+ chars) in .env}
+      - SEED_ADMIN_EMAIL=${SEED_ADMIN_EMAIL:?Set SEED_ADMIN_EMAIL in .env}
+      - SEED_ADMIN_PASSWORD=${SEED_ADMIN_PASSWORD:?Set SEED_ADMIN_PASSWORD (12+ chars) in .env}
+      # 0 = never touch the catalog. 1 = refresh names/images/specs but KEEP live price and stock.
+      # reset = ALSO overwrite price and stock from the seed (destructive; only for a fresh database).
+      - SEED_SYNC_PRODUCTS=${SEED_SYNC_PRODUCTS:-0}
+      - TRUST_PROXY=${TRUST_PROXY:-0}
+      - ORDER_PENDING_TTL_MIN=${ORDER_PENDING_TTL_MIN:-60}
+      - SMS_PROVIDER=${SMS_PROVIDER:-}
+      - SMS_API_KEY=${SMS_API_KEY:-}
+      - SMS_SENDER=${SMS_SENDER:-}
+      - SMS_OTP_TEMPLATE=${SMS_OTP_TEMPLATE:-}
+      - LOW_STOCK_THRESHOLD=${LOW_STOCK_THRESHOLD:-5}
     volumes:
       - dideban-data:/app/data
 

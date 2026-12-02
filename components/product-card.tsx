@@ -7,7 +7,7 @@ import { useCompare } from "@/components/compare-provider"
 import { ProductArtwork } from "@/components/product-art"
 import { useCart } from "@/components/cart-provider"
 import { fa } from "@/lib/format"
-import type { Product } from "@/lib/data"
+import type { Product } from "@/lib/catalog-meta"
 
 export function ProductCard({ product }: { product: Product }) {
   const [saved, setSaved] = useState(false)

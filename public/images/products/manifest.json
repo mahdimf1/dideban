@@ -1,0 +1,50 @@
+{
+  "bullet": [
+    "/images/products/axis-bullet-m2035.jpg",
+    "/images/products/axis-bullet-q1656.jpg"
+  ],
+  "dome": [
+    "/images/products/axis-dome-m3085.jpg",
+    "/images/products/axis-dome-m4216.jpg"
+  ],
+  "camera_ip": [
+    "/images/products/axis-bullet-m2035.jpg",
+    "/images/products/axis-dome-m3085.jpg",
+    "/images/products/axis-bullet-q1656.jpg",
+    "/images/products/axis-dome-m4216.jpg"
+  ],
+  "analog": [
+    "/images/products/axis-bullet-m2035.jpg",
+    "/images/products/axis-dome-m4216.jpg"
+  ],
+  "ptz": [
+    "/images/products/axis-dome-m3085.jpg",
+    "/images/products/dahua-device-1.jpg"
+  ],
+  "nvr": [
+    "/images/products/dahua-device-1.jpg",
+    "/images/products/dahua-device-2.jpg"
+  ],
+  "dvr": [
+    "/images/products/dahua-device-2.jpg",
+    "/images/products/dahua-device-1.jpg"
+  ],
+  "drive": [
+    "/images/products/wd-purple.jpg",
+    "/images/products/seagate-skyhawk.jpg",
+    "/images/products/seagate-skyhawk-alt.jpg"
+  ],
+  "switch_poe": [
+    "/images/products/tplink-sg1008p.jpg"
+  ],
+  "switch": [
+    "/images/products/tplink-sg1008p.jpg"
+  ],
+  "cable": [
+    "/images/products/tplink-sg1008p.jpg"
+  ],
+  "accessory": [
+    "/images/products/dahua-alarm.jpg",
+    "/images/products/dahua-device-2.jpg"
+  ]
+}

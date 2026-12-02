@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
 import { ArrowLeft, BadgeCheck, Headphones, Menu, Search, ShieldCheck, ShoppingBag, Sparkles, Truck, X } from "lucide-react"
@@ -27,6 +27,25 @@ export function StoreHeader({ search, onSearch }: { search?: string; onSearch?: 
   const { count } = useCart()
   const { user } = useAuth()
   const value = onSearch ? (search ?? "") : local
+  const [hits, setHits] = useState<{ id: number; name: string; price: number }[]>([])
+  const [focused, setFocused] = useState(false)
+
+  // Suggestions from /api/search (Persian-aware). Only the async callback sets state.
+  useEffect(() => {
+    if (value.trim().length < 2) return
+    const controller = new AbortController()
+    const t = setTimeout(() => {
+      fetch(`/api/search?q=${encodeURIComponent(value.trim())}`, { signal: controller.signal })
+        .then((r) => (r.ok ? r.json() : { items: [] }))
+        .then((d: { items: { id: number; name: string; price: number }[] }) => setHits(d.items))
+        .catch(() => {})
+    }, 250)
+    return () => {
+      clearTimeout(t)
+      controller.abort()
+    }
+  }, [value])
+  const shown = focused && value.trim().length >= 2 ? hits : []
 
   return (
     <>
@@ -57,7 +76,12 @@ export function StoreHeader({ search, onSearch }: { search?: string; onSearch?: 
             }}
           >
             <Search size={16} />
-            <input value={value} onChange={(e) => (onSearch ? onSearch(e.target.value) : setLocal(e.target.value))} placeholder="دنبال چه چیزی می‌گردید؟" aria-label="جستجوی محصولات" />
+            <input value={value} onChange={(e) => (onSearch ? onSearch(e.target.value) : setLocal(e.target.value))} onFocus={() => setFocused(true)} onBlur={() => setTimeout(() => setFocused(false), 150)} placeholder="دنبال چه چیزی می‌گردید؟" aria-label="جستجوی محصولات" autoComplete="off" />
+            {shown.length > 0 && (
+              <ul className="search-suggest" role="listbox" aria-label="پیشنهادها">
+                {shown.map((h) => <li key={h.id} role="option" aria-selected="false"><Link href={`/products/${h.id}`}>{h.name}</Link></li>)}
+              </ul>
+            )}
           </form>
           <ThemeToggle compact />
           <Link href="/account" className="store-cart" aria-label={user ? `حساب ${user.email}` : "ورود یا ثبت‌نام"}>
@@ -107,6 +131,8 @@ export function StoreFooter() {
         <Link href="/track">پیگیری سفارش</Link>
         <Link href="/partner">همکاری و خرید سازمانی</Link>
         <Link href="/contact">تماس با ما</Link>
+        <Link href="/terms">قوانین و مقررات</Link>
+        <Link href="/privacy">حریم خصوصی</Link>
         <Link href="/admin">ورود مدیران</Link>
       </div>
       <div className="footer-contact">

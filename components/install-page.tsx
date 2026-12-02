@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { CheckCircle2 } from "lucide-react"
 import { StoreHeader, StoreFooter } from "@/components/store-chrome"
+import { apiSend } from "@/lib/client-api"
 
 const steps = ["ثبت درخواست", "هماهنگی با تکنسین", "نصب و راه‌اندازی", "تحویل و آموزش"]
 const cities = ["تهران", "کرج", "اصفهان", "شیراز", "مشهد", "تبریز", "رشت", "اهواز", "سایر شهرها"]
@@ -21,7 +22,12 @@ export default function InstallPage() {
     if (!/^09\d{9}$/.test(f.phone.replace(/[۰-۹]/g, (d) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))))) er.phone = "شماره موبایل معتبر نیست."
     if (!f.date) er.date = "تاریخ دلخواه را انتخاب کنید."
     setErr(er)
-    if (!Object.keys(er).length) setCode(`NS-${Math.floor(1000 + Math.random() * 9000)}`)
+    if (Object.keys(er).length) return
+    // Install requests arrive in the staff inbox as contact messages (admin: تیکت‌ها و پیام‌ها).
+    const message = `درخواست نصب: ${f.service} | شهر: ${f.city} | تاریخ دلخواه: ${f.date} | ${f.note || "بدون توضیح"}`
+    apiSend("POST", "/api/contact", { name: f.name, phone: f.phone, message })
+      .then(() => setCode("ثبت شد"))
+      .catch((e: Error) => setErr({ date: e.message }))
   }
 
   return (
@@ -31,7 +37,7 @@ export default function InstallPage() {
         <h1 className="pg-title">رزرو نصب و خدمات</h1>
         <ol className="pg-steps">{steps.map((s, i) => <li key={s} className={code ? "done" : i === 0 ? "now" : ""}><span>{i + 1}</span>{s}</li>)}</ol>
         {code ? (
-          <div className="pg-done" role="status"><CheckCircle2 size={48} /><h2>درخواست شما ثبت شد</h2><p>کد پیگیری: <b dir="ltr">{code}</b></p><p className="pg-note">کارشناس ما برای هماهنگی زمان نصب با شما تماس می‌گیرد. (نسخه نمایشی)</p></div>
+          <div className="pg-done" role="status"><CheckCircle2 size={48} /><h2>درخواست شما ثبت شد</h2><p className="pg-note">کارشناس ما برای هماهنگی زمان نصب با شما تماس می‌گیرد. (نسخه نمایشی)</p></div>
         ) : (
           <form className="fm-card" onSubmit={submit} noValidate>
             <div className="fm-grid">

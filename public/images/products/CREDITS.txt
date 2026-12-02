@@ -1,0 +1,15 @@
+Official / brand-CDN catalog packshots only (studio product images).
+Assigned to SKUs by form-factor / category family — not always the exact SKU photo (documented honesty).
+If no valid packshot exists for a role, product.image stays unset → CSS-art fallback.
+
+axis-bullet-m2035.jpg ← axis.com Axis M2035-LE packshot → bullet / IP / analog family
+axis-bullet-q1656.jpg ← axis.com Axis Q1656-LE packshot → bullet family
+axis-dome-m3085.jpg ← axis.com Axis M3085-V dome packshot → dome / PTZ family
+axis-dome-m4216.jpg ← axis.com Axis M4216-LV packshot → dome family
+tplink-sg1008p.jpg ← tp-link.com TL-SG1008P product image → PoE/network switches & cable role visual
+wd-purple.jpg ← westerndigital.com WD Purple surveillance HDD → drive family
+seagate-skyhawk.jpg ← seagate.com SkyHawk 8TB front packshot → drive family
+seagate-skyhawk-alt.jpg ← seagate.com SkyHawk product render → drive family
+dahua-device-1.jpg ← material.dahuasecurity.com product crop packshot → NVR/DVR/PTZ family
+dahua-device-2.jpg ← material.dahuasecurity.com product packshot → NVR/DVR/accessory family
+dahua-alarm.jpg ← material.dahuasecurity.com HY-ASD420B1 packshot → accessory family
