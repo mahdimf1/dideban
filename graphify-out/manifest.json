@@ -588,9 +588,9 @@
     "semantic_hash": ""
   },
   "DECISIONS.md": {
-    "mtime": 1796217556.6156714,
-    "seen": 1796217569.2187002,
-    "ast_hash": "50653a6a947dd4eb26420ced08c519cf",
+    "mtime": 1796217606.087018,
+    "seen": 1796217630.3307288,
+    "ast_hash": "4345b93a1544594132146096c7936d82",
     "semantic_hash": ""
   },
   "docs/phase0/LIGHTHOUSE.md": {
@@ -708,15 +708,15 @@
     "semantic_hash": ""
   },
   "lib/generated-products.ts": {
-    "mtime": 1796217538.5157797,
-    "seen": 1796217569.2186463,
+    "mtime": 1796217617.6989515,
+    "seen": 1796217630.330678,
     "ast_hash": "6fb0acd848ffeb2bf2dd749c16686c47",
     "semantic_hash": ""
   },
   "scripts/generate-catalog.mjs": {
-    "mtime": 1796217511.40285,
-    "seen": 1796217569.2186792,
-    "ast_hash": "a5a7705372020e2126cca089e459435a",
+    "mtime": 1796217604.9124396,
+    "seen": 1796217630.3307092,
+    "ast_hash": "3b7786c29bf43fb2a012ac2fd79af2c1",
     "semantic_hash": ""
   },
   "public/images/products/manifest.json": {
@@ -1173,6 +1173,18 @@
     "mtime": 1796217527.3497446,
     "seen": 1796217569.2187254,
     "ast_hash": "9d1b5f55827ce5cee3b75aea6303e06a",
+    "semantic_hash": ""
+  },
+  "lib/dahua-ip-iran.json": {
+    "mtime": 1796217504.8789198,
+    "seen": 1796217630.3306699,
+    "ast_hash": "f0f6f9c94f79c2459b17ae9af6474ea0",
+    "semantic_hash": ""
+  },
+  "_deploy/remote-deploy.sh": {
+    "mtime": 1796221130.0531049,
+    "seen": 1796222070.7635515,
+    "ast_hash": "38acfaf17e530175b04a06fb6d7086de",
     "semantic_hash": ""
   },
   "pnpm-lock.yaml": {
