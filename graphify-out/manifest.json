@@ -588,9 +588,9 @@
     "semantic_hash": ""
   },
   "DECISIONS.md": {
-    "mtime": 1796179700.0,
-    "seen": 1796208163.6187196,
-    "ast_hash": "fbb5c97a44e599119b3a26697128ff30",
+    "mtime": 1796217556.6156714,
+    "seen": 1796217569.2187002,
+    "ast_hash": "50653a6a947dd4eb26420ced08c519cf",
     "semantic_hash": ""
   },
   "docs/phase0/LIGHTHOUSE.md": {
@@ -708,21 +708,21 @@
     "semantic_hash": ""
   },
   "lib/generated-products.ts": {
-    "mtime": 1795885528.0,
-    "seen": 1796208163.6186545,
-    "ast_hash": "f8f0c2973d97691721e2f11800e7d67f",
+    "mtime": 1796217538.5157797,
+    "seen": 1796217569.2186463,
+    "ast_hash": "6fb0acd848ffeb2bf2dd749c16686c47",
     "semantic_hash": ""
   },
   "scripts/generate-catalog.mjs": {
-    "mtime": 1796207892.510112,
-    "seen": 1796208163.6186953,
-    "ast_hash": "5fa98094ceffd6e58506792f20c37dba",
+    "mtime": 1796217511.40285,
+    "seen": 1796217569.2186792,
+    "ast_hash": "a5a7705372020e2126cca089e459435a",
     "semantic_hash": ""
   },
   "public/images/products/manifest.json": {
-    "mtime": 1795885500.0,
-    "seen": 1796208163.6186862,
-    "ast_hash": "56549eaa20ec82d7e5e2e16e414dcb78",
+    "mtime": 1796217528.8833802,
+    "seen": 1796217569.2186701,
+    "ast_hash": "82141d9bd7fda25a4f123ea84aa127a6",
     "semantic_hash": ""
   },
   "scripts/count-images.mjs": {
@@ -744,9 +744,9 @@
     "semantic_hash": ""
   },
   "public/images/products/CREDITS.txt": {
-    "mtime": 1795885504.0,
-    "seen": 1796208163.61873,
-    "ast_hash": "0fa48db32fca5d7e77bb1d45cd4f3dc2",
+    "mtime": 1796217528.8828747,
+    "seen": 1796217569.2187064,
+    "ast_hash": "78879989d24e30aa35e186565ce18805",
     "semantic_hash": ""
   },
   "public/images/products/axis-bullet-m2035.jpg": {
@@ -1149,6 +1149,30 @@
     "mtime": 1795916790.0,
     "seen": 1796208163.6187267,
     "ast_hash": "b7b61e191d2076c69864ac3df3e4d02a",
+    "semantic_hash": ""
+  },
+  "scripts/fetch-dahua-packshots.mjs": {
+    "mtime": 1796217518.8508525,
+    "seen": 1796217569.218675,
+    "ast_hash": "84b469b2e694594b9aa883d020bba577",
+    "semantic_hash": ""
+  },
+  "temp/count-brands.mjs": {
+    "mtime": 1796214630.3242984,
+    "seen": 1796217569.2186959,
+    "ast_hash": "6e7de31ee452331326aff346690f9e61",
+    "semantic_hash": ""
+  },
+  "public/images/products/dahua-bullet-hfw1230sp.jpg": {
+    "mtime": 1796217523.8402615,
+    "seen": 1796217569.2187216,
+    "ast_hash": "f92304a0769b75de603e9e12d362ac14",
+    "semantic_hash": ""
+  },
+  "public/images/products/dahua-network-cameras.jpg": {
+    "mtime": 1796217527.3497446,
+    "seen": 1796217569.2187254,
+    "ast_hash": "9d1b5f55827ce5cee3b75aea6303e06a",
     "semantic_hash": ""
   },
   "pnpm-lock.yaml": {

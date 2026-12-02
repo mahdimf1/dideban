@@ -24,7 +24,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "2٪ تخفیف",
     "kind": "bullet",
     "color": "#eaf1fb",
-    "image": "/images/products/axis-bullet-m2035.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · Full-color night · PoE · Hilook-IPC-HFW400A",
     "rating": 4.3,
     "reviews": 160,
@@ -103,7 +103,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "13٪ تخفیف",
     "kind": "dome",
     "color": "#edf0f6",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "5MP · Full-color night · PoE · Hikvision-IPC-CUB500B",
     "rating": 4.6,
     "reviews": 37,
@@ -181,7 +181,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "2٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-device-1.jpg",
     "specs": "2MP · IR · 12V · Uniview-SD5A200C",
     "rating": 4.9,
     "reviews": 209,
@@ -255,7 +255,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "2٪ تخفیف",
     "kind": "dome",
     "color": "#e9f3f8",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · Full-color night · PoE · Axis-IPC-HDW800D",
     "rating": 4.4,
     "reviews": 199,
@@ -646,7 +646,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "12٪ تخفیف",
     "kind": "dome",
     "color": "#edf5f1",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "4MP · Full-color night · PoE · Tiandy-IPC-HDW400C",
     "rating": 4.9,
     "reviews": 48,
@@ -725,7 +725,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "6٪ تخفیف",
     "kind": "dome",
     "color": "#edf5f1",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · Full-color night · PoE · Hikvision-SD5A400D",
     "rating": 4.9,
     "reviews": 215,
@@ -962,7 +962,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "6٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "5MP · Full-color night · 12V · Hikvision-IPC-HDW500A",
     "rating": 4.5,
     "reviews": 210,
@@ -1038,7 +1038,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "14٪ تخفیف",
     "kind": "bullet",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-bullet-q1656.jpg",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
     "specs": "5MP · Full-color night · 12V · Uniview-IPC-HFW500B",
     "rating": 4.9,
     "reviews": 25,
@@ -1194,7 +1194,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "1٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · IR · 12V · Uniview-IPC-CUB200D",
     "rating": 4.2,
     "reviews": 59,
@@ -1348,7 +1348,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "10٪ تخفیف",
     "kind": "bullet",
     "color": "#e9f3f8",
-    "image": "/images/products/axis-bullet-q1656.jpg",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
     "specs": "4MP · IR · PoE · Uniview-IPC-HFW400F",
     "rating": 4.3,
     "reviews": 158,
@@ -1426,7 +1426,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "7٪ تخفیف",
     "kind": "dome",
     "color": "#e9f3f8",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · IR · PoE · Uniview-IPC-HDW200A",
     "rating": 4.7,
     "reviews": 83,
@@ -1582,7 +1582,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "8٪ تخفیف",
     "kind": "dome",
     "color": "#edf5f1",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-device-1.jpg",
     "specs": "5MP · IR · PoE · Axis-SD5A500C",
     "rating": 4.4,
     "reviews": 173,
@@ -1661,7 +1661,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "8٪ تخفیف",
     "kind": "bullet",
     "color": "#eaf1fb",
-    "image": "/images/products/axis-bullet-q1656.jpg",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
     "specs": "2MP · IR · 12V · Hikvision-IPC-HFW200D",
     "rating": 4.9,
     "reviews": 79,
@@ -1884,53 +1884,54 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 25,
-    "name": "دوربین IP بولت داهوا 8MP Pro",
-    "nameEn": "Dahua Bullet IP Camera 8MP Pro (Dahua-IPC-HFW800A)",
+    "name": "دوربین IP بولت داهوا 2MP Lite",
+    "nameEn": "Dahua Bullet IP Camera 2MP Lite (DH-IPC-HFW1230S1-S5)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 5270000,
-    "oldPrice": 5920000,
-    "badge": "11٪ تخفیف",
+    "price": 4550000,
+    "oldPrice": 4600000,
+    "badge": "1٪ تخفیف",
     "kind": "bullet",
     "color": "#eef3f7",
-    "image": "/images/products/axis-bullet-m2035.jpg",
-    "specs": "8MP · Full-color night · PoE · Dahua-IPC-HFW800A",
+    "image": "/images/products/dahua-network-cameras.jpg",
+    "specs": "2MP · IR · PoE · DH-IPC-HFW1230S1-S5",
     "rating": 4.7,
     "reviews": 143,
     "stock": 44,
     "sku": "IPB-1024",
-    "model": "Dahua-IPC-HFW800A",
+    "model": "DH-IPC-HFW1230S1-S5",
     "features": [
-      "رنگی در شب",
-      "PoE",
-      "میکروفون",
-      "4K",
-      "IP67"
+      "IP67",
+      "PoE"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HFW800A"
+        "DH-IPC-HFW1230S1-S5"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "2 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۶ میلی‌متر (6mm)"
+        "۲٫۸ / ۳٫۶ میلی‌متر ثابت (2.8/3.6mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "DWDR"
       ],
       [
         " فشرده‌سازی",
@@ -1950,16 +1951,16 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
         "تشخیص حرکت"
       ]
     ],
-    "desc": "دوربین تحت شبکه بولت داهوا مدل Dahua-IPC-HFW800A مناسب ورودی با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل DH-IPC-HFW1230S1-S5؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
+    "nightColor": false,
     "cameraType": "bullet"
   },
   {
@@ -1973,7 +1974,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "4٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "2MP · IR · PoE · Tiandy-IPC-CUB200B",
     "rating": 5,
     "reviews": 17,
@@ -2050,7 +2051,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "14٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "5MP · IR · PoE · Hilook-IPC-HDW500C",
     "rating": 4.3,
     "reviews": 61,
@@ -2126,7 +2127,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "14٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · IR · PoE · Uniview-IPC-CUB800D",
     "rating": 5,
     "reviews": 68,
@@ -2360,7 +2361,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "13٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · IR · 12V · Hikvision-IPC-HDW200A",
     "rating": 4.8,
     "reviews": 60,
@@ -2428,47 +2429,50 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 32,
-    "name": "دوربین IP دام داهوا 5MP Lite",
-    "nameEn": "Dahua Dome IP Camera 5MP Lite (Dahua-IPC-HDW500B)",
+    "name": "دوربین IP بولت داهوا 2MP Lite",
+    "nameEn": "Dahua Bullet IP Camera 2MP Lite (DH-IPC-HFW1230SP)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 4330000,
-    "oldPrice": 4970000,
-    "badge": "13٪ تخفیف",
-    "kind": "dome",
+    "price": 3150000,
+    "oldPrice": 3500000,
+    "badge": "10٪ تخفیف",
+    "kind": "bullet",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m4216.jpg",
-    "specs": "5MP · Full-color night · 12V · Dahua-IPC-HDW500B",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
+    "specs": "2MP · IR · PoE · DH-IPC-HFW1230SP",
     "rating": 4.9,
     "reviews": 62,
     "stock": 34,
     "sku": "IPD-1031",
-    "model": "Dahua-IPC-HDW500B",
+    "model": "DH-IPC-HFW1230SP",
     "features": [
-      "رنگی در شب",
-      "هوش مصنوعی",
-      "میکروفون"
+      "IP67",
+      "PoE"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HDW500B"
+        "DH-IPC-HFW1230SP"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "5 مگاپیکسل / 5400p کلاس"
+        "2 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۸ / ۳٫۶ میلی‌متر ثابت (2.8/3.6mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
@@ -2484,25 +2488,25 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تغذیه",
-        "۱۲V DC"
+        "PoE IEEE 802.3af / ۱۲V DC"
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "تشخیص حرکت"
       ]
     ],
-    "desc": "دوربین تحت شبکه دام داهوا مدل Dahua-IPC-HDW500B مناسب راهرو با کیفیت 5 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل DH-IPC-HFW1230SP؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "dome"
+    "nightColor": false,
+    "cameraType": "bullet"
   },
   {
     "id": 33,
@@ -2515,7 +2519,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "4٪ تخفیف",
     "kind": "dome",
     "color": "#f5efe8",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "5MP · IR · PoE · Uniview-IPC-HDW500C",
     "rating": 4.7,
     "reviews": 60,
@@ -2594,7 +2598,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "1٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · Full-color night · PoE · Hilook-SD5A800D",
     "rating": 4.9,
     "reviews": 39,
@@ -2743,34 +2747,38 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 36,
-    "name": "دوربین IP بولت داهوا 4MP Turbo",
-    "nameEn": "Dahua Bullet IP Camera 4MP Turbo (Dahua-IPC-HFW400F)",
+    "name": "دوربین IP دام داهوا 2MP Lite",
+    "nameEn": "Dahua Dome IP Camera 2MP Lite (DH-IPC-HDW1230SP)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 4040000,
-    "oldPrice": 4300000,
-    "badge": "6٪ تخفیف",
-    "kind": "bullet",
+    "price": 3170000,
+    "oldPrice": 3600000,
+    "badge": "12٪ تخفیف",
+    "kind": "dome",
     "color": "#eaf1fb",
-    "image": "/images/products/axis-bullet-q1656.jpg",
-    "specs": "4MP · IR · PoE · Dahua-IPC-HFW400F",
+    "image": "/images/products/axis-dome-m4216.jpg",
+    "specs": "2MP · IR · PoE · DH-IPC-HDW1230SP",
     "rating": 4.2,
     "reviews": 80,
     "stock": 33,
     "sku": "IPB-1035",
-    "model": "Dahua-IPC-HFW400F",
+    "model": "DH-IPC-HDW1230SP",
     "features": [
-      "PoE",
-      "میکروفون"
+      "IP67",
+      "PoE"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HFW400F"
+        "DH-IPC-HDW1230SP"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "4 مگاپیکسل / 4320p کلاس"
+        "2 مگاپیکسل"
       ],
       [
         "سنسور",
@@ -2778,11 +2786,11 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "لنز",
-        "۲٫۷–۱۳٫۵ میلی‌متر (2.7–13.5mm varifocal)"
+        "۲٫۸ / ۳٫۶ میلی‌متر ثابت (2.8/3.6mm fixed)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
@@ -2802,21 +2810,21 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
         "تشخیص حرکت"
       ]
     ],
-    "desc": "دوربین تحت شبکه بولت داهوا مدل Dahua-IPC-HFW400F مناسب محوطه با کیفیت 4 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل DH-IPC-HDW1230SP؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
-    "cameraType": "bullet"
+    "cameraType": "dome"
   },
   {
     "id": 37,
@@ -2829,7 +2837,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "12٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · Full-color night · PoE · Hikvision-SD5A400A",
     "rating": 5,
     "reviews": 35,
@@ -2908,7 +2916,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "1٪ تخفیف",
     "kind": "dome",
     "color": "#eef3f7",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "4MP · Full-color night · PoE · Tiandy-SD5A400B",
     "rating": 4.7,
     "reviews": 39,
@@ -2987,7 +2995,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "10٪ تخفیف",
     "kind": "dome",
     "color": "#eff1f5",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "5MP · Full-color night · PoE · Tiandy-IPC-HDW500C",
     "rating": 4.6,
     "reviews": 46,
@@ -3067,7 +3075,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "5٪ تخفیف",
     "kind": "dome",
     "color": "#e9f3f8",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · IR · PoE · Hilook-IPC-CUB800D",
     "rating": 4.9,
     "reviews": 151,
@@ -3292,53 +3300,56 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 43,
-    "name": "دوربین IP PTZ داهوا 8MP Pro",
-    "nameEn": "Dahua PTZ IP Camera 8MP Pro (Dahua-SD5A800A)",
+    "name": "دوربین IP بولت داهوا 4MP Lite",
+    "nameEn": "Dahua Bullet IP Camera 4MP Lite (DH-IPC-HFW1431S1-A-S4)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 11530000,
-    "oldPrice": 12400000,
-    "badge": "7٪ تخفیف",
-    "kind": "dome",
+    "price": 5250000,
+    "oldPrice": 5300000,
+    "badge": "1٪ تخفیف",
+    "kind": "bullet",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "8MP · IR · PoE · Dahua-SD5A800A",
+    "image": "/images/products/axis-bullet-q1656.jpg",
+    "specs": "4MP · IR · PoE · DH-IPC-HFW1431S1-A-S4",
     "rating": 4.7,
     "reviews": 140,
     "stock": 12,
     "sku": "IPP-1042",
-    "model": "Dahua-SD5A800A",
+    "model": "DH-IPC-HFW1431S1-A-S4",
     "features": [
+      "IP67",
       "PoE",
-      "هوش مصنوعی",
       "میکروفون",
-      "4K",
-      "IP67"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-SD5A800A"
+        "DH-IPC-HFW1431S1-A-S4"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "DWDR"
       ],
       [
         " فشرده‌سازی",
@@ -3362,13 +3373,13 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه PTZ داهوا مدل Dahua-SD5A800A مناسب ورودی با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل DH-IPC-HFW1431S1-A-S4؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
-    "cameraType": "ptz"
+    "cameraType": "bullet"
   },
   {
     "id": 44,
@@ -3381,7 +3392,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "2٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "4MP · IR · PoE · Tiandy-IPC-CUB400B",
     "rating": 4.4,
     "reviews": 106,
@@ -3449,52 +3460,56 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 45,
-    "name": "دوربین IP بولت داهوا 8MP ColorVu",
-    "nameEn": "Dahua Bullet IP Camera 8MP ColorVu (Dahua-IPC-HFW800C)",
+    "name": "دوربین IP دام داهوا 4MP Lite",
+    "nameEn": "Dahua Dome IP Camera 4MP Lite (DH-IPC-HDW1431T1-A-S4)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 5470000,
-    "oldPrice": 6140000,
-    "badge": "11٪ تخفیف",
-    "kind": "bullet",
+    "price": 5120000,
+    "oldPrice": 5500000,
+    "badge": "7٪ تخفیف",
+    "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/axis-bullet-m2035.jpg",
-    "specs": "8MP · Full-color night · PoE · Dahua-IPC-HFW800C",
+    "image": "/images/products/axis-dome-m3085.jpg",
+    "specs": "4MP · IR · PoE · DH-IPC-HDW1431T1-A-S4",
     "rating": 4.5,
     "reviews": 137,
     "stock": 42,
     "sku": "IPB-1044",
-    "model": "Dahua-IPC-HFW800C",
+    "model": "DH-IPC-HDW1431T1-A-S4",
     "features": [
-      "رنگی در شب",
+      "IP67",
       "PoE",
-      "4K",
-      "IP67"
+      "میکروفون",
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HFW800C"
+        "DH-IPC-HDW1431T1-A-S4"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۲٫۸ میلی‌متر (2.8mm)"
+        "۲٫۸ / ۳٫۶ میلی‌متر ثابت (2.8/3.6mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "DWDR"
       ],
       [
         " فشرده‌سازی",
@@ -3514,17 +3529,17 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "صدا",
-        "ندارد"
+        "میکروفون داخلی"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص حرکت"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه بولت داهوا مدل Dahua-IPC-HFW800C مناسب مغازه با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل DH-IPC-HDW1431T1-A-S4؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "bullet"
+    "nightColor": false,
+    "cameraType": "dome"
   },
   {
     "id": 46,
@@ -3537,7 +3552,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "3٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "5MP · Full-color night · PoE · Hilook-SD5A500D",
     "rating": 4.8,
     "reviews": 170,
@@ -3608,47 +3623,51 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 47,
-    "name": "دوربین IP دام داهوا 8MP EasyIP",
-    "nameEn": "Dahua Dome IP Camera 8MP EasyIP (Dahua-IPC-HDW800E)",
+    "name": "دوربین IP دام داهوا 4MP Lite",
+    "nameEn": "Dahua Dome IP Camera 4MP Lite (DH-IPC-HDW1430T2-A)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 5600000,
-    "oldPrice": 5660000,
-    "badge": "1٪ تخفیف",
+    "price": 4990000,
+    "oldPrice": 5200000,
+    "badge": "4٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "8MP · IR · PoE · Dahua-IPC-HDW800E",
+    "image": "/images/products/axis-dome-m4216.jpg",
+    "specs": "4MP · IR · PoE · DH-IPC-HDW1430T2-A",
     "rating": 4.4,
     "reviews": 192,
     "stock": 19,
     "sku": "IPD-1046",
-    "model": "Dahua-IPC-HDW800E",
+    "model": "DH-IPC-HDW1430T2-A",
     "features": [
+      "IP67",
       "PoE",
-      "4K",
-      "IP67"
+      "میکروفون"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HDW800E"
+        "DH-IPC-HDW1430T2-A"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
@@ -3672,14 +3691,14 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "صدا",
-        "ندارد"
+        "میکروفون داخلی"
       ],
       [
         "تحلیل هوشمند",
         "تشخیص حرکت"
       ]
     ],
-    "desc": "دوربین تحت شبکه دام داهوا مدل Dahua-IPC-HDW800E مناسب ورودی با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل DH-IPC-HDW1430T2-A؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
     "cameraType": "dome"
@@ -3774,7 +3793,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "14٪ تخفیف",
     "kind": "dome",
     "color": "#edf0f6",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · Full-color night · 12V · Hikvision-IPC-CUB200A",
     "rating": 4.8,
     "reviews": 50,
@@ -3853,7 +3872,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "13٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "2MP · Full-color night · PoE · Hikvision-IPC-CUB200B",
     "rating": 4.8,
     "reviews": 213,
@@ -3931,7 +3950,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "14٪ تخفیف",
     "kind": "dome",
     "color": "#eaf1fb",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "2MP · IR · PoE · Uniview-IPC-HDW200C",
     "rating": 5,
     "reviews": 181,
@@ -4009,7 +4028,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "6٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · Full-color night · PoE · Hikvision-SD5A200D",
     "rating": 4.2,
     "reviews": 173,
@@ -4078,48 +4097,51 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 53,
-    "name": "دوربین IP کیوب داهوا 8MP EasyIP",
-    "nameEn": "Dahua Cube IP Camera 8MP EasyIP (Dahua-IPC-CUB800E)",
+    "name": "دوربین IP بولت داهوا 4MP Lite",
+    "nameEn": "Dahua Bullet IP Camera 4MP Lite (DH-IPC-HFW1431SP)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 5930000,
-    "oldPrice": 6380000,
+    "price": 4460000,
+    "oldPrice": 4800000,
     "badge": "7٪ تخفیف",
-    "kind": "dome",
+    "kind": "bullet",
     "color": "#eef3f7",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "8MP · Full-color night · PoE · Dahua-IPC-CUB800E",
+    "image": "/images/products/axis-bullet-m2035.jpg",
+    "specs": "4MP · IR · PoE · DH-IPC-HFW1431SP",
     "rating": 4.6,
     "reviews": 106,
     "stock": 48,
     "sku": "IPC-1052",
-    "model": "Dahua-IPC-CUB800E",
+    "model": "DH-IPC-HFW1431SP",
     "features": [
-      "رنگی در شب",
+      "IP67",
       "PoE",
-      "هوش مصنوعی",
-      "4K"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-CUB800E"
+        "DH-IPC-HFW1431SP"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۸ / ۳٫۶ میلی‌متر ثابت (2.8/3.6mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
@@ -4139,7 +4161,7 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
@@ -4147,13 +4169,13 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه کیوب داهوا مدل Dahua-IPC-CUB800E مناسب مغازه با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل DH-IPC-HFW1431SP؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "cube"
+    "nightColor": false,
+    "cameraType": "bullet"
   },
   {
     "id": 54,
@@ -4322,7 +4344,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "11٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "2MP · IR · PoE · Uniview-SD5A200B",
     "rating": 4.4,
     "reviews": 194,
@@ -4399,7 +4421,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "13٪ تخفیف",
     "kind": "dome",
     "color": "#edf0f6",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-device-1.jpg",
     "specs": "2MP · Full-color night · 12V · Hilook-SD5A200C",
     "rating": 4.6,
     "reviews": 214,
@@ -4477,7 +4499,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "11٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · Full-color night · PoE · Tiandy-IPC-HDW200D",
     "rating": 4.3,
     "reviews": 40,
@@ -4625,36 +4647,39 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 60,
-    "name": "دوربین IP PTZ داهوا 2MP Turbo",
-    "nameEn": "Dahua PTZ IP Camera 2MP Turbo (Dahua-SD5A200F)",
+    "name": "دوربین IP دام داهوا 4MP Lite",
+    "nameEn": "Dahua Dome IP Camera 4MP Lite (DH-IPC-HDW1431SP)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 9620000,
-    "oldPrice": 10460000,
-    "badge": "8٪ تخفیف",
+    "price": 4750000,
+    "oldPrice": 4900000,
+    "badge": "3٪ تخفیف",
     "kind": "dome",
     "color": "#f5efe8",
-    "image": "/images/products/dahua-device-1.jpg",
-    "specs": "2MP · Full-color night · PoE · Dahua-SD5A200F",
+    "image": "/images/products/axis-dome-m3085.jpg",
+    "specs": "4MP · IR · PoE · DH-IPC-HDW1431SP",
     "rating": 4.9,
     "reviews": 152,
     "stock": 21,
     "sku": "IPP-1059",
-    "model": "Dahua-SD5A200F",
+    "model": "DH-IPC-HDW1431SP",
     "features": [
-      "رنگی در شب",
+      "IP67",
       "PoE",
-      "هوش مصنوعی",
-      "میکروفون"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-SD5A200F"
+        "DH-IPC-HDW1431SP"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "2 مگاپیکسل / 2160p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
@@ -4662,15 +4687,15 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "لنز",
-        "۲٫۷–۱۳٫۵ میلی‌متر (2.7–13.5mm varifocal)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "DWDR"
       ],
       [
         " فشرده‌سازی",
@@ -4686,52 +4711,57 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه PTZ داهوا مدل Dahua-SD5A200F مناسب ورودی با کیفیت 2 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل DH-IPC-HDW1431SP؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "ptz"
+    "nightColor": false,
+    "cameraType": "dome"
   },
   {
     "id": 61,
-    "name": "دوربین IP کیوب داهوا 4MP Pro",
-    "nameEn": "Dahua Cube IP Camera 4MP Pro (Dahua-IPC-CUB400A)",
+    "name": "دوربین IP بولت داهوا 4MP Lite",
+    "nameEn": "Dahua Bullet IP Camera 4MP Lite (DH-IPC-HFW2431TP-ZS)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 3740000,
-    "oldPrice": 4400000,
-    "badge": "15٪ تخفیف",
-    "kind": "dome",
+    "price": 8550000,
+    "oldPrice": 9400000,
+    "badge": "9٪ تخفیف",
+    "kind": "bullet",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "4MP · IR · 12V · Dahua-IPC-CUB400A",
+    "image": "/images/products/dahua-network-cameras.jpg",
+    "specs": "4MP · IR · PoE · DH-IPC-HFW2431TP-ZS",
     "rating": 4.3,
     "reviews": 31,
     "stock": 23,
     "sku": "IPC-1060",
-    "model": "Dahua-IPC-CUB400A",
+    "model": "DH-IPC-HFW2431TP-ZS",
     "features": [
-      "هوش مصنوعی",
-      "میکروفون"
+      "IP67",
+      "PoE",
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-CUB400A"
+        "DH-IPC-HFW2431TP-ZS"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "4 مگاپیکسل / 4320p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
@@ -4739,15 +4769,15 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "لنز",
-        "۲٫۷–۱۳٫۵ میلی‌متر (2.7–13.5mm varifocal)"
+        "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال (2.7–13.5mm motorized)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 60 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -4759,58 +4789,62 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تغذیه",
-        "۱۲V DC"
+        "PoE IEEE 802.3af / ۱۲V DC"
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه کیوب داهوا مدل Dahua-IPC-CUB400A مناسب محوطه با کیفیت 4 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل DH-IPC-HFW2431TP-ZS؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
-    "cameraType": "cube"
+    "cameraType": "bullet"
   },
   {
     "id": 62,
-    "name": "دوربین IP کیوب داهوا 4MP Lite",
-    "nameEn": "Dahua Cube IP Camera 4MP Lite (Dahua-IPC-CUB400B)",
+    "name": "دوربین IP بولت داهوا 4MP Lite",
+    "nameEn": "Dahua Bullet IP Camera 4MP Lite (IPC-HFW2431TP-AS-S2)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 3870000,
-    "oldPrice": 4450000,
-    "badge": "13٪ تخفیف",
-    "kind": "dome",
+    "price": 6700000,
+    "oldPrice": 7200000,
+    "badge": "7٪ تخفیف",
+    "kind": "bullet",
     "color": "#eef3f7",
-    "image": "/images/products/axis-dome-m4216.jpg",
-    "specs": "4MP · Full-color night · PoE · Dahua-IPC-CUB400B",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
+    "specs": "4MP · IR · PoE · IPC-HFW2431TP-AS-S2",
     "rating": 4.4,
     "reviews": 60,
     "stock": 10,
     "sku": "IPC-1061",
-    "model": "Dahua-IPC-CUB400B",
+    "model": "IPC-HFW2431TP-AS-S2",
     "features": [
-      "رنگی در شب",
+      "IP67",
       "PoE",
       "میکروفون",
-      "IP67"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-CUB400B"
+        "IPC-HFW2431TP-AS-S2"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "4 مگاپیکسل / 4320p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
@@ -4818,15 +4852,15 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 50 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -4850,13 +4884,13 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص حرکت"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه کیوب داهوا مدل Dahua-IPC-CUB400B مناسب راهرو با کیفیت 4 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل IPC-HFW2431TP-AS-S2؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "cube"
+    "nightColor": false,
+    "cameraType": "bullet"
   },
   {
     "id": 63,
@@ -5018,34 +5052,40 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 65,
-    "name": "دوربین IP بولت داهوا 2MP EasyIP",
-    "nameEn": "Dahua Bullet IP Camera 2MP EasyIP (Dahua-IPC-HFW200E)",
+    "name": "دوربین IP دام داهوا 4MP Lite",
+    "nameEn": "Dahua Dome IP Camera 4MP Lite (IPC-HDW2431TP-AS-S2)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 3470000,
-    "oldPrice": 3950000,
-    "badge": "12٪ تخفیف",
-    "kind": "bullet",
+    "price": 6820000,
+    "oldPrice": 6890000,
+    "badge": "1٪ تخفیف",
+    "kind": "dome",
     "color": "#eaf1fb",
-    "image": "/images/products/axis-bullet-m2035.jpg",
-    "specs": "2MP · Full-color night · 12V · Dahua-IPC-HFW200E",
+    "image": "/images/products/axis-dome-m3085.jpg",
+    "specs": "4MP · IR · PoE · IPC-HDW2431TP-AS-S2",
     "rating": 4.4,
     "reviews": 82,
     "stock": 30,
     "sku": "IPB-1064",
-    "model": "Dahua-IPC-HFW200E",
+    "model": "IPC-HDW2431TP-AS-S2",
     "features": [
-      "رنگی در شب",
+      "IP67",
+      "PoE",
+      "میکروفون",
       "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HFW200E"
+        "IPC-HDW2431TP-AS-S2"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "2 مگاپیکسل / 2160p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
@@ -5053,15 +5093,15 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -5073,25 +5113,25 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تغذیه",
-        "۱۲V DC"
+        "PoE IEEE 802.3af / ۱۲V DC"
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
-        "ندارد"
+        "میکروفون داخلی"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه بولت داهوا مدل Dahua-IPC-HFW200E مناسب ورودی با کیفیت 2 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل IPC-HDW2431TP-AS-S2؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "bullet"
+    "nightColor": false,
+    "cameraType": "dome"
   },
   {
     "id": 66,
@@ -5182,7 +5222,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "7٪ تخفیف",
     "kind": "dome",
     "color": "#eef3f7",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · Full-color night · PoE · Tiandy-IPC-CUB800A",
     "rating": 5,
     "reviews": 29,
@@ -5261,7 +5301,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "6٪ تخفیف",
     "kind": "dome",
     "color": "#eff1f5",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "5MP · Full-color night · PoE · Tiandy-SD5A500B",
     "rating": 4.6,
     "reviews": 134,
@@ -5340,7 +5380,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "6٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-device-1.jpg",
     "specs": "5MP · Full-color night · PoE · Axis-SD5A500C",
     "rating": 4.6,
     "reviews": 19,
@@ -5419,7 +5459,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "14٪ تخفیف",
     "kind": "dome",
     "color": "#eef3f7",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · IR · PoE · Hikvision-IPC-CUB400D",
     "rating": 4.5,
     "reviews": 52,
@@ -5654,7 +5694,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "8٪ تخفیف",
     "kind": "dome",
     "color": "#f5efe8",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · Full-color night · PoE · Tiandy-SD5A400A",
     "rating": 4.5,
     "reviews": 97,
@@ -5732,7 +5772,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "15٪ تخفیف",
     "kind": "dome",
     "color": "#edf0f6",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "8MP · Full-color night · PoE · Hilook-IPC-CUB800B",
     "rating": 4.3,
     "reviews": 123,
@@ -5812,7 +5852,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "15٪ تخفیف",
     "kind": "dome",
     "color": "#f5efe8",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "5MP · IR · PoE · Uniview-IPC-HDW500C",
     "rating": 4.3,
     "reviews": 180,
@@ -5957,51 +5997,56 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 77,
-    "name": "دوربین IP کیوب داهوا 5MP EasyIP",
-    "nameEn": "Dahua Cube IP Camera 5MP EasyIP (Dahua-IPC-CUB500E)",
+    "name": "دوربین IP دام داهوا 4MP Lite",
+    "nameEn": "Dahua Dome IP Camera 4MP Lite (IPC-HDW2431TMP-AS-S2)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 4580000,
-    "oldPrice": 5260000,
-    "badge": "13٪ تخفیف",
+    "price": 6580000,
+    "oldPrice": 7000000,
+    "badge": "6٪ تخفیف",
     "kind": "dome",
     "color": "#eaf1fb",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "5MP · Full-color night · 12V · Dahua-IPC-CUB500E",
+    "image": "/images/products/axis-dome-m4216.jpg",
+    "specs": "4MP · IR · PoE · IPC-HDW2431TMP-AS-S2",
     "rating": 4.6,
     "reviews": 81,
     "stock": 11,
     "sku": "IPC-1076",
-    "model": "Dahua-IPC-CUB500E",
+    "model": "IPC-HDW2431TMP-AS-S2",
     "features": [
-      "رنگی در شب",
-      "هوش مصنوعی",
-      "IP67"
+      "IP67",
+      "PoE",
+      "میکروفون",
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-CUB500E"
+        "IPC-HDW2431TMP-AS-S2"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "5 مگاپیکسل / 5400p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۲٫۷–۱۳٫۵ میلی‌متر (2.7–13.5mm varifocal)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "DWDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -6013,7 +6058,7 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تغذیه",
-        "۱۲V DC"
+        "PoE IEEE 802.3af / ۱۲V DC"
       ],
       [
         "استاندارد بدنه",
@@ -6021,17 +6066,17 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "صدا",
-        "ندارد"
+        "میکروفون داخلی"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه کیوب داهوا مدل Dahua-IPC-CUB500E مناسب محوطه با کیفیت 5 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل IPC-HDW2431TMP-AS-S2؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "cube"
+    "nightColor": false,
+    "cameraType": "dome"
   },
   {
     "id": 78,
@@ -6122,7 +6167,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "4٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · Full-color night · PoE · Hikvision-IPC-CUB400A",
     "rating": 4.3,
     "reviews": 175,
@@ -6200,7 +6245,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "8٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "8MP · Full-color night · PoE · Tiandy-IPC-HDW800B",
     "rating": 5,
     "reviews": 176,
@@ -6271,52 +6316,55 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 81,
-    "name": "دوربین IP کیوب داهوا 8MP ColorVu",
-    "nameEn": "Dahua Cube IP Camera 8MP ColorVu (Dahua-IPC-CUB800C)",
+    "name": "دوربین IP دام داهوا 4MP Lite",
+    "nameEn": "Dahua Dome IP Camera 4MP Lite (IPC-HDBW2431E-S-S2)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 5920000,
-    "oldPrice": 6300000,
-    "badge": "6٪ تخفیف",
+    "price": 6180000,
+    "oldPrice": 6500000,
+    "badge": "5٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "8MP · Full-color night · 12V · Dahua-IPC-CUB800C",
+    "image": "/images/products/dahua-network-cameras.jpg",
+    "specs": "4MP · IR · PoE · IPC-HDBW2431E-S-S2",
     "rating": 4.9,
     "reviews": 164,
     "stock": 7,
     "sku": "IPC-1080",
-    "model": "Dahua-IPC-CUB800C",
+    "model": "IPC-HDBW2431E-S-S2",
     "features": [
-      "رنگی در شب",
-      "هوش مصنوعی",
-      "4K",
-      "IP67"
+      "IP67",
+      "PoE",
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-CUB800C"
+        "IPC-HDBW2431E-S-S2"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۶ میلی‌متر (6mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "DWDR"
       ],
       [
         " فشرده‌سازی",
@@ -6328,7 +6376,7 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تغذیه",
-        "۱۲V DC"
+        "PoE IEEE 802.3af / ۱۲V DC"
       ],
       [
         "استاندارد بدنه",
@@ -6340,13 +6388,13 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه کیوب داهوا مدل Dahua-IPC-CUB800C مناسب پارکینگ با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل IPC-HDBW2431E-S-S2؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "cube"
+    "nightColor": false,
+    "cameraType": "dome"
   },
   {
     "id": 82,
@@ -6359,7 +6407,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "9٪ تخفیف",
     "kind": "dome",
     "color": "#eaf1fb",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · Full-color night · PoE · Tiandy-IPC-CUB800D",
     "rating": 4.8,
     "reviews": 118,
@@ -6509,49 +6557,51 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 84,
-    "name": "دوربین IP PTZ داهوا 5MP Turbo",
-    "nameEn": "Dahua PTZ IP Camera 5MP Turbo (Dahua-SD5A500F)",
+    "name": "دوربین IP دام داهوا 2MP Lite",
+    "nameEn": "Dahua Dome IP Camera 2MP Lite (DH-IPC-HDBW2231EP-S-S2)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 11710000,
-    "oldPrice": 11950000,
-    "badge": "2٪ تخفیف",
+    "price": 5510000,
+    "oldPrice": 5800000,
+    "badge": "5٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/dahua-device-1.jpg",
-    "specs": "5MP · Full-color night · PoE · Dahua-SD5A500F",
+    "image": "/images/products/axis-dome-m3085.jpg",
+    "specs": "2MP · IR · PoE · DH-IPC-HDBW2231EP-S-S2",
     "rating": 4.8,
     "reviews": 83,
     "stock": 3,
     "sku": "IPP-1083",
-    "model": "Dahua-SD5A500F",
+    "model": "DH-IPC-HDBW2231EP-S-S2",
     "features": [
-      "رنگی در شب",
+      "IP67",
       "PoE",
-      "هوش مصنوعی",
-      "میکروفون",
-      "IP67"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-SD5A500F"
+        "DH-IPC-HDBW2231EP-S-S2"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "5 مگاپیکسل / 5400p کلاس"
+        "2 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۲٫۷–۱۳٫۵ میلی‌متر (2.7–13.5mm varifocal)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
@@ -6575,17 +6625,17 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه PTZ داهوا مدل Dahua-SD5A500F مناسب ورودی با کیفیت 5 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل DH-IPC-HDBW2231EP-S-S2؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "ptz"
+    "nightColor": false,
+    "cameraType": "dome"
   },
   {
     "id": 85,
@@ -6598,7 +6648,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "8٪ تخفیف",
     "kind": "dome",
     "color": "#edf5f1",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · IR · PoE · Tiandy-IPC-HDW400A",
     "rating": 4.4,
     "reviews": 205,
@@ -6674,7 +6724,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "8٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "4MP · Full-color night · PoE · Hilook-IPC-CUB400B",
     "rating": 4.5,
     "reviews": 151,
@@ -6753,7 +6803,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "1٪ تخفیف",
     "kind": "dome",
     "color": "#edf0f6",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "2MP · IR · PoE · Hilook-IPC-CUB200C",
     "rating": 4.5,
     "reviews": 202,
@@ -6831,7 +6881,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "12٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · Full-color night · PoE · Axis-SD5A800D",
     "rating": 4.9,
     "reviews": 135,
@@ -6987,7 +7037,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "3٪ تخفیف",
     "kind": "bullet",
     "color": "#edf0f6",
-    "image": "/images/products/axis-bullet-q1656.jpg",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
     "specs": "4MP · IR · PoE · Axis-IPC-HFW400F",
     "rating": 4.4,
     "reviews": 185,
@@ -7222,7 +7272,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "12٪ تخفیف",
     "kind": "dome",
     "color": "#edf5f1",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "4MP · IR · PoE · Axis-IPC-CUB400C",
     "rating": 4.5,
     "reviews": 82,
@@ -7300,7 +7350,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "7٪ تخفیف",
     "kind": "dome",
     "color": "#edf0f6",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · IR · PoE · Axis-SD5A400D",
     "rating": 4.7,
     "reviews": 182,
@@ -7534,7 +7584,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "9٪ تخفیف",
     "kind": "dome",
     "color": "#eaf1fb",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "5MP · Full-color night · 12V · Axis-SD5A500A",
     "rating": 4.3,
     "reviews": 53,
@@ -7602,50 +7652,55 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 98,
-    "name": "دوربین IP کیوب داهوا 5MP Lite",
-    "nameEn": "Dahua Cube IP Camera 5MP Lite (Dahua-IPC-CUB500B)",
+    "name": "دوربین IP بولت داهوا 2MP Lite",
+    "nameEn": "Dahua Bullet IP Camera 2MP Lite (IPC-HFW2231TP-ZS)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 3740000,
-    "oldPrice": 4250000,
-    "badge": "12٪ تخفیف",
-    "kind": "dome",
+    "price": 6940000,
+    "oldPrice": 7800000,
+    "badge": "11٪ تخفیف",
+    "kind": "bullet",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m4216.jpg",
-    "specs": "5MP · IR · 12V · Dahua-IPC-CUB500B",
+    "image": "/images/products/axis-bullet-m2035.jpg",
+    "specs": "2MP · IR · PoE · IPC-HFW2231TP-ZS",
     "rating": 4.6,
     "reviews": 19,
     "stock": 43,
     "sku": "IPC-1097",
-    "model": "Dahua-IPC-CUB500B",
+    "model": "IPC-HFW2231TP-ZS",
     "features": [
-      "میکروفون",
-      "IP67"
+      "IP67",
+      "PoE",
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-CUB500B"
+        "IPC-HFW2231TP-ZS"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "5 مگاپیکسل / 5400p کلاس"
+        "2 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۲٫۸ میلی‌متر (2.8mm)"
+        "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال (2.7–13.5mm motorized)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 60 متر"
       ],
       [
         "WDR",
-        "DWDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -7657,7 +7712,7 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تغذیه",
-        "۱۲V DC"
+        "PoE IEEE 802.3af / ۱۲V DC"
       ],
       [
         "استاندارد بدنه",
@@ -7665,17 +7720,17 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص حرکت"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه کیوب داهوا مدل Dahua-IPC-CUB500B مناسب ورودی با کیفیت 5 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل IPC-HFW2231TP-ZS؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
-    "cameraType": "cube"
+    "cameraType": "bullet"
   },
   {
     "id": 99,
@@ -7688,7 +7743,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "11٪ تخفیف",
     "kind": "dome",
     "color": "#edf0f6",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-device-1.jpg",
     "specs": "2MP · Full-color night · 12V · Hilook-SD5A200C",
     "rating": 4.2,
     "reviews": 149,
@@ -7765,7 +7820,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "2٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · IR · PoE · Axis-IPC-CUB200D",
     "rating": 4.9,
     "reviews": 101,
@@ -7911,50 +7966,55 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 102,
-    "name": "دوربین IP دام داهوا 5MP Turbo",
-    "nameEn": "Dahua Dome IP Camera 5MP Turbo (Dahua-IPC-HDW500F)",
+    "name": "دوربین IP دام داهوا 2MP Lite",
+    "nameEn": "Dahua Dome IP Camera 2MP Lite (IPC-HDW2231RP-ZS)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 4080000,
-    "oldPrice": 4580000,
-    "badge": "11٪ تخفیف",
+    "price": 6920000,
+    "oldPrice": 7600000,
+    "badge": "9٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m4216.jpg",
-    "specs": "5MP · IR · PoE · Dahua-IPC-HDW500F",
+    "image": "/images/products/dahua-network-cameras.jpg",
+    "specs": "2MP · IR · PoE · IPC-HDW2231RP-ZS",
     "rating": 4.5,
     "reviews": 98,
     "stock": 13,
     "sku": "IPD-1101",
-    "model": "Dahua-IPC-HDW500F",
+    "model": "IPC-HDW2231RP-ZS",
     "features": [
+      "IP67",
       "PoE",
-      "میکروفون"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HDW500F"
+        "IPC-HDW2231RP-ZS"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "5 مگاپیکسل / 5400p کلاس"
+        "2 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال (2.7–13.5mm motorized)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "DWDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -7970,18 +8030,18 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص حرکت"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه دام داهوا مدل Dahua-IPC-HDW500F مناسب پارکینگ با کیفیت 5 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل IPC-HDW2231RP-ZS؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
     "cameraType": "dome"
@@ -7997,7 +8057,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "15٪ تخفیف",
     "kind": "dome",
     "color": "#eff1f5",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "5MP · Full-color night · PoE · Tiandy-IPC-HDW500A",
     "rating": 4.3,
     "reviews": 167,
@@ -8075,7 +8135,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "6٪ تخفیف",
     "kind": "dome",
     "color": "#edf0f6",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "2MP · Full-color night · PoE · Uniview-SD5A200B",
     "rating": 4.3,
     "reviews": 170,
@@ -8146,52 +8206,55 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 105,
-    "name": "دوربین IP کیوب داهوا 8MP ColorVu",
-    "nameEn": "Dahua Cube IP Camera 8MP ColorVu (Dahua-IPC-CUB800C)",
+    "name": "دوربین IP بولت داهوا 4MP WizSense",
+    "nameEn": "Dahua Bullet IP Camera 4MP WizSense (IPC-HFW2441T-ZS)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 5800000,
-    "oldPrice": 6170000,
-    "badge": "6٪ تخفیف",
-    "kind": "dome",
+    "price": 12440000,
+    "oldPrice": 14140000,
+    "badge": "12٪ تخفیف",
+    "kind": "bullet",
     "color": "#edf0f6",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "8MP · IR · PoE · Dahua-IPC-CUB800C",
+    "image": "/images/products/dahua-network-cameras.jpg",
+    "specs": "4MP · IR · PoE · IPC-HFW2441T-ZS",
     "rating": 4.8,
     "reviews": 31,
     "stock": 30,
     "sku": "IPC-1104",
-    "model": "Dahua-IPC-CUB800C",
+    "model": "IPC-HFW2441T-ZS",
     "features": [
+      "IP67",
       "PoE",
-      "هوش مصنوعی",
-      "4K",
-      "IP67"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-CUB800C"
+        "IPC-HFW2441T-ZS"
+      ],
+      [
+        "سری",
+        "WizSense"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۲٫۸ میلی‌متر (2.8mm)"
+        "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال (2.7–13.5mm motorized)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 60 متر"
       ],
       [
         "WDR",
-        "DWDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -8215,13 +8278,13 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه کیوب داهوا مدل Dahua-IPC-CUB800C مناسب ورودی با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل IPC-HFW2441T-ZS؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
-    "cameraType": "cube"
+    "cameraType": "bullet"
   },
   {
     "id": 106,
@@ -8234,7 +8297,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "1٪ تخفیف",
     "kind": "bullet",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-bullet-q1656.jpg",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
     "specs": "8MP · Full-color night · 12V · Uniview-IPC-HFW800D",
     "rating": 4.7,
     "reviews": 46,
@@ -8382,112 +8445,39 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 108,
-    "name": "دوربین IP PTZ داهوا 8MP Turbo",
-    "nameEn": "Dahua PTZ IP Camera 8MP Turbo (Dahua-SD5A800F)",
+    "name": "دوربین IP دام داهوا 4MP WizSense",
+    "nameEn": "Dahua Dome IP Camera 4MP WizSense (IPC-HDW2441T-S)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 11240000,
-    "oldPrice": 12480000,
-    "badge": "10٪ تخفیف",
+    "price": 5080000,
+    "oldPrice": 5230000,
+    "badge": "3٪ تخفیف",
     "kind": "dome",
     "color": "#eef3f7",
-    "image": "/images/products/dahua-device-1.jpg",
-    "specs": "8MP · Full-color night · 12V · Dahua-SD5A800F",
+    "image": "/images/products/axis-dome-m4216.jpg",
+    "specs": "4MP · IR · PoE · IPC-HDW2441T-S",
     "rating": 4.3,
     "reviews": 146,
     "stock": 17,
     "sku": "IPP-1107",
-    "model": "Dahua-SD5A800F",
+    "model": "IPC-HDW2441T-S",
     "features": [
-      "رنگی در شب",
-      "4K"
-    ],
-    "details": [
-      [
-        "مدل فنی",
-        "Dahua-SD5A800F"
-      ],
-      [
-        "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
-      ],
-      [
-        "سنسور",
-        "۱/۲٫۷\" CMOS"
-      ],
-      [
-        "لنز",
-        "۶ میلی‌متر (6mm)"
-      ],
-      [
-        "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
-      ],
-      [
-        "WDR",
-        "۱۲۰ dB True WDR"
-      ],
-      [
-        " فشرده‌سازی",
-        "H.265+ / H.264"
-      ],
-      [
-        "شبکه",
-        "ONVIF Profile S/G · RTSP"
-      ],
-      [
-        "تغذیه",
-        "۱۲V DC"
-      ],
-      [
-        "استاندارد بدنه",
-        "IP66"
-      ],
-      [
-        "صدا",
-        "ندارد"
-      ],
-      [
-        "تحلیل هوشمند",
-        "تشخیص حرکت"
-      ]
-    ],
-    "desc": "دوربین تحت شبکه PTZ داهوا مدل Dahua-SD5A800F مناسب راهرو با کیفیت 8 مگاپیکسل.",
-    "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "ptz"
-  },
-  {
-    "id": 109,
-    "name": "دوربین IP PTZ داهوا 4MP Pro",
-    "nameEn": "Dahua PTZ IP Camera 4MP Pro (Dahua-SD5A400A)",
-    "brand": "داهوا",
-    "category": "دوربین تحت شبکه IP",
-    "price": 9360000,
-    "oldPrice": 10880000,
-    "badge": "14٪ تخفیف",
-    "kind": "dome",
-    "color": "#eef3f7",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "4MP · IR · PoE · Dahua-SD5A400A",
-    "rating": 4.2,
-    "reviews": 144,
-    "stock": 6,
-    "sku": "IPP-1108",
-    "model": "Dahua-SD5A400A",
-    "features": [
+      "IP67",
       "PoE",
-      "هوش مصنوعی",
-      "میکروفون"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-SD5A400A"
+        "IPC-HDW2441T-S"
+      ],
+      [
+        "سری",
+        "WizSense"
       ],
       [
         "رزولوشن",
-        "4 مگاپیکسل / 4320p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
@@ -8495,15 +8485,15 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "لنز",
-        "۲٫۷–۱۳٫۵ میلی‌متر (2.7–13.5mm varifocal)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -8519,7 +8509,90 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
+      ],
+      [
+        "صدا",
+        "ندارد"
+      ],
+      [
+        "تحلیل هوشمند",
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
+      ]
+    ],
+    "desc": "دوربین تحت شبکه دام داهوا مدل IPC-HDW2441T-S؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
+    "designerRole": "camera_ip",
+    "nightColor": false,
+    "cameraType": "dome"
+  },
+  {
+    "id": 109,
+    "name": "دوربین IP بولت داهوا 4MP WizSense",
+    "nameEn": "Dahua Bullet IP Camera 4MP WizSense (DH-IPC-HFW3441E-SA)",
+    "brand": "داهوا",
+    "category": "دوربین تحت شبکه IP",
+    "price": 5760000,
+    "oldPrice": 6060000,
+    "badge": "5٪ تخفیف",
+    "kind": "bullet",
+    "color": "#eef3f7",
+    "image": "/images/products/axis-bullet-m2035.jpg",
+    "specs": "4MP · IR · PoE · DH-IPC-HFW3441E-SA",
+    "rating": 4.2,
+    "reviews": 144,
+    "stock": 6,
+    "sku": "IPP-1108",
+    "model": "DH-IPC-HFW3441E-SA",
+    "features": [
+      "IP67",
+      "PoE",
+      "میکروفون",
+      "هوش مصنوعی"
+    ],
+    "details": [
+      [
+        "مدل فنی",
+        "DH-IPC-HFW3441E-SA"
+      ],
+      [
+        "سری",
+        "WizSense"
+      ],
+      [
+        "رزولوشن",
+        "4 مگاپیکسل"
+      ],
+      [
+        "سنسور",
+        "۱/۲٫۸\" CMOS"
+      ],
+      [
+        "لنز",
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
+      ],
+      [
+        "دید در شب",
+        "IR تا 50 متر"
+      ],
+      [
+        "WDR",
+        "120 dB WDR"
+      ],
+      [
+        " فشرده‌سازی",
+        "H.265+ / H.264"
+      ],
+      [
+        "شبکه",
+        "ONVIF Profile S/G · RTSP"
+      ],
+      [
+        "تغذیه",
+        "PoE IEEE 802.3af / ۱۲V DC"
+      ],
+      [
+        "استاندارد بدنه",
+        "IP67"
       ],
       [
         "صدا",
@@ -8527,13 +8600,13 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه PTZ داهوا مدل Dahua-SD5A400A مناسب پارکینگ با کیفیت 4 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل DH-IPC-HFW3441E-SA؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
-    "cameraType": "ptz"
+    "cameraType": "bullet"
   },
   {
     "id": 110,
@@ -8546,7 +8619,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "14٪ تخفیف",
     "kind": "bullet",
     "color": "#e9f3f8",
-    "image": "/images/products/axis-bullet-q1656.jpg",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
     "specs": "4MP · Full-color night · PoE · Tiandy-IPC-HFW400B",
     "rating": 4.4,
     "reviews": 169,
@@ -8624,7 +8697,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "3٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "5MP · Full-color night · PoE · Uniview-IPC-HDW500C",
     "rating": 4.7,
     "reviews": 58,
@@ -8703,7 +8776,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "15٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · IR · PoE · Tiandy-IPC-CUB400D",
     "rating": 4.2,
     "reviews": 49,
@@ -8936,7 +9009,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "11٪ تخفیف",
     "kind": "dome",
     "color": "#eef3f7",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · Full-color night · PoE · Tiandy-SD5A200A",
     "rating": 4.9,
     "reviews": 206,
@@ -9015,7 +9088,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "5٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "4MP · IR · PoE · Hilook-IPC-CUB400B",
     "rating": 4.3,
     "reviews": 117,
@@ -9091,7 +9164,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "9٪ تخفیف",
     "kind": "bullet",
     "color": "#e9f3f8",
-    "image": "/images/products/axis-bullet-m2035.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · Full-color night · PoE · Hikvision-IPC-HFW400C",
     "rating": 4.6,
     "reviews": 205,
@@ -9171,7 +9244,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "9٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · IR · PoE · Uniview-SD5A200D",
     "rating": 4.4,
     "reviews": 38,
@@ -9403,7 +9476,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "1٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · IR · PoE · Hilook-IPC-CUB200A",
     "rating": 4.3,
     "reviews": 182,
@@ -9472,52 +9545,55 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 122,
-    "name": "دوربین IP بولت داهوا 8MP Lite",
-    "nameEn": "Dahua Bullet IP Camera 8MP Lite (Dahua-IPC-HFW800B)",
+    "name": "دوربین IP بولت داهوا 4MP WizSense",
+    "nameEn": "Dahua Bullet IP Camera 4MP WizSense (IPC-HFW3441ES-S2)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 5090000,
-    "oldPrice": 5920000,
-    "badge": "14٪ تخفیف",
+    "price": 5820000,
+    "oldPrice": 6060000,
+    "badge": "4٪ تخفیف",
     "kind": "bullet",
     "color": "#edf5f1",
     "image": "/images/products/axis-bullet-q1656.jpg",
-    "specs": "8MP · Full-color night · PoE · Dahua-IPC-HFW800B",
+    "specs": "4MP · IR · PoE · IPC-HFW3441ES-S2",
     "rating": 4.2,
     "reviews": 154,
     "stock": 44,
     "sku": "IPB-1121",
-    "model": "Dahua-IPC-HFW800B",
+    "model": "IPC-HFW3441ES-S2",
     "features": [
-      "رنگی در شب",
+      "IP67",
       "PoE",
-      "4K",
-      "IP67"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HFW800B"
+        "IPC-HFW3441ES-S2"
+      ],
+      [
+        "سری",
+        "WizSense"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۲٫۸ میلی‌متر (2.8mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 50 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -9541,12 +9617,12 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص حرکت"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه بولت داهوا مدل Dahua-IPC-HFW800B مناسب ورودی با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل IPC-HFW3441ES-S2؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
+    "nightColor": false,
     "cameraType": "bullet"
   },
   {
@@ -9630,36 +9706,40 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 124,
-    "name": "دوربین IP کیوب داهوا 4MP AcuSense",
-    "nameEn": "Dahua Cube IP Camera 4MP AcuSense (Dahua-IPC-CUB400D)",
+    "name": "دوربین IP بولت داهوا 4MP Pro",
+    "nameEn": "Dahua Bullet IP Camera 4MP Pro (IPC-HFW4431TP-ASE)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 3850000,
-    "oldPrice": 4480000,
-    "badge": "14٪ تخفیف",
-    "kind": "dome",
+    "price": 10930000,
+    "oldPrice": 11500000,
+    "badge": "5٪ تخفیف",
+    "kind": "bullet",
     "color": "#f5efe8",
-    "image": "/images/products/axis-dome-m4216.jpg",
-    "specs": "4MP · IR · PoE · Dahua-IPC-CUB400D",
+    "image": "/images/products/dahua-network-cameras.jpg",
+    "specs": "4MP · IR · PoE · IPC-HFW4431TP-ASE",
     "rating": 4.6,
     "reviews": 30,
     "stock": 3,
     "sku": "IPC-1123",
-    "model": "Dahua-IPC-CUB400D",
+    "model": "IPC-HFW4431TP-ASE",
     "features": [
+      "IP67",
       "PoE",
-      "هوش مصنوعی",
       "میکروفون",
-      "IP67"
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-CUB400D"
+        "IPC-HFW4431TP-ASE"
+      ],
+      [
+        "سری",
+        "Pro"
       ],
       [
         "رزولوشن",
-        "4 مگاپیکسل / 4320p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
@@ -9667,15 +9747,15 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "لنز",
-        "۲٫۸ میلی‌متر (2.8mm)"
+        "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال (2.7–13.5mm motorized)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 50 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -9699,62 +9779,66 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه کیوب داهوا مدل Dahua-IPC-CUB400D مناسب مغازه با کیفیت 4 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل IPC-HFW4431TP-ASE؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
-    "cameraType": "cube"
+    "cameraType": "bullet"
   },
   {
     "id": 125,
-    "name": "دوربین IP PTZ داهوا 8MP EasyIP",
-    "nameEn": "Dahua PTZ IP Camera 8MP EasyIP (Dahua-SD5A800E)",
+    "name": "دوربین IP دام داهوا 4MP Pro",
+    "nameEn": "Dahua Dome IP Camera 4MP Pro (IPC-HDW4431EMP-ASE)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 11400000,
-    "oldPrice": 12530000,
-    "badge": "9٪ تخفیف",
+    "price": 9680000,
+    "oldPrice": 11000000,
+    "badge": "12٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "8MP · IR · PoE · Dahua-SD5A800E",
+    "image": "/images/products/dahua-network-cameras.jpg",
+    "specs": "4MP · IR · PoE · IPC-HDW4431EMP-ASE",
     "rating": 5,
     "reviews": 189,
     "stock": 43,
     "sku": "IPP-1124",
-    "model": "Dahua-SD5A800E",
+    "model": "IPC-HDW4431EMP-ASE",
     "features": [
+      "IP67",
       "PoE",
-      "هوش مصنوعی",
-      "4K",
-      "IP67"
+      "میکروفون",
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-SD5A800E"
+        "IPC-HDW4431EMP-ASE"
+      ],
+      [
+        "سری",
+        "Pro"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۲٫۸ میلی‌متر (2.8mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 50 متر"
       ],
       [
         "WDR",
-        "DWDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -9774,17 +9858,17 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "صدا",
-        "ندارد"
+        "میکروفون داخلی"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه PTZ داهوا مدل Dahua-SD5A800E مناسب محوطه با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل IPC-HDW4431EMP-ASE؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
-    "cameraType": "ptz"
+    "cameraType": "dome"
   },
   {
     "id": 126,
@@ -9878,7 +9962,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "15٪ تخفیف",
     "kind": "dome",
     "color": "#eff1f5",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "5MP · Full-color night · PoE · Hilook-SD5A500A",
     "rating": 4.7,
     "reviews": 74,
@@ -9956,7 +10040,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "15٪ تخفیف",
     "kind": "dome",
     "color": "#eff1f5",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "8MP · Full-color night · 12V · Uniview-IPC-CUB800B",
     "rating": 4.5,
     "reviews": 73,
@@ -10036,7 +10120,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "12٪ تخفیف",
     "kind": "dome",
     "color": "#eff1f5",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "2MP · Full-color night · PoE · Tiandy-IPC-CUB200C",
     "rating": 4.3,
     "reviews": 108,
@@ -10116,7 +10200,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "8٪ تخفیف",
     "kind": "bullet",
     "color": "#eaf1fb",
-    "image": "/images/products/axis-bullet-q1656.jpg",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
     "specs": "4MP · IR · PoE · Axis-IPC-HFW400D",
     "rating": 4.3,
     "reviews": 144,
@@ -10351,7 +10435,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "11٪ تخفیف",
     "kind": "dome",
     "color": "#eef3f7",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · IR · PoE · Axis-IPC-CUB800A",
     "rating": 4.9,
     "reviews": 42,
@@ -10420,51 +10504,54 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 134,
-    "name": "دوربین IP کیوب داهوا 8MP Lite",
-    "nameEn": "Dahua Cube IP Camera 8MP Lite (Dahua-IPC-CUB800B)",
+    "name": "دوربین IP دام داهوا 2MP Lite",
+    "nameEn": "Dahua Dome IP Camera 2MP Lite (IPC-HDBW1230E)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 6000000,
-    "oldPrice": 6180000,
-    "badge": "3٪ تخفیف",
+    "price": 4120000,
+    "oldPrice": 4200000,
+    "badge": "2٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m4216.jpg",
-    "specs": "8MP · Full-color night · PoE · Dahua-IPC-CUB800B",
+    "image": "/images/products/axis-dome-m3085.jpg",
+    "specs": "2MP · IR · PoE · IPC-HDBW1230E",
     "rating": 4.9,
     "reviews": 53,
     "stock": 37,
     "sku": "IPC-1133",
-    "model": "Dahua-IPC-CUB800B",
+    "model": "IPC-HDBW1230E",
     "features": [
-      "رنگی در شب",
-      "PoE",
-      "4K"
+      "IP67",
+      "PoE"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-CUB800B"
+        "IPC-HDBW1230E"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "2 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "DWDR"
       ],
       [
         " فشرده‌سازی",
@@ -10480,7 +10567,7 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
@@ -10491,10 +10578,10 @@ export const generatedProducts: CatalogProduct[] = [
         "تشخیص حرکت"
       ]
     ],
-    "desc": "دوربین تحت شبکه کیوب داهوا مدل Dahua-IPC-CUB800B مناسب محوطه با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل IPC-HDBW1230E؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "cube"
+    "nightColor": false,
+    "cameraType": "dome"
   },
   {
     "id": 135,
@@ -10507,7 +10594,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "13٪ تخفیف",
     "kind": "dome",
     "color": "#eef3f7",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "4MP · Full-color night · PoE · Uniview-IPC-HDW400C",
     "rating": 4.5,
     "reviews": 20,
@@ -10577,47 +10664,51 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 136,
-    "name": "دوربین IP PTZ داهوا 5MP AcuSense",
-    "nameEn": "Dahua PTZ IP Camera 5MP AcuSense (Dahua-SD5A500D)",
+    "name": "دوربین IP دام داهوا 4MP Lite",
+    "nameEn": "Dahua Dome IP Camera 4MP Lite (IPC-HDBW1431EP)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 11460000,
-    "oldPrice": 11570000,
-    "badge": "1٪ تخفیف",
+    "price": 4540000,
+    "oldPrice": 5100000,
+    "badge": "11٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/dahua-device-1.jpg",
-    "specs": "5MP · Full-color night · 12V · Dahua-SD5A500D",
+    "image": "/images/products/axis-dome-m4216.jpg",
+    "specs": "4MP · IR · PoE · IPC-HDBW1431EP",
     "rating": 4.3,
     "reviews": 58,
     "stock": 32,
     "sku": "IPP-1135",
-    "model": "Dahua-SD5A500D",
+    "model": "IPC-HDBW1431EP",
     "features": [
-      "رنگی در شب",
-      "هوش مصنوعی",
-      "میکروفون"
+      "IP67",
+      "PoE",
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-SD5A500D"
+        "IPC-HDBW1431EP"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "5 مگاپیکسل / 5400p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
@@ -10633,25 +10724,25 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تغذیه",
-        "۱۲V DC"
+        "PoE IEEE 802.3af / ۱۲V DC"
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه PTZ داهوا مدل Dahua-SD5A500D مناسب ورودی با کیفیت 5 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه دام داهوا مدل IPC-HDBW1431EP؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "ptz"
+    "nightColor": false,
+    "cameraType": "dome"
   },
   {
     "id": 137,
@@ -10824,7 +10915,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "8٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "5MP · Full-color night · PoE · Axis-IPC-HDW500A",
     "rating": 4.7,
     "reviews": 207,
@@ -10903,7 +10994,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "15٪ تخفیف",
     "kind": "dome",
     "color": "#edf5f1",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "2MP · Full-color night · PoE · Tiandy-IPC-CUB200B",
     "rating": 4.3,
     "reviews": 188,
@@ -10981,7 +11072,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "13٪ تخفیف",
     "kind": "bullet",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-bullet-m2035.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · Full-color night · PoE · Axis-IPC-HFW800C",
     "rating": 4.7,
     "reviews": 61,
@@ -11051,34 +11142,40 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 142,
-    "name": "دوربین IP PTZ داهوا 2MP AcuSense",
-    "nameEn": "Dahua PTZ IP Camera 2MP AcuSense (Dahua-SD5A200D)",
+    "name": "دوربین IP PTZ داهوا 4MP PTZ",
+    "nameEn": "Dahua PTZ IP Camera 4MP PTZ (DH-SD6C3425XB-HNR-A-PV1)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 8770000,
-    "oldPrice": 9970000,
-    "badge": "12٪ تخفیف",
+    "price": 26510000,
+    "oldPrice": 28500000,
+    "badge": "7٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/dahua-device-1.jpg",
-    "specs": "2MP · IR · PoE · Dahua-SD5A200D",
+    "image": "/images/products/dahua-network-cameras.jpg",
+    "specs": "4MP · IR · PoE · DH-SD6C3425XB-HNR-A-PV1",
     "rating": 4.6,
     "reviews": 209,
     "stock": 26,
     "sku": "IPP-1141",
-    "model": "Dahua-SD5A200D",
+    "model": "DH-SD6C3425XB-HNR-A-PV1",
     "features": [
+      "IP67",
       "PoE",
-      "IP67"
+      "میکروفون",
+      "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-SD5A200D"
+        "DH-SD6C3425XB-HNR-A-PV1"
+      ],
+      [
+        "سری",
+        "PTZ"
       ],
       [
         "رزولوشن",
-        "2 مگاپیکسل / 2160p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
@@ -11086,15 +11183,15 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "لنز",
-        "۲٫۷–۱۳٫۵ میلی‌متر (2.7–13.5mm varifocal)"
+        "۴٫۸–۱۲۰ میلی‌متر ۲۵× اپتیکال (4.8–120mm 25x optical)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 100 متر"
       ],
       [
         "WDR",
-        "DWDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -11110,18 +11207,18 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "استاندارد بدنه",
-        "IP67"
+        "IP66"
       ],
       [
         "صدا",
-        "ندارد"
+        "میکروفون داخلی"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص حرکت"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه PTZ داهوا مدل Dahua-SD5A200D مناسب راهرو با کیفیت 2 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه PTZ داهوا مدل DH-SD6C3425XB-HNR-A-PV1؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
     "cameraType": "ptz"
@@ -11293,7 +11390,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "10٪ تخفیف",
     "kind": "bullet",
     "color": "#f5efe8",
-    "image": "/images/products/axis-bullet-m2035.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "5MP · Full-color night · PoE · Hikvision-IPC-HFW500A",
     "rating": 4.5,
     "reviews": 195,
@@ -11362,49 +11459,50 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 146,
-    "name": "دوربین IP بولت داهوا 8MP Lite",
-    "nameEn": "Dahua Bullet IP Camera 8MP Lite (Dahua-IPC-HFW800B)",
+    "name": "دوربین IP بولت داهوا 2MP Lite",
+    "nameEn": "Dahua Bullet IP Camera 2MP Lite (IPC-B2B20-ZS)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 5150000,
-    "oldPrice": 5910000,
-    "badge": "13٪ تخفیف",
+    "price": 5640000,
+    "oldPrice": 6200000,
+    "badge": "9٪ تخفیف",
     "kind": "bullet",
     "color": "#edf5f1",
-    "image": "/images/products/axis-bullet-q1656.jpg",
-    "specs": "8MP · IR · PoE · Dahua-IPC-HFW800B",
+    "image": "/images/products/dahua-bullet-hfw1230sp.jpg",
+    "specs": "2MP · IR · PoE · IPC-B2B20-ZS",
     "rating": 4.7,
     "reviews": 140,
     "stock": 9,
     "sku": "IPB-1145",
-    "model": "Dahua-IPC-HFW800B",
+    "model": "IPC-B2B20-ZS",
     "features": [
-      "PoE",
-      "هوش مصنوعی",
-      "میکروفون",
-      "4K",
-      "IP67"
+      "IP67",
+      "PoE"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HFW800B"
+        "IPC-B2B20-ZS"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "8 مگاپیکسل / 4K UHD"
+        "2 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۲٫۷–۱۳٫۵ میلی‌متر (2.7–13.5mm varifocal)"
+        "۲٫۷–۱۲ میلی‌متر وریفوکال (2.7–12mm motorized)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "IR تا 50 متر"
       ],
       [
         "WDR",
@@ -11428,49 +11526,53 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "صدا",
-        "میکروفون داخلی"
+        "ندارد"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "تشخیص حرکت"
       ]
     ],
-    "desc": "دوربین تحت شبکه بولت داهوا مدل Dahua-IPC-HFW800B مناسب مغازه با کیفیت 8 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل IPC-B2B20-ZS؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
     "nightColor": false,
     "cameraType": "bullet"
   },
   {
     "id": 147,
-    "name": "دوربین IP دام داهوا 2MP ColorVu",
-    "nameEn": "Dahua Dome IP Camera 2MP ColorVu (Dahua-IPC-HDW200C)",
+    "name": "دوربین IP بولت داهوا 4MP Lite",
+    "nameEn": "Dahua Bullet IP Camera 4MP Lite (DH-IPC-HFW1431S-S4)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 3730000,
-    "oldPrice": 4060000,
-    "badge": "8٪ تخفیف",
-    "kind": "dome",
+    "price": 4050000,
+    "oldPrice": 4500000,
+    "badge": "10٪ تخفیف",
+    "kind": "bullet",
     "color": "#eef3f7",
-    "image": "/images/products/axis-dome-m3085.jpg",
-    "specs": "2MP · Full-color night · PoE · Dahua-IPC-HDW200C",
+    "image": "/images/products/axis-bullet-m2035.jpg",
+    "specs": "4MP · IR · PoE · DH-IPC-HFW1431S-S4",
     "rating": 4.5,
     "reviews": 53,
     "stock": 6,
     "sku": "IPD-1146",
-    "model": "Dahua-IPC-HDW200C",
+    "model": "DH-IPC-HFW1431S-S4",
     "features": [
-      "رنگی در شب",
+      "IP67",
       "PoE",
       "هوش مصنوعی"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-IPC-HDW200C"
+        "DH-IPC-HFW1431S-S4"
+      ],
+      [
+        "سری",
+        "Lite"
       ],
       [
         "رزولوشن",
-        "2 مگاپیکسل / 2160p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
@@ -11478,15 +11580,15 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "لنز",
-        "۲٫۷–۱۳٫۵ میلی‌متر (2.7–13.5mm varifocal)"
+        "۲٫۸ / ۳٫۶ میلی‌متر ثابت (2.8/3.6mm fixed)"
       ],
       [
         "دید در شب",
-        "رنگی Full-color تا ۳۰ متر"
+        "IR تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "DWDR"
       ],
       [
         " فشرده‌سازی",
@@ -11502,7 +11604,7 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "استاندارد بدنه",
-        "IP66"
+        "IP67"
       ],
       [
         "صدا",
@@ -11510,13 +11612,13 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص انسان/خودرو"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه دام داهوا مدل Dahua-IPC-HDW200C مناسب پارکینگ با کیفیت 2 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل DH-IPC-HFW1431S-S4؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": true,
-    "cameraType": "dome"
+    "nightColor": false,
+    "cameraType": "bullet"
   },
   {
     "id": 148,
@@ -11764,7 +11866,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "13٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · Full-color night · PoE · Hikvision-IPC-HDW200A",
     "rating": 4.6,
     "reviews": 199,
@@ -11922,7 +12024,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "13٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "4MP · Full-color night · PoE · Tiandy-IPC-CUB400C",
     "rating": 4.5,
     "reviews": 40,
@@ -12000,7 +12102,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "5٪ تخفیف",
     "kind": "dome",
     "color": "#f5efe8",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · IR · PoE · Tiandy-SD5A400D",
     "rating": 4.4,
     "reviews": 166,
@@ -12232,7 +12334,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "4٪ تخفیف",
     "kind": "bullet",
     "color": "#e9f3f8",
-    "image": "/images/products/axis-bullet-m2035.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · IR · PoE · Axis-IPC-HFW200A",
     "rating": 4.7,
     "reviews": 206,
@@ -12301,50 +12403,57 @@ export const generatedProducts: CatalogProduct[] = [
   },
   {
     "id": 158,
-    "name": "دوربین IP PTZ داهوا 5MP Lite",
-    "nameEn": "Dahua PTZ IP Camera 5MP Lite (Dahua-SD5A500B)",
+    "name": "دوربین IP بولت داهوا 4MP WizSense",
+    "nameEn": "Dahua Bullet IP Camera 4MP WizSense (IPC-HFW3449E-AS-LED)",
     "brand": "داهوا",
     "category": "دوربین تحت شبکه IP",
-    "price": 11000000,
-    "oldPrice": 11110000,
-    "badge": "1٪ تخفیف",
-    "kind": "dome",
+    "price": 5060000,
+    "oldPrice": 5690000,
+    "badge": "11٪ تخفیف",
+    "kind": "bullet",
     "color": "#f2effa",
-    "image": "/images/products/dahua-device-1.jpg",
-    "specs": "5MP · IR · PoE · Dahua-SD5A500B",
+    "image": "/images/products/axis-bullet-q1656.jpg",
+    "specs": "4MP · Full-color night · PoE · IPC-HFW3449E-AS-LED",
     "rating": 4.2,
     "reviews": 104,
     "stock": 15,
     "sku": "IPP-1157",
-    "model": "Dahua-SD5A500B",
+    "model": "IPC-HFW3449E-AS-LED",
     "features": [
+      "IP67",
       "PoE",
-      "IP67"
+      "میکروفون",
+      "هوش مصنوعی",
+      "رنگی در شب"
     ],
     "details": [
       [
         "مدل فنی",
-        "Dahua-SD5A500B"
+        "IPC-HFW3449E-AS-LED"
+      ],
+      [
+        "سری",
+        "WizSense"
       ],
       [
         "رزولوشن",
-        "5 مگاپیکسل / 5400p کلاس"
+        "4 مگاپیکسل"
       ],
       [
         "سنسور",
-        "۱/۲٫۷\" CMOS"
+        "۱/۲٫۸\" CMOS"
       ],
       [
         "لنز",
-        "۳٫۶ میلی‌متر (3.6mm)"
+        "۲٫۸ میلی‌متر ثابت (2.8mm fixed)"
       ],
       [
         "دید در شب",
-        "IR تا ۳۰–۵۰ متر"
+        "رنگی Full-color تا 30 متر"
       ],
       [
         "WDR",
-        "۱۲۰ dB True WDR"
+        "120 dB WDR"
       ],
       [
         " فشرده‌سازی",
@@ -12364,17 +12473,17 @@ export const generatedProducts: CatalogProduct[] = [
       ],
       [
         "صدا",
-        "ندارد"
+        "میکروفون داخلی"
       ],
       [
         "تحلیل هوشمند",
-        "تشخیص حرکت"
+        "Tripwire / Intrusion (انسان/خودرو در سری WizSense)"
       ]
     ],
-    "desc": "دوربین تحت شبکه PTZ داهوا مدل Dahua-SD5A500B مناسب محوطه با کیفیت 5 مگاپیکسل.",
+    "desc": "دوربین تحت شبکه بولت داهوا مدل IPC-HFW3449E-AS-LED؛ مشخصات مطابق کاتالوگ رسمی و موجودی بازار ایران.",
     "designerRole": "camera_ip",
-    "nightColor": false,
-    "cameraType": "ptz"
+    "nightColor": true,
+    "cameraType": "bullet"
   },
   {
     "id": 159,
@@ -12387,7 +12496,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "15٪ تخفیف",
     "kind": "dome",
     "color": "#eff1f5",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "8MP · Full-color night · PoE · Tiandy-IPC-HDW800C",
     "rating": 4.8,
     "reviews": 219,
@@ -12466,7 +12575,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "4٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · IR · PoE · Tiandy-SD5A200D",
     "rating": 4.8,
     "reviews": 73,
@@ -12702,7 +12811,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "4٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · IR · PoE · Hikvision-IPC-CUB800A",
     "rating": 4.5,
     "reviews": 52,
@@ -12861,7 +12970,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "11٪ تخفیف",
     "kind": "dome",
     "color": "#f0eef9",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "4MP · IR · PoE · Axis-IPC-CUB400C",
     "rating": 4.3,
     "reviews": 137,
@@ -12939,7 +13048,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "6٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "5MP · Full-color night · PoE · Hikvision-IPC-HDW500D",
     "rating": 4.7,
     "reviews": 108,
@@ -13173,7 +13282,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "5٪ تخفیف",
     "kind": "dome",
     "color": "#e9f3f8",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · Full-color night · PoE · Hilook-IPC-HDW200A",
     "rating": 4.4,
     "reviews": 115,
@@ -13253,7 +13362,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "14٪ تخفیف",
     "kind": "dome",
     "color": "#e9f3f8",
-    "image": "/images/products/dahua-device-1.jpg",
+    "image": "/images/products/axis-dome-m3085.jpg",
     "specs": "8MP · Full-color night · PoE · Hilook-SD5A800B",
     "rating": 4.8,
     "reviews": 30,
@@ -13333,7 +13442,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "3٪ تخفیف",
     "kind": "dome",
     "color": "#e9f3f8",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-device-1.jpg",
     "specs": "8MP · Full-color night · PoE · Hikvision-SD5A800C",
     "rating": 4.9,
     "reviews": 79,
@@ -13412,7 +13521,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "1٪ تخفیف",
     "kind": "dome",
     "color": "#e8f4f2",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "8MP · Full-color night · PoE · Hilook-IPC-CUB800D",
     "rating": 4.9,
     "reviews": 19,
@@ -13651,7 +13760,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "3٪ تخفیف",
     "kind": "dome",
     "color": "#edf0f6",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "4MP · Full-color night · PoE · Uniview-IPC-CUB400A",
     "rating": 4.7,
     "reviews": 63,
@@ -13809,7 +13918,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "11٪ تخفیف",
     "kind": "dome",
     "color": "#eff1f5",
-    "image": "/images/products/axis-dome-m3085.jpg",
+    "image": "/images/products/axis-dome-m4216.jpg",
     "specs": "2MP · IR · PoE · Hikvision-IPC-CUB200C",
     "rating": 4.3,
     "reviews": 103,
@@ -13887,7 +13996,7 @@ export const generatedProducts: CatalogProduct[] = [
     "badge": "3٪ تخفیف",
     "kind": "dome",
     "color": "#f2effa",
-    "image": "/images/products/axis-dome-m4216.jpg",
+    "image": "/images/products/dahua-network-cameras.jpg",
     "specs": "2MP · Full-color night · PoE · Hikvision-IPC-CUB200D",
     "rating": 4.5,
     "reviews": 210,
@@ -32648,5 +32757,6 @@ export const generatedMeta = {
     "دستگاه DVR",
     "هارد و ذخیره‌سازی",
     "تجهیزات شبکه"
-  ]
+  ],
+  "dahuaIpVerified": 28
 } as const

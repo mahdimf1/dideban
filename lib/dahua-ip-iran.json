@@ -1,0 +1,568 @@
+{
+  "updated": "2026-04-02",
+  "notes": "Only models with clear Iran retail / authorized-dealer signals. Specs from Dahua official datasheets + Iran listings. Do not invent availability.",
+  "models": [
+    {
+      "model": "DH-IPC-HFW1230S1-S5",
+      "series": "Lite",
+      "form": "bullet",
+      "mp": 2,
+      "lensFa": "۲٫۸ / ۳٫۶ میلی‌متر ثابت",
+      "lensEn": "2.8/3.6mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": false,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 4600000,
+      "sources": [
+        "https://dahuatechnology.ir/product/%d8%af%d9%88%d8%b1%d8%a8%db%8c%d9%86-%d9%85%d8%af%d8%a7%d8%b1%d8%a8%d8%b3%d8%aa%d9%87-%d8%af%d8%a7%d9%87%d9%88%d8%a7-%d9%85%d8%af%d9%84-dh-ipc-hfw1230s1-s5/",
+        "https://digidahua.com/product/ipc-hfw1230s/"
+      ]
+    },
+    {
+      "model": "DH-IPC-HFW1230SP",
+      "series": "Lite",
+      "form": "bullet",
+      "mp": 2,
+      "lensFa": "۲٫۸ / ۳٫۶ میلی‌متر ثابت",
+      "lensEn": "2.8/3.6mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": false,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 3500000,
+      "sources": [
+        "https://torob.com/p/3cb6f00c-5264-4264-b135-3f1b9d4c874f/",
+        "https://digidahua.com/product/ipc-hfw1230s/"
+      ]
+    },
+    {
+      "model": "DH-IPC-HDW1230SP",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 2,
+      "lensFa": "۲٫۸ / ۳٫۶ میلی‌متر ثابت",
+      "lensEn": "2.8/3.6mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": false,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 3600000,
+      "sources": [
+        "https://inetkala.ir/product/dh-ipc-hdw1230sp/",
+        "https://digidahua.com/product/ipc-hfw1230s/"
+      ]
+    },
+    {
+      "model": "DH-IPC-HFW1431S1-A-S4",
+      "series": "Lite",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": true,
+      "wdr": "DWDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 5300000,
+      "sources": [
+        "https://dahuatechnology.ir/product/%d8%af%d9%88%d8%b1%d8%a8%db%8c%d9%86-%d9%85%d8%af%d8%a7%d8%b1%d8%a8%d8%b3%d8%aa%d9%87-%d8%aa%d8%ad%d8%aa-%d8%b4%d8%a8%da%a9%d9%87-%d8%af%d8%a7%d9%87%d9%88%d8%a7-%d9%85%d8%af%d9%84-dh-ipc-hfw1431s1-a-s/",
+        "https://www.digikala.com/product/dkp-1921701/"
+      ]
+    },
+    {
+      "model": "DH-IPC-HDW1431T1-A-S4",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 4,
+      "lensFa": "۲٫۸ / ۳٫۶ میلی‌متر ثابت",
+      "lensEn": "2.8/3.6mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": true,
+      "wdr": "DWDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 5500000,
+      "sources": [
+        "https://www.digikala.com/product/dkp-15512150/",
+        "https://torob.com/p/f908ef52-e1ba-432b-b625-9ee139d7cdd9/"
+      ]
+    },
+    {
+      "model": "DH-IPC-HDW1430T2-A",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": true,
+      "wdr": "DWDR",
+      "ai": false,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 5200000,
+      "sources": [
+        "https://www.digikala.com/product/dkp-22777911/",
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/"
+      ]
+    },
+    {
+      "model": "DH-IPC-HFW1431SP",
+      "series": "Lite",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۸ / ۳٫۶ میلی‌متر ثابت",
+      "lensEn": "2.8/3.6mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 4800000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://eshtehardiha.ir/product/%d8%af%d9%88%d8%b1%d8%a8%db%8c%d9%86-%d8%af%d8%a7%d9%87%d9%88%d8%a7-%d9%85%d8%af%d9%84-ipc-hfw1431s"
+      ]
+    },
+    {
+      "model": "DH-IPC-HDW1431SP",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 4900000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://torob.com/p/f908ef52-e1ba-432b-b625-9ee139d7cdd9/"
+      ]
+    },
+    {
+      "model": "DH-IPC-HFW2431TP-ZS",
+      "series": "Lite",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال",
+      "lensEn": "2.7–13.5mm motorized",
+      "irM": 60,
+      "poe": true,
+      "mic": false,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 9400000,
+      "sources": [
+        "https://torob.com/p/23f09dc1-dc48-41d2-be3e-00d58170b90d/",
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/"
+      ]
+    },
+    {
+      "model": "IPC-HFW2431TP-AS-S2",
+      "series": "Lite",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 50,
+      "poe": true,
+      "mic": true,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 7200000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://torob.com/p/23f09dc1-dc48-41d2-be3e-00d58170b90d/"
+      ]
+    },
+    {
+      "model": "IPC-HDW2431TP-AS-S2",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": true,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 6890000,
+      "sources": [
+        "https://dahuatechnology.ir/product/%d8%af%d9%88%d8%b1%d8%a8%db%8c%d9%86-%d9%85%d8%af%d8%a7%d8%b1%d8%a8%d8%b3%d8%aa%d9%87-%d8%aa%d8%ad%d8%aa-%d8%b4%d8%a8%da%a9%d9%87-hdw2431tpas-s2/",
+        "https://www.digikala.com/product/dkp-2030791/"
+      ]
+    },
+    {
+      "model": "IPC-HDW2431TMP-AS-S2",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": true,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 7000000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://www.digikala.com/product/dkp-15512150/"
+      ]
+    },
+    {
+      "model": "IPC-HDBW2431E-S-S2",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 6500000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://www.digikala.com/product/dkp-2030791/"
+      ]
+    },
+    {
+      "model": "DH-IPC-HDBW2231EP-S-S2",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 2,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 5800000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://digidahua.com/product/ipc-hfw1230s/"
+      ]
+    },
+    {
+      "model": "IPC-HFW2231TP-ZS",
+      "series": "Lite",
+      "form": "bullet",
+      "mp": 2,
+      "lensFa": "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال",
+      "lensEn": "2.7–13.5mm motorized",
+      "irM": 60,
+      "poe": true,
+      "mic": false,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 7800000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://torob.com/p/23f09dc1-dc48-41d2-be3e-00d58170b90d/"
+      ]
+    },
+    {
+      "model": "IPC-HDW2231RP-ZS",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 2,
+      "lensFa": "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال",
+      "lensEn": "2.7–13.5mm motorized",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 7600000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://inetkala.ir/product/dh-ipc-hdw1230sp/"
+      ]
+    },
+    {
+      "model": "IPC-HFW2441T-ZS",
+      "series": "WizSense",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال",
+      "lensEn": "2.7–13.5mm motorized",
+      "irM": 60,
+      "poe": true,
+      "mic": false,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 14140000,
+      "sources": [
+        "https://bibkala.ir/shop/dahua-ipc-hfw2441t-zs",
+        "https://ariosystems.ir/product/dahua-ip-cctv-camera-model-ipc-hfw2441t-zs",
+        "https://www.dahuasecurity.com/uk/products/network-products/network-cameras/WizSense-Series/WizSense-2-Series"
+      ]
+    },
+    {
+      "model": "IPC-HDW2441T-S",
+      "series": "WizSense",
+      "form": "dome",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 5234600,
+      "sources": [
+        "https://www.madcokala.com/product/%d8%af%d9%88%d8%b1%d8%a8%db%8c%d9%86-%d8%af%d8%a7%d9%87%d9%88%d8%a7-hdw2441t-s",
+        "https://www.dahuasecurity.com/uk/products/network-products/network-cameras/WizSense-Series/WizSense-2-Series"
+      ]
+    },
+    {
+      "model": "DH-IPC-HFW3441E-SA",
+      "series": "WizSense",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 50,
+      "poe": true,
+      "mic": true,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 6062500,
+      "sources": [
+        "https://hikdahuacctv.ir/product/%d8%af%d9%88%d8%b1%d8%a8%db%8c%d9%86-%d9%85%d8%af%d8%a7%d8%b1%d8%a8%d8%b3%d8%aa%d9%87-%d8%af%d8%a7%d9%87%d9%88%d8%a7-%d9%85%d8%af%d9%84-dh-ipc-hfw3441e-sa",
+        "https://nanoalarm.ir/dahua-nanoalram-securityproducts/ip-cctv-camera-dahua/page/8/",
+        "https://material.dahuasecurity.com/uploads/soft/20230213/Catalog_Dahua-IP-Video-Distribution-Products_V1.0_EN_202302-(138P).pdf"
+      ]
+    },
+    {
+      "model": "IPC-HFW3441ES-S2",
+      "series": "WizSense",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 50,
+      "poe": true,
+      "mic": false,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 6062500,
+      "sources": [
+        "https://nanoalarm.ir/dahua-nanoalram-securityproducts/ip-cctv-camera-dahua/page/8/",
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/"
+      ]
+    },
+    {
+      "model": "IPC-HFW4431TP-ASE",
+      "series": "Pro",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۷–۱۳٫۵ میلی‌متر وریفوکال",
+      "lensEn": "2.7–13.5mm motorized",
+      "irM": 50,
+      "poe": true,
+      "mic": true,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 11500000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://bibkala.ir/shop/dahua-ipc-hfw2441t-zs"
+      ]
+    },
+    {
+      "model": "IPC-HDW4431EMP-ASE",
+      "series": "Pro",
+      "form": "dome",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 50,
+      "poe": true,
+      "mic": true,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 11000000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://www.madcokala.com/product/%d8%af%d9%88%d8%b1%d8%a8%db%8c%d9%86-%d8%af%d8%a7%d9%87%d9%88%d8%a7-hdw2441t-s"
+      ]
+    },
+    {
+      "model": "IPC-HDBW1230E",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 2,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": false,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 4200000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://inetkala.ir/product/dh-ipc-hdw1230sp/"
+      ]
+    },
+    {
+      "model": "IPC-HDBW1431EP",
+      "series": "Lite",
+      "form": "dome",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 5100000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://www.digikala.com/product/dkp-15512150/"
+      ]
+    },
+    {
+      "model": "DH-SD6C3425XB-HNR-A-PV1",
+      "series": "PTZ",
+      "form": "ptz",
+      "mp": 4,
+      "lensFa": "۴٫۸–۱۲۰ میلی‌متر ۲۵× اپتیکال",
+      "lensEn": "4.8–120mm 25x optical",
+      "irM": 100,
+      "poe": true,
+      "mic": true,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP66",
+      "nightColor": false,
+      "basePrice": 28500000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://nanoalarm.ir/dahua-nanoalram-securityproducts/ip-cctv-camera-dahua/page/8/"
+      ]
+    },
+    {
+      "model": "IPC-B2B20-ZS",
+      "series": "Lite",
+      "form": "bullet",
+      "mp": 2,
+      "lensFa": "۲٫۷–۱۲ میلی‌متر وریفوکال",
+      "lensEn": "2.7–12mm motorized",
+      "irM": 50,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": false,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 6200000,
+      "sources": [
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/",
+        "https://digidahua.com/product/ipc-hfw1230s/"
+      ]
+    },
+    {
+      "model": "DH-IPC-HFW1431S-S4",
+      "series": "Lite",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۸ / ۳٫۶ میلی‌متر ثابت",
+      "lensEn": "2.8/3.6mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": false,
+      "wdr": "DWDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": false,
+      "basePrice": 4500000,
+      "sources": [
+        "https://negaco.com/product/%d8%af%d9%88%d8%b1%d8%a8%db%8c%d9%86-%d8%af%d8%a7%d9%87%d9%88%d8%a7-%d9%85%d8%af%d9%84-ipc-hfw1431s-s4",
+        "https://eshtehardiha.ir/product/%d8%af%d9%88%d8%b1%d8%a8%db%8c%d9%86-%d8%af%d8%a7%d9%87%d9%88%d8%a7-%d9%85%d8%af%d9%84-ipc-hfw1431s"
+      ]
+    },
+    {
+      "model": "IPC-HFW3449E-AS-LED",
+      "series": "WizSense",
+      "form": "bullet",
+      "mp": 4,
+      "lensFa": "۲٫۸ میلی‌متر ثابت",
+      "lensEn": "2.8mm fixed",
+      "irM": 30,
+      "poe": true,
+      "mic": true,
+      "wdr": "120 dB WDR",
+      "ai": true,
+      "ip": "IP67",
+      "nightColor": true,
+      "basePrice": 5687500,
+      "sources": [
+        "https://nanoalarm.ir/dahua-nanoalram-securityproducts/ip-cctv-camera-dahua/page/8/",
+        "https://dahuatechnology.ir/product-category/securitycameras/network-camera/"
+      ]
+    }
+  ]
+}

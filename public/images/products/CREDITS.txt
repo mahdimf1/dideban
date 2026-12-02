@@ -13,3 +13,7 @@ seagate-skyhawk-alt.jpg ← seagate.com SkyHawk product render → drive family
 dahua-device-1.jpg ← material.dahuasecurity.com product crop packshot → NVR/DVR/PTZ family
 dahua-device-2.jpg ← material.dahuasecurity.com product packshot → NVR/DVR/accessory family
 dahua-alarm.jpg ← material.dahuasecurity.com HY-ASD420B1 packshot → accessory family
+dahua-bullet-hfw1230sp.jpg ← digidahua.com (authorized Iran dealer) DH-IPC-HFW1230SP packshot
+  roles: bullet, camera_ip
+dahua-network-cameras.jpg ← materialfile.dahuasecurity.com official Network Cameras category packshot
+  roles: bullet, dome, camera_ip, ptz

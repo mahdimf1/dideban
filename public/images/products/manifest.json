@@ -1,13 +1,18 @@
 {
   "bullet": [
+    "/images/products/dahua-network-cameras.jpg",
+    "/images/products/dahua-bullet-hfw1230sp.jpg",
     "/images/products/axis-bullet-m2035.jpg",
     "/images/products/axis-bullet-q1656.jpg"
   ],
   "dome": [
+    "/images/products/dahua-network-cameras.jpg",
     "/images/products/axis-dome-m3085.jpg",
     "/images/products/axis-dome-m4216.jpg"
   ],
   "camera_ip": [
+    "/images/products/dahua-network-cameras.jpg",
+    "/images/products/dahua-bullet-hfw1230sp.jpg",
     "/images/products/axis-bullet-m2035.jpg",
     "/images/products/axis-dome-m3085.jpg",
     "/images/products/axis-bullet-q1656.jpg",
@@ -18,6 +23,7 @@
     "/images/products/axis-dome-m4216.jpg"
   ],
   "ptz": [
+    "/images/products/dahua-network-cameras.jpg",
     "/images/products/axis-dome-m3085.jpg",
     "/images/products/dahua-device-1.jpg"
   ],
